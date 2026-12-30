@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>People | IELTS Speaking Part 2</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5145CD',
+                        background: '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background text-slate-800">
+
+<div class="min-h-screen">
+
+    <!-- HEADER -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-5 py-5 flex items-center justify-between">
+
+            <div class="flex items-center gap-3">
+
+                <a href="../../pages/part2.html"
+                   class="w-10 h-10 rounded-xl bg-indigo-50 text-primary flex items-center justify-center">
+                    <i data-lucide="arrow-left"></i>
+                </a>
+
+                <div>
+                    <p class="text-xs text-slate-400 font-semibold">
+                        IELTS SPEAKING
+                    </p>
+
+                    <h1 class="text-xl font-bold">
+                        People
+                    </h1>
+                </div>
+
+            </div>
+
+            <div class="hidden sm:flex items-center gap-2 text-sm text-slate-500">
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+                Speaking Part 2
+            </div>
+
+        </div>
+    </header>
+
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+        <!-- PAGE TITLE -->
+
+        <div class="mb-8">
+
+            <div class="flex items-center gap-3 mb-3">
+
+                <div class="w-12 h-12 bg-indigo-50 text-primary rounded-2xl flex items-center justify-center">
+                    <i data-lucide="users" class="w-6 h-6"></i>
+                </div>
+
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold">
+                        People — Odamlar
+                    </h2>
+
+                    <p class="text-sm text-slate-400">
+                        IELTS Speaking Part 2
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="text-slate-500 max-w-2xl leading-7">
+                Ushbu bo'limda odamlar haqida IELTS Speaking Part 2
+                savollarini, namunaviy javoblarni va foydali iboralarni
+                o'rganishingiz mumkin.
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-slate-400">Jami savollar</span>
+                    <i data-lucide="layers" class="text-indigo-500"></i>
+                </div>
+
+                <h3 class="text-3xl font-bold">5</h3>
+
+            </div>
+
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-slate-400">O'rganilgan</span>
+                    <i data-lucide="check-circle" class="text-green-500"></i>
+                </div>
+
+                <h3 id="completedCount" class="text-3xl font-bold text-primary">
+                    0
+                </h3>
+
+            </div>
+
+
+            <div class="col-span-2 sm:col-span-1 bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-slate-400">Jarayon</span>
+                    <i data-lucide="chart-no-axes-column-increasing" class="text-purple-500"></i>
+                </div>
+
+                <h3 id="progressPercent" class="text-3xl font-bold">
+                    0%
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="relative mb-8">
+
+            <i data-lucide="search"
+               class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5">
+            </i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Savollarni qidirish..."
+                class="w-full bg-white border border-slate-200 rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-primary transition"
+            >
+
+        </div>
+
+
+        <!-- QUESTIONS -->
+
+        <div class="flex items-center justify-between mb-5">
+
+            <div>
+                <h3 class="text-xl font-bold">Barcha savollar</h3>
+
+                <p class="text-sm text-slate-400 mt-1">
+                    O'rganmoqchi bo'lgan savolingizni tanlang.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div id="questionsContainer" class="space-y-5">
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="border-t border-slate-200 bg-white mt-12">
+
+        <div class="max-w-7xl mx-auto px-5 py-6 text-center">
+
+            <p class="text-sm text-slate-400">
+                IELTS Speaking Preparation
+            </p>
+
+        </div>
+
+    </footer>
+
+</div>
+
+
+<script>
+
+// ======================================
+// QUESTIONS DATA
+// ======================================
+
+const questions = [
+
+{
+    id: 1,
+
+    title: "Describe a person you admire.",
+
+    task: "Siz hayratlanadigan bir inson haqida gapirib bering.",
+
+    points: [
+        "who this person is,",
+        "how you know him/her,",
+        "what qualities he/she has,",
+        "and explain why you admire him/her."
+    ],
+
+    pointsUz: [
+        "U kim ekanini.",
+        "U bilan qanday tanishganingizni.",
+        "U qanday sifatlarga ega ekanini.",
+        "Nima uchun uni hayratlanarli deb bilishingizni."
+    ],
+
+    answer: `I would like to talk about my brother, who I really admire. He is two years older than me, and we have a very close relationship. I admire him because he is hardworking, responsible, and always supportive. He studies at university, works part-time, and still finds time to help our family. He never gives up, even when he faces difficulties. He also encourages me to learn new skills and stay motivated. For me, he is a great example of how to be a strong and successful person.`,
+
+    translation: `Men hayratlanadigan inson haqida gapirmoqchiman. Bu mening akam. U mendan ikki yosh katta va biz juda yaqinmiz. Men uni mehnatkash, mas'uliyatli va doimo yordamchi bo'lgani uchun hurmat qilaman. U universitetda o'qiydi, yarim stavkada ishlaydi va baribir oilamizga yordam berishga vaqt topadi. U hech qachon taslim bo'lmaydi, hatto qiyinchiliklarga duch kelganda ham. U, shuningdek, menga yangi ko'nikmalarni o'rganishga va motivatsiyani saqlashga undaydi. Men uchun u kuchli va muvaffaqiyatli insonning ajoyib namunasidir.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["He/She is ...", "U ..."],
+        ["I admire him/her because ...", "Men uni ... uchun hurmat qilaman."],
+        ["He/She is hardworking / responsible.", "U mehnatkash / mas'uliyatli."],
+        ["He/She always supports ...", "U har doim ... qo'llab-quvvatlaydi."],
+        ["He/She never gives up.", "U hech qachon taslim bo'lmaydi."],
+        ["He/She encourages me to ...", "U meni ... qilishga undaydi."],
+        ["For me, he/she is a great example ...", "Men uchun u ... ning ajoyib namunasidir."]
+    ]
+},
+
+{
+    id: 2,
+
+    title: "Describe a person who inspires you.",
+
+    task: "Sizni ilhomlantiradigan bir inson haqida gapirib bering.",
+
+    points: [
+        "who this person is,",
+        "how you know him/her,",
+        "what he/she has achieved or done,",
+        "and explain why he/she inspires you."
+    ],
+
+    pointsUz: [
+        "U kim ekanini.",
+        "U bilan qanday tanishganingizni.",
+        "U nimalarga erishgani yoki nima qilganini.",
+        "Nima uchun u sizni ilhomlantirishini."
+    ],
+
+    answer: `I would like to talk about Elon Musk, who really inspires me. He is a famous entrepreneur and the founder of companies like Tesla and SpaceX. I got to know about him from the internet and by watching his interviews. I admire him because he is creative, ambitious, and never afraid of taking risks. He has achieved a lot, such as developing electric cars and working on space exploration. He inspires me because he shows that with a clear goal, hard work, and determination, we can turn big ideas into reality.`,
+
+    translation: `Men uchun ilhom manbai bo'lgan inson — Elon Musk. U mashhur tadbirkor va Tesla hamda SpaceX kompaniyalarining asoschisi. Men u haqda internet orqali va uning intervyularini tomosha qilish orqali bilib olganman. Men uni ijodkor, katta maqsadlarga ega va tavakkal qilishdan qo'rqmaydigan inson sifatida hurmat qilaman. U elektr avtomobillarni yaratish va kosmik tadqiqotlar ustida ishlash kabi ko'plab muvaffaqiyatlarga erishgan. U meni ilhomlantiradi, chunki u aniq maqsad, mehnat va qat'iyat bilan katta g'oyalarni haqiqatga aylantirish mumkinligini ko'rsatadi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["He/She is a ...", "U ... (kasb/taniqli shaxs)."],
+        ["I got to know about him/her ...", "Men u haqida ... orqali bilib olganman."],
+        ["I admire him/her because ...", "Men uni ... uchun hurmat qilaman."],
+        ["He/She is creative / ambitious / determined.", "U ijodkor / katta maqsadli / qat'iyatli."],
+        ["He/She has achieved ...", "U ... ga erishgan."],
+        ["He/She inspires me because ...", "U meni ilhomlantiradi, chunki ..."],
+        ["It shows that ...", "Bu ... mumkinligini ko'rsatadi."]
+    ]
+},
+
+{
+    id: 3,
+
+    title: "Describe a friend you enjoy spending time with.",
+
+    task: "Siz vaqt o'tkazishni yoqtiradigan bir do'stingiz haqida gapirib bering.",
+
+    points: [
+        "who your friend is,",
+        "how long you have known him/her,",
+        "what you usually do together,",
+        "and explain why you enjoy his/her company."
+    ],
+
+    pointsUz: [
+        "U kim ekanini.",
+        "Uni qancha vaqtdan beri bilishingizni.",
+        "Odatda birga nimalar qilishingizni.",
+        "Nima uchun uning davrasida bo'lishni yoqtirishingizni."
+    ],
+
+    answer: `I would like to talk about my friend Azamat, who I really enjoy spending time with. We have been friends for about five years, since high school. He is a kind, cheerful, and supportive person. We usually study together, work on personal projects, play football, and sometimes watch movies. I enjoy his company because we share similar interests, he always motivates me, and we have great conversations about life, study, and our future plans.`,
+
+    translation: `Men vaqt o'tkazishni juda yoqtiradigan do'stim — Azamat haqida gapirmoqchiman. Biz taxminan besh yildan beri, maktab davridan boshlab do'stmiz. U mehribon, quvnoq va doim qo'llab-quvvatlaydigan inson. Biz odatda birga o'qiymiz, shaxsiy loyihalar ustida ishlaymiz, futbol o'ynaymiz va ba'zan filmlar tomosha qilamiz. Men uning davrasida bo'lishni yoqtiraman, chunki bizda o'xshash qiziqishlar bor, u meni har doim motivatsiya qiladi va biz hayot, ta'lim va kelajak rejalari haqida qiziqarli suhbatlar qilamiz.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["We have been friends for ...", "Biz ... yildan beri do'stmiz."],
+        ["He/She is ...", "U ... (qanday inson)."],
+        ["We usually ... together.", "Biz odatda birga ... qilamiz."],
+        ["I enjoy his/her company because ...", "Men uning davrasida bo'lishni yoqtiraman, chunki ..."],
+        ["We share similar interests.", "Bizda o'xshash qiziqishlar bor."],
+        ["He/She always motivates me.", "U meni har doim motivatsiya qiladi."],
+        ["We have great conversations about ...", "Biz ... haqida qiziqarli suhbatlar qilamiz."]
+    ]
+},
+
+{
+    id: 4,
+
+    title: "Describe a person who helped you.",
+
+    task: "Sizga yordam bergan bir inson haqida gapirib bering.",
+
+    points: [
+        "who this person is,",
+        "when and how he/she helped you,",
+        "what impact it had on you,",
+        "and explain why you are grateful to him/her."
+    ],
+
+    pointsUz: [
+        "U kim ekanini.",
+        "U sizga qachon va qanday yordam berganini.",
+        "Bu yordam sizga qanday ta'sir ko'rsatganini.",
+        "Nima uchun siz unga minnatdor ekaningizni."
+    ],
+
+    answer: `I would like to talk about my English teacher, Mr. Bekzod, who really helped me. About a year ago, I was struggling with English and didn't feel confident. Mr. Bekzod noticed my difficulties and gave me extra lessons, useful materials, and constant support. Thanks to his help, my English has improved a lot, and now I can prepare for the IELTS exam. I am very grateful to him because he believed in me, encouraged me, and always motivated me to keep going.`,
+
+    translation: `Men sizga yordam bergan inson — ingliz tili o'qituvchim, Bekzod janoblari haqida gapirmoqchiman. Taxminan bir yil oldin men ingliz tilida qiynalayotgan edim va o'zimga ishonmas edim. Bekzod janob bu qiyinchiliklarimni payqab, menga qo'shimcha darslar, foydali materiallar va doimiy qo'llab-quvvatlash berdi. Uning yordami tufayli ingliz tilim ancha yaxshilandi va endi men IELTS imtihoniga tayyorlana olaman. Men unga juda minnatdorman, chunki u menga ishondi, meni rag'batlantirdi va har doim oldinga intilishga undadi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["He/She is ...", "U ... (qanday inson)."],
+        ["About a year ago ...", "Taxminan bir yil oldin ..."],
+        ["I was struggling with ...", "Men ... bilan qiynalayotgan edim."],
+        ["He/She gave me ...", "U menga ... berdi."],
+        ["Thanks to his/her help ...", "Uning yordami tufayli ..."],
+        ["I am very grateful to him/her ...", "Men unga juda minnatdorman, chunki ..."],
+        ["He/She always encouraged me ...", "U meni har doim rag'batlantirdi ..."]
+    ]
+},
+
+{
+    id: 5,
+
+    title: "Describe a successful person you know.",
+
+    task: "Siz biladigan muvaffaqiyatli bir inson haqida gapirib bering.",
+
+    points: [
+        "who this person is,",
+        "what he/she does,",
+        "how he/she became successful,",
+        "and explain why you think he/she is successful."
+    ],
+
+    pointsUz: [
+        "U kim ekanini.",
+        "U nima bilan shug'ullanishini.",
+        "U qanday qilib muvaffaqiyatga erishganini.",
+        "Nega uni muvaffaqiyatli deb hisoblashingizni."
+    ],
+
+    answer: `I would like to talk about my older brother, who is a successful person for me. He is a software engineer and works at a well-known IT company. He became successful because he is hardworking, focused, and always ready to learn new things. He started from simple projects, gained a lot of experience, and now he leads a small team. I think he is successful because he has a good career, is financially independent, and always sets new goals for himself.`,
+
+    translation: `Men o'zimning akam haqida gapirmoqchiman, u men uchun muvaffaqiyatli inson. U dasturiy ta'minot muhandisi va taniqli IT kompaniyada ishlaydi. U mehnatkashligi, maqsadga yo'naltirilganligi va doimiy ravishda yangi bilimlarni o'rganishga tayyor bo'lgani uchun muvaffaqiyatga erishgan. U oddiy loyihalardan boshlagan, ko'p tajriba to'plagan va hozirda kichik jamoaga rahbarlik qiladi. Menimcha, u muvaffaqiyatli, chunki u yaxshi karyeraga ega, moliyaviy mustaqil va har doim o'zi uchun yangi maqsadlar qo'yadi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["He/She is a ...", "U ... (kasb / lavozim)."],
+        ["He/She works at ...", "U ... da ishlaydi."],
+        ["He/She became successful because ...", "U ... tufayli muvaffaqiyatga erishgan."],
+        ["He/She started from ...", "U ... dan boshlagan."],
+        ["He/She gained a lot of experience.", "U katta tajriba to'plagan."],
+        ["I think he/she is successful because ...", "Menimcha, u muvaffaqiyatli, chunki ..."],
+        ["He/She always sets new goals ...", "U har doim yangi maqsadlar qo'yadi."]
+    ]
+}
+
+];
+
+
+// ======================================
+// RENDER QUESTIONS
+// ======================================
+
+const container = document.getElementById("questionsContainer");
+
+function getCompleted() {
+
+    return JSON.parse(
+        localStorage.getItem("part2-people-completed") || "[]"
+    );
+
+}
+
+
+function updateStats() {
+
+    const completed = getCompleted();
+
+    document.getElementById("completedCount").textContent =
+        completed.length;
+
+    const percent = Math.round(
+        (completed.length / questions.length) * 100
+    );
+
+    document.getElementById("progressPercent").textContent =
+        percent + "%";
+
+}
+
+
+function renderQuestions(data) {
+
+    container.innerHTML = "";
+
+    if (data.length === 0) {
+
+        container.innerHTML = `
+            <div class="bg-white rounded-2xl p-10 text-center border border-slate-200">
+
+                <i data-lucide="search-x"
+                   class="w-12 h-12 mx-auto text-slate-300 mb-3"></i>
+
+                <h3 class="font-bold text-lg">
+                    Savol topilmadi
+                </h3>
+
+                <p class="text-slate-400 text-sm mt-2">
+                    Boshqa kalit so'z bilan qidirib ko'ring.
+                </p>
+
+            </div>
+        `;
+
+        lucide.createIcons();
+        return;
+    }
+
+    const completed = getCompleted();
+
+    data.forEach((q) => {
+
+        const isCompleted = completed.includes(q.id);
+
+        const card = document.createElement("div");
+
+        card.className =
+            "bg-white border border-slate-200 rounded-2xl overflow-hidden";
+
+        card.innerHTML = `
+
+        <!-- CARD HEADER -->
+
+        <div class="p-5 sm:p-6">
+
+            <div class="flex items-start justify-between gap-4">
+
+                <div class="flex gap-3">
+
+                    <div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-primary flex items-center justify-center font-bold">
+
+                        ${String(q.id).padStart(2, "0")}
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-lg sm:text-xl leading-snug">
+                            ${q.title}
+                        </h3>
+
+                        <p class="text-sm text-slate-400 mt-2">
+                            ${q.task}
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <button
+                    onclick="toggleComplete(${q.id})"
+                    class="shrink-0 w-10 h-10 rounded-xl flex items-center justify-center
+                    ${isCompleted ? 'bg-green-50 text-green-600' : 'bg-slate-50 text-slate-400'}">
+
+                    <i data-lucide="${isCompleted ? 'check-circle' : 'circle'}"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- CUE CARD -->
+
+            <div class="mt-6 bg-indigo-50/60 rounded-xl p-5">
+
+                <div class="flex items-center gap-2 text-primary font-bold mb-4">
+
+                    <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+
+                    Cue Card
+
+                </div>
+
+                <h4 class="font-semibold text-slate-800 mb-4">
+                    ${q.title}
+                </h4>
+
+                <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
+                    You should say:
+                </p>
+
+                <div class="space-y-3">
+
+                    ${q.points.map((point, i) => `
+
+                        <div class="flex gap-3 items-start">
+
+                            <i data-lucide="${['user','calendar','star','check-circle'][i]}"
+                               class="w-5 h-5 text-primary shrink-0 mt-0.5">
+                            </i>
+
+                            <span class="text-sm sm:text-base text-slate-700">
+                                ${point}
+                            </span>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- TASK TRANSLATION -->
+
+            <div class="mt-5">
+
+                <button
+                    onclick="toggleSection(this)"
+                    class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                    <span class="flex items-center gap-2 text-pink-600">
+
+                        <i data-lucide="languages" class="w-5 h-5"></i>
+
+                        Vazifa tarjimasi
+
+                    </span>
+
+                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                </button>
+
+                <div class="hidden mt-4 bg-pink-50 rounded-xl p-4">
+
+                    <p class="font-medium mb-3">
+                        ${q.task}
+                    </p>
+
+                    <p class="text-xs font-bold text-slate-500 mb-2">
+                        Quyidagilarni aytishingiz kerak:
+                    </p>
+
+                    <ul class="space-y-2">
+
+                        ${q.pointsUz.map(point => `
+
+                            <li class="flex gap-2 text-sm text-slate-600">
+
+                                <i data-lucide="check"
+                                   class="w-4 h-4 text-pink-500 shrink-0 mt-0.5">
+                                </i>
+
+                                ${point}
+
+                            </li>
+
+                        `).join("")}
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- SAMPLE ANSWER -->
+
+            <div class="mt-6">
+
+                <div class="flex items-center justify-between mb-3">
+
+                    <h4 class="flex items-center gap-2 font-bold text-slate-800">
+
+                        <i data-lucide="message-square" class="w-5 h-5 text-primary"></i>
+
+                        Sample Answer
+
+                    </h4>
+
+                    <button
+                        onclick="copyText(this)"
+                        data-copy="${encodeURIComponent(q.answer)}"
+                        class="text-xs flex items-center gap-1 text-primary font-semibold">
+
+                        <i data-lucide="copy" class="w-4 h-4"></i>
+
+                        Nusxalash
+
+                    </button>
+
+                </div>
+
+                <div class="bg-slate-50 border border-slate-100 rounded-xl p-5">
+
+                    <p class="text-sm sm:text-base leading-8 text-slate-700">
+                        ${q.answer}
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TRANSLATION -->
+
+            <div class="mt-5">
+
+                <button
+                    onclick="toggleSection(this)"
+                    class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                    <span class="flex items-center gap-2 text-primary">
+
+                        <i data-lucide="languages" class="w-5 h-5"></i>
+
+                        Javob tarjimasi
+
+                    </span>
+
+                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                </button>
+
+                <div class="hidden mt-4 bg-indigo-50/60 rounded-xl p-5">
+
+                    <p class="text-sm sm:text-base leading-8 text-slate-700">
+                        ${q.translation}
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- USEFUL PHRASES -->
+
+            <div class="mt-5">
+
+                <button
+                    onclick="toggleSection(this)"
+                    class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                    <span class="flex items-center gap-2 text-amber-600">
+
+                        <i data-lucide="book-marked" class="w-5 h-5"></i>
+
+                        Foydali iboralar
+
+                    </span>
+
+                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                </button>
+
+
+                <div class="hidden mt-4 border border-slate-100 rounded-xl overflow-hidden">
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2">
+
+                        ${q.phrases.map((phrase, index) => `
+
+                            <div class="p-4 border-b border-slate-100
+                                ${index % 2 === 0 ? 'sm:border-r' : ''}">
+
+                                <p class="font-semibold text-sm text-slate-800 mb-2">
+                                    ${phrase[0]}
+                                </p>
+
+                                <div class="flex items-start gap-2">
+
+                                    <i data-lucide="arrow-right"
+                                       class="w-4 h-4 text-primary shrink-0 mt-0.5">
+                                    </i>
+
+                                    <p class="text-sm text-slate-500">
+                                        ${phrase[1]}
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        `).join("")}
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMPLETE BUTTON -->
+
+            <div class="mt-6 pt-5 border-t border-slate-100">
+
+                <button
+                    onclick="toggleComplete(${q.id})"
+                    class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 transition
+                    ${isCompleted
+                        ? 'bg-green-50 text-green-600'
+                        : 'bg-primary text-white hover:bg-indigo-700'}">
+
+                    <i data-lucide="${isCompleted ? 'check-circle' : 'check'}"
+                       class="w-5 h-5"></i>
+
+                    ${isCompleted ? "O'rganildi" : "O'rganildi deb belgilash"}
+
+                </button>
+
+            </div>
+
+        </div>
+
+        `;
+
+        container.appendChild(card);
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+// ======================================
+// TOGGLE SECTION
+// ======================================
+
+function toggleSection(button) {
+
+    const content = button.nextElementSibling;
+
+    content.classList.toggle("hidden");
+
+    const icon = button.querySelector('[data-lucide]');
+
+    if (content.classList.contains("hidden")) {
+
+        icon.setAttribute("data-lucide", "chevron-down");
+
+    } else {
+
+        icon.setAttribute("data-lucide", "chevron-up");
+
+    }
+
+    lucide.createIcons();
+
+}
+
+
+// ======================================
+// COMPLETE QUESTION
+// ======================================
+
+function toggleComplete(id) {
+
+    let completed = getCompleted();
+
+    if (completed.includes(id)) {
+
+        completed = completed.filter(item => item !== id);
+
+    } else {
+
+        completed.push(id);
+
+    }
+
+    localStorage.setItem(
+        "part2-people-completed",
+        JSON.stringify(completed)
+    );
+
+    updateStats();
+
+    renderQuestions(
+        filterQuestions()
+    );
+
+}
+
+
+// ======================================
+// SEARCH
+// ======================================
+
+function filterQuestions() {
+
+    const search = document
+        .getElementById("searchInput")
+        .value
+        .toLowerCase()
+        .trim();
+
+    return questions.filter(q => {
+
+        return (
+            q.title.toLowerCase().includes(search) ||
+            q.task.toLowerCase().includes(search) ||
+            q.answer.toLowerCase().includes(search)
+        );
+
+    });
+
+}
+
+
+document
+    .getElementById("searchInput")
+    .addEventListener("input", () => {
+
+        renderQuestions(filterQuestions());
+
+    });
+
+
+function copyText(button) {
+
+    const text = decodeURIComponent(button.dataset.copy);
+
+    navigator.clipboard.writeText(text);
+
+    const oldText = button.innerHTML;
+
+    button.innerHTML = `
+        <i data-lucide="check" class="w-4 h-4"></i>
+        Nusxalandi
+    `;
+
+    lucide.createIcons();
+
+    setTimeout(() => {
+
+        button.innerHTML = oldText;
+
+        lucide.createIcons();
+
+    }, 1500);
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

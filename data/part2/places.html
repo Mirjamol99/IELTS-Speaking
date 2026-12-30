@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Places | IELTS Speaking Part 2</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5145CD',
+                        background: '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background text-slate-800">
+
+<div class="min-h-screen">
+
+    <!-- HEADER -->
+
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+
+        <div class="max-w-7xl mx-auto px-5 py-5 flex items-center justify-between">
+
+            <div class="flex items-center gap-3">
+
+                <a href="../../pages/part2.html"
+                   class="w-10 h-10 rounded-xl bg-indigo-50 text-primary flex items-center justify-center">
+
+                    <i data-lucide="arrow-left"></i>
+
+                </a>
+
+                <div>
+
+                    <p class="text-xs text-slate-400 font-semibold">
+                        IELTS SPEAKING
+                    </p>
+
+                    <h1 class="text-xl font-bold">
+                        Places
+                    </h1>
+
+                </div>
+
+            </div>
+
+            <div class="hidden sm:flex items-center gap-2 text-sm text-slate-500">
+
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+
+                Speaking Part 2
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+        <!-- PAGE TITLE -->
+
+        <div class="mb-8">
+
+            <div class="flex items-center gap-3 mb-3">
+
+                <div class="w-12 h-12 bg-indigo-50 text-primary rounded-2xl flex items-center justify-center">
+
+                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+
+                </div>
+
+                <div>
+
+                    <h2 class="text-2xl sm:text-3xl font-bold">
+                        Places — Joylar
+                    </h2>
+
+                    <p class="text-sm text-slate-400">
+                        IELTS Speaking Part 2
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="text-slate-500 max-w-2xl leading-7">
+
+                Ushbu bo'limda joylar haqida IELTS Speaking Part 2
+                savollarini, namunaviy javoblarni va foydali
+                iboralarni o'rganishingiz mumkin.
+
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <span class="text-sm text-slate-400">
+                        Jami savollar
+                    </span>
+
+                    <i data-lucide="layers" class="text-indigo-500"></i>
+
+                </div>
+
+                <h3 class="text-3xl font-bold">5</h3>
+
+            </div>
+
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <span class="text-sm text-slate-400">
+                        O'rganilgan
+                    </span>
+
+                    <i data-lucide="check-circle" class="text-green-500"></i>
+
+                </div>
+
+                <h3 id="completedCount"
+                    class="text-3xl font-bold text-primary">
+                    0
+                </h3>
+
+            </div>
+
+
+            <div class="col-span-2 sm:col-span-1 bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <span class="text-sm text-slate-400">
+                        Jarayon
+                    </span>
+
+                    <i data-lucide="chart-no-axes-column-increasing"
+                       class="text-purple-500"></i>
+
+                </div>
+
+                <h3 id="progressPercent" class="text-3xl font-bold">
+                    0%
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="relative mb-8">
+
+            <i data-lucide="search"
+               class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5">
+            </i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Savollarni qidirish..."
+                class="w-full bg-white border border-slate-200 rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-primary transition"
+            >
+
+        </div>
+
+
+        <!-- QUESTIONS TITLE -->
+
+        <div class="mb-5">
+
+            <h3 class="text-xl font-bold">
+                Barcha savollar
+            </h3>
+
+            <p class="text-sm text-slate-400 mt-1">
+                O'rganmoqchi bo'lgan savolingizni tanlang.
+            </p>
+
+        </div>
+
+
+        <!-- QUESTIONS CONTAINER -->
+
+        <div id="questionsContainer" class="space-y-5"></div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="border-t border-slate-200 bg-white mt-12">
+
+        <div class="max-w-7xl mx-auto px-5 py-6 text-center">
+
+            <p class="text-sm text-slate-400">
+                IELTS Speaking Preparation
+            </p>
+
+        </div>
+
+    </footer>
+
+</div>
+
+
+<script>
+
+// ======================================
+// QUESTIONS DATA
+// ======================================
+
+const questions = [
+
+{
+    id: 1,
+
+    title: "Describe your favorite place.",
+
+    task: "Sizning sevimli joyingiz haqida gapirib bering.",
+
+    points: [
+        "where it is,",
+        "how often you go there,",
+        "what you do there,",
+        "and explain why you like it."
+    ],
+
+    pointsUz: [
+        "U qayerda joylashganini.",
+        "U yerga qanchalik tez-tez borishingizni.",
+        "U yerda nima qilishingizni.",
+        "Nima uchun uni yoqtirishingizni."
+    ],
+
+    answer: `I would like to talk about my favorite place, which is a city park near my home. It is a large and beautiful park with many green trees, a lake, and walking paths. I usually go there two or three times a week, especially in the evenings. At the park, I like walking, reading books, and sometimes meeting my friends. I like this place because it is quiet, clean, and helps me relax after a busy day. It is also a great place to enjoy nature and get some fresh air.`,
+
+    translation: `Men o'zimning sevimli joyim haqida gapirmoqchiman, bu uyim yaqinidagi shahar bog'i. Bu katta va chiroyli bog' bo'lib, unda ko'plab yashil daraxtlar, ko'l va sayr qilish yo'lakchalari bor. Men odatda haftada ikki yoki uch marta, ayniqsa kechqurun u yerga boraman. Bog'da sayr qilishni, kitob o'qishni va ba'zan do'stlarim bilan uchrashishni yoqtiraman. Bu joyni yoqtirishimning sababi — u tinch, toza va band kundan keyin dam olishimga yordam beradi. Shuningdek, u tabiatdan bahramand bo'lish va toza havo olish uchun ham ajoyib joy.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is a ...", "Bu ... (joy turi, masalan, bog', tog' va hokazo)."],
+        ["It is located ...", "U ...da joylashgan."],
+        ["I usually go there ...", "Men odatda u yerga ... boraman."],
+        ["At the park, I like ...", "U yerda men ... qilishni yoqtiraman."],
+        ["I like this place because ...", "Bu joyni yoqtirishimning sababi ..."],
+        ["It is a great place to ...", "Bu ... uchun ajoyib joy."]
+    ]
+},
+
+{
+    id: 2,
+
+    title: "Describe a place you would like to visit.",
+
+    task: "Siz tashrif buyurishni xohlagan bir joy haqida gapirib bering.",
+
+    points: [
+        "where it is,",
+        "when you would like to go there,",
+        "what you want to do there,",
+        "and explain why you would like to visit it."
+    ],
+
+    pointsUz: [
+        "U qayerda joylashganini.",
+        "U yerga qachon borishni xohlayotganingizni.",
+        "U yerda nima qilishni istashingizni.",
+        "Nima uchun bu joyga borishni xohlayotganingizni."
+    ],
+
+    answer: `I would like to talk about a place I would like to visit, and that is Japan. It is an island country in East Asia, known for its modern technology, beautiful cities, and rich culture. I would like to visit Japan next year, perhaps during the spring, because it is the best time to see cherry blossoms. There, I want to explore famous places like Tokyo, Kyoto, and Mount Fuji. I also want to try Japanese food, learn about their traditions, and experience their unique lifestyle. I would like to visit Japan because it combines advanced technology with a deep and interesting culture, and I believe it would be an unforgettable experience.`,
+
+    translation: `Men tashrif buyurishni xohlagan bir joy haqida gapirmoqchiman, bu — Yaponiya. U Sharqiy Osiyodagi orol davlati bo'lib, zamonaviy texnologiyasi, chiroyli shaharlari va boy madaniyati bilan mashhur. Men Yaponiyaga kelasi yili, ehtimol bahor faslida borishni xohlayman, chunki bu sakura gullash mavsumi va u yerda tabiat juda go'zal bo'ladi. U yerda Tokio, Kioto va Fudzi tog'i kabi mashhur joylarni ko'rishni, yapon taomlarini tatib ko'rishni, ularning an'analari haqida ko'proq bilishni va o'ziga xos turmush tarzini his qilishni istayman. Men Yaponiyaga borishni xohlayman, chunki u zamonaviy texnologiya va chuqur, qiziqarli madaniyatni o'zida mujassam etgan va bu men uchun unutilmas tajriba bo'ladi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is an island country ...", "U orol davlati ..."],
+        ["It is known for ...", "U ... bilan mashhur."],
+        ["I would like to visit ...", "Men ...ga tashrif buyurishni xohlayman."],
+        ["I want to explore ...", "Men ... kabi joylarni ko'rishni istayman."],
+        ["I also want to ...", "Men, shuningdek, ... istayman."],
+        ["I would like to visit it because ...", "Men bu joyga borishni xohlayman, chunki ..."]
+    ]
+},
+
+{
+    id: 3,
+
+    title: "Describe a beautiful place in your country.",
+
+    task: "Mamlakatingizdagi go'zal bir joy haqida gapirib bering.",
+
+    points: [
+        "where it is,",
+        "how you know about it,",
+        "what it is like,",
+        "and explain why it is a beautiful place."
+    ],
+
+    pointsUz: [
+        "U qayerda joylashganini.",
+        "U haqida qanday bilganingizni.",
+        "U qanday joy ekanini.",
+        "Nima uchun bu joy go'zal ekanini."
+    ],
+
+    answer: `I would like to talk about a beautiful place in my country, and that is Chorvoq. It is located in the Tashkent region, about one hour from the city center. I first learned about it from my family, and later I visited it myself. Chorvoq is a very picturesque place with a large blue lake, green mountains, and fresh air. It is a great place for relaxing, having a picnic, and spending time with family or friends. I think it is a beautiful place because it combines stunning nature, a calm atmosphere, and a chance to escape from the busy city life.`,
+
+    translation: `Mamlakatimizdagi go'zal bir joy haqida gapirmoqchiman, bu — Chorvoq. U Toshkent viloyatida, shahar markazidan taxminan bir soatlik masofada joylashgan. Men bu joy haqida avval oilamdan eshitganman, keyinchalik o'zim ham u yerga borganman. Chorvoq juda manzarali joy bo'lib, unda katta ko'l, yashil tog'lar va toza havo bor. U dam olish, tabiat qo'ynida piknik qilish va oila yoki do'stlar bilan vaqt o'tkazish uchun ajoyib joy. Menimcha, bu joy go'zal, chunki u betakror tabiat, osoyishta muhit va shahar shovqinidan biroz chetga chiqish imkoniyatini beradi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is located in ...", "U ...da joylashgan."],
+        ["I first learned about it ...", "Men bu joy haqida ... bildim."],
+        ["It is a ... place with ...", "U ... joy bo'lib, unda ... bor."],
+        ["It is a great place for ...", "U ... uchun ajoyib joy."],
+        ["I think it is a beautiful place ...", "Menimcha, bu joy go'zal, chunki ..."],
+        ["It combines ...", "U ...ni o'zida mujassam etadi."]
+    ]
+},
+
+{
+    id: 4,
+
+    title: "Describe a place where you like to study.",
+
+    task: "Siz o'qishni yaxshi ko'radigan bir joy haqida gapirib bering.",
+
+    points: [
+        "where it is,",
+        "how often you go there,",
+        "what it is like,",
+        "and explain why you like to study there."
+    ],
+
+    pointsUz: [
+        "U qayerda joylashganini.",
+        "U yerga qanchalik tez-tez borishingizni.",
+        "U qanday joy ekanini.",
+        "Nima uchun u yerda o'qishni yoqtirishingizni."
+    ],
+
+    answer: `I would like to talk about a place where I like to study, and that is a library near my home. It is located in the city center, about 15 minutes from my house. I usually go there 3–4 times a week, especially when I need to prepare for exams or work on my projects. The library is quiet, clean, and comfortable. It has a good collection of books, free Wi-Fi, and a friendly atmosphere. I like to study there because it helps me concentrate, stay productive, and learn without any distractions.`,
+
+    translation: `Men o'qishni yaxshi ko'radigan joy haqida gapirmoqchiman, u — uyim yaqinidagi kutubxona. U shahar markazida, uyimdan taxminan 15 daqiqa masofada joylashgan. Men odatda u yerga haftasiga 3–4 marta boraman, ayniqsa imtihonlarga tayyorlanish yoki loyihalarim ustida ishlash kerak bo'lganda. Kutubxona tinch, toza va qulay. U yerda kitoblarning yaxshi to'plami, bepul Wi-Fi va do'stona muhit bor. Men u yerda o'qishni yoqtiraman, chunki u menga diqqatni jamlashga, samarali ishlashga va chalg'imasdan o'rganishga yordam beradi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is located in ...", "U ...da joylashgan."],
+        ["I usually go there ...", "Men odatda u yerga ... boraman."],
+        ["The library / place is ...", "U ... (tinch, qulay, toza va hokazo)."],
+        ["It has ...", "U yerda ... bor."],
+        ["I like to study there because ...", "Men u yerda o'qishni yoqtiraman, chunki ..."],
+        ["It helps me ...", "U menga ... yordam beradi."]
+    ]
+},
+
+{
+    id: 5,
+
+    title: "Describe a city you would like to live in.",
+
+    task: "Siz yashashni xohlagan bir shahar haqida gapirib bering.",
+
+    points: [
+        "which city it is,",
+        "how you know about it,",
+        "what it is like,",
+        "and explain why you would like to live there."
+    ],
+
+    pointsUz: [
+        "Qaysi shahar ekanini.",
+        "U haqida qanday bilganingizni.",
+        "U qanday shahar ekanini.",
+        "Nima uchun u yerda yashashni xohlayotganingizni."
+    ],
+
+    answer: `I would like to talk about a city I would like to live in, and that is Seoul, the capital of South Korea. I know about Seoul from the internet, YouTube videos, and stories from people who have lived there. It is a modern, clean, and well-organized city with advanced technology, good transportation, and many opportunities for study and work. I would like to live there because it has top universities, a safe environment, and a high quality of life. I also like its culture, food, and the balance between city life and nature.`,
+
+    translation: `Men yashashni xohlagan shahar haqida gapirmoqchiman, u — Janubiy Koreyaning poytaxti Seul shahri. Men Seul haqida internet, YouTube videolari va u yerda yashagan odamlarning hikoyalari orqali bilaman. Bu zamonaviy, toza va yaxshi tashkil etilgan shahar bo'lib, unda rivojlangan texnologiya, qulay transport va o'qish hamda ishlash uchun ko'plab imkoniyatlar mavjud. Men u yerda yashashni xohlayman, chunki u yerda nufuzli universitetlar, xavfsiz muhit va yuqori hayot sifati bor. Shuningdek, men uning madaniyati, taomlari va shahar hayoti bilan tabiatning uyg'unligiga ham juda qiziqaman.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["The city I would like to live in is ...", "Men yashashni xohlagan shahar — ..."],
+        ["I know about it from ...", "Men u haqida ... orqali bilaman."],
+        ["It is a ... city.", "U ... (zamonaviy, toza, qulay va hokazo) shahar."],
+        ["It has ...", "U yerda ... bor."],
+        ["I would like to live there because ...", "Men u yerda yashashni xohlayman, chunki ..."],
+        ["I also like ...", "Men, shuningdek, ... yoqtiraman."]
+    ]
+}
+
+];
+
+
+// ======================================
+// LOCAL STORAGE
+// ======================================
+
+function getCompleted() {
+
+    return JSON.parse(
+        localStorage.getItem("part2-places-completed") || "[]"
+    );
+
+}
+
+
+// ======================================
+// STATISTICS
+// ======================================
+
+function updateStats() {
+
+    const completed = getCompleted();
+
+    document.getElementById("completedCount").textContent =
+        completed.length;
+
+    const percent = Math.round(
+        (completed.length / questions.length) * 100
+    );
+
+    document.getElementById("progressPercent").textContent =
+        percent + "%";
+
+}
+
+
+// ======================================
+// RENDER QUESTIONS
+// ======================================
+
+const container = document.getElementById("questionsContainer");
+
+function renderQuestions(data) {
+
+    container.innerHTML = "";
+
+    if (data.length === 0) {
+
+        container.innerHTML = `
+
+            <div class="bg-white rounded-2xl p-10 text-center border border-slate-200">
+
+                <i data-lucide="search-x"
+                   class="w-12 h-12 mx-auto text-slate-300 mb-3">
+                </i>
+
+                <h3 class="font-bold text-lg">
+                    Savol topilmadi
+                </h3>
+
+                <p class="text-slate-400 text-sm mt-2">
+                    Boshqa kalit so'z bilan qidirib ko'ring.
+                </p>
+
+            </div>
+
+        `;
+
+        lucide.createIcons();
+
+        return;
+    }
+
+    const completed = getCompleted();
+
+    data.forEach(q => {
+
+        const isCompleted = completed.includes(q.id);
+
+        const card = document.createElement("div");
+
+        card.className =
+            "bg-white border border-slate-200 rounded-2xl overflow-hidden";
+
+        card.innerHTML = `
+
+            <!-- HEADER -->
+
+            <div class="p-5 sm:p-6">
+
+                <div class="flex items-start justify-between gap-4">
+
+                    <div class="flex gap-3">
+
+                        <div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-primary flex items-center justify-center font-bold">
+
+                            ${String(q.id).padStart(2, "0")}
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-bold text-lg sm:text-xl leading-snug">
+                                ${q.title}
+                            </h3>
+
+                            <p class="text-sm text-slate-400 mt-2">
+                                ${q.task}
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <button
+                        onclick="toggleComplete(${q.id})"
+                        class="shrink-0 w-10 h-10 rounded-xl flex items-center justify-center
+                        ${isCompleted ? 'bg-green-50 text-green-600' : 'bg-slate-50 text-slate-400'}">
+
+                        <i data-lucide="${isCompleted ? 'check-circle' : 'circle'}"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- CUE CARD -->
+
+                <div class="mt-6 bg-indigo-50/60 rounded-xl p-5">
+
+                    <div class="flex items-center gap-2 text-primary font-bold mb-4">
+
+                        <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+
+                        Cue Card
+
+                    </div>
+
+                    <h4 class="font-semibold text-slate-800 mb-4">
+                        ${q.title}
+                    </h4>
+
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
+                        You should say:
+                    </p>
+
+                    <div class="space-y-3">
+
+                        ${q.points.map((point, i) => `
+
+                            <div class="flex gap-3 items-start">
+
+                                <i data-lucide="${['map-pin','calendar','star','check-circle'][i]}"
+                                   class="w-5 h-5 text-primary shrink-0 mt-0.5">
+                                </i>
+
+                                <span class="text-sm sm:text-base text-slate-700">
+                                    ${point}
+                                </span>
+
+                            </div>
+
+                        `).join("")}
+
+                    </div>
+
+                </div>
+
+
+                <!-- TASK TRANSLATION -->
+
+                <div class="mt-5">
+
+                    <button
+                        onclick="toggleSection(this)"
+                        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                        <span class="flex items-center gap-2 text-pink-600">
+
+                            <i data-lucide="languages" class="w-5 h-5"></i>
+
+                            Vazifa tarjimasi
+
+                        </span>
+
+                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                    </button>
+
+                    <div class="hidden mt-4 bg-pink-50 rounded-xl p-4">
+
+                        <p class="font-medium mb-3">
+                            ${q.task}
+                        </p>
+
+                        <p class="text-xs font-bold text-slate-500 mb-2">
+                            Quyidagilarni aytishingiz kerak:
+                        </p>
+
+                        <ul class="space-y-2">
+
+                            ${q.pointsUz.map(point => `
+
+                                <li class="flex gap-2 text-sm text-slate-600">
+
+                                    <i data-lucide="check"
+                                       class="w-4 h-4 text-pink-500 shrink-0 mt-0.5">
+                                    </i>
+
+                                    ${point}
+
+                                </li>
+
+                            `).join("")}
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SAMPLE ANSWER -->
+
+                <div class="mt-6">
+
+                    <div class="flex items-center justify-between mb-3">
+
+                        <h4 class="flex items-center gap-2 font-bold text-slate-800">
+
+                            <i data-lucide="message-square"
+                               class="w-5 h-5 text-primary">
+                            </i>
+
+                            Sample Answer
+
+                        </h4>
+
+                        <button
+                            onclick="copyText(this)"
+                            data-copy="${encodeURIComponent(q.answer)}"
+                            class="text-xs flex items-center gap-1 text-primary font-semibold">
+
+                            <i data-lucide="copy" class="w-4 h-4"></i>
+
+                            Nusxalash
+
+                        </button>
+
+                    </div>
+
+                    <div class="bg-slate-50 border border-slate-100 rounded-xl p-5">
+
+                        <p class="text-sm sm:text-base leading-8 text-slate-700">
+                            ${q.answer}
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ANSWER TRANSLATION -->
+
+                <div class="mt-5">
+
+                    <button
+                        onclick="toggleSection(this)"
+                        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                        <span class="flex items-center gap-2 text-primary">
+
+                            <i data-lucide="languages" class="w-5 h-5"></i>
+
+                            Javob tarjimasi
+
+                        </span>
+
+                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                    </button>
+
+                    <div class="hidden mt-4 bg-indigo-50/60 rounded-xl p-5">
+
+                        <p class="text-sm sm:text-base leading-8 text-slate-700">
+                            ${q.translation}
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- USEFUL PHRASES -->
+
+                <div class="mt-5">
+
+                    <button
+                        onclick="toggleSection(this)"
+                        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                        <span class="flex items-center gap-2 text-amber-600">
+
+                            <i data-lucide="book-marked" class="w-5 h-5"></i>
+
+                            Foydali iboralar
+
+                        </span>
+
+                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                    </button>
+
+                    <div class="hidden mt-4 border border-slate-100 rounded-xl overflow-hidden">
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2">
+
+                            ${q.phrases.map((phrase, index) => `
+
+                                <div class="p-4 border-b border-slate-100
+                                    ${index % 2 === 0 ? 'sm:border-r' : ''}">
+
+                                    <p class="font-semibold text-sm text-slate-800 mb-2">
+                                        ${phrase[0]}
+                                    </p>
+
+                                    <div class="flex items-start gap-2">
+
+                                        <i data-lucide="arrow-right"
+                                           class="w-4 h-4 text-primary shrink-0 mt-0.5">
+                                        </i>
+
+                                        <p class="text-sm text-slate-500">
+                                            ${phrase[1]}
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            `).join("")}
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COMPLETE BUTTON -->
+
+                <div class="mt-6 pt-5 border-t border-slate-100">
+
+                    <button
+                        onclick="toggleComplete(${q.id})"
+                        class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 transition
+                        ${isCompleted
+                            ? 'bg-green-50 text-green-600'
+                            : 'bg-primary text-white hover:bg-indigo-700'}">
+
+                        <i data-lucide="${isCompleted ? 'check-circle' : 'check'}"
+                           class="w-5 h-5">
+                        </i>
+
+                        ${isCompleted ? "O'rganildi" : "O'rganildi deb belgilash"}
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        `;
+
+        container.appendChild(card);
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+// ======================================
+// TOGGLE SECTION
+// ======================================
+
+function toggleSection(button) {
+
+    const content = button.nextElementSibling;
+
+    content.classList.toggle("hidden");
+
+    const icon = button.querySelector("i");
+
+    icon.setAttribute(
+        "data-lucide",
+        content.classList.contains("hidden")
+            ? "chevron-down"
+            : "chevron-up"
+    );
+
+    lucide.createIcons();
+
+}
+
+
+// ======================================
+// COMPLETE QUESTION
+// ======================================
+
+function toggleComplete(id) {
+
+    let completed = getCompleted();
+
+    if (completed.includes(id)) {
+
+        completed = completed.filter(item => item !== id);
+
+    } else {
+
+        completed.push(id);
+
+    }
+
+    localStorage.setItem(
+        "part2-places-completed",
+        JSON.stringify(completed)
+    );
+
+    updateStats();
+
+    renderQuestions(filterQuestions());
+
+}
+
+
+// ======================================
+// SEARCH
+// ======================================
+
+function filterQuestions() {
+
+    const search = document
+        .getElementById("searchInput")
+        .value
+        .toLowerCase()
+        .trim();
+
+    return questions.filter(q => {
+
+        return (
+            q.title.toLowerCase().includes(search) ||
+            q.task.toLowerCase().includes(search) ||
+            q.answer.toLowerCase().includes(search)
+        );
+
+    });
+
+}
+
+
+document
+    .getElementById("searchInput")
+    .addEventListener("input", () => {
+
+        renderQuestions(filterQuestions());
+
+    });
+
+function copyText(button) {
+
+    const text = decodeURIComponent(button.dataset.copy);
+
+    navigator.clipboard.writeText(text).then(() => {
+
+        const oldText = button.innerHTML;
+
+        button.innerHTML = `
+            <i data-lucide="check" class="w-4 h-4"></i>
+            Nusxalandi
+        `;
+
+        lucide.createIcons();
+
+        setTimeout(() => {
+
+            button.innerHTML = oldText;
+
+            lucide.createIcons();
+
+        }, 1500);
+
+    });
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

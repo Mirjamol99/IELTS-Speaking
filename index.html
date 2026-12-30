@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IELTS Speaking | O'rganish platformasi</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        background: '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background text-gray-900 antialiased">
+
+    <div class="min-h-screen flex">
+
+        <!-- CHAP MENYU -->
+        <aside class="hidden md:flex fixed top-0 left-0 w-64 h-screen bg-white border-r border-gray-200 flex-col p-6 z-40">
+
+            <!-- LOGO -->
+            <a href="index.html" class="flex items-center gap-3 mb-12">
+
+                <div class="w-11 h-11 bg-indigo-600 rounded-2xl flex items-center justify-center text-white text-xl font-bold">
+                    I
+                </div>
+
+                <div>
+                    <h1 class="font-bold text-lg">IELTS Speaking</h1>
+                    <p class="text-xs text-gray-400">Ingliz tilini o‘rganing</p>
+                </div>
+
+            </a>
+
+
+            <!-- ASOSIY MENYU -->
+            <p class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4 px-3">
+                Asosiy menyu
+            </p>
+
+            <nav class="space-y-2">
+
+                <a href="index.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl bg-indigo-50 text-indigo-600 font-semibold">
+                    <span class="text-xl">⌂</span>
+                    Bosh sahifa
+                </a>
+
+                <a href="pages/part1.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100 transition">
+                    <span class="font-bold text-sm">01</span>
+                    Speaking Part 1
+                </a>
+
+                <a href="pages/part2.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100 transition">
+                    <span class="font-bold text-sm">02</span>
+                    Speaking Part 2
+                </a>
+
+                <a href="pages/part3.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100 transition">
+                    <span class="font-bold text-sm">03</span>
+                    Speaking Part 3
+                </a>
+
+            </nav>
+
+
+            <!-- SHAXSIY BO'LIM -->
+            <p class="text-xs font-bold text-gray-400 uppercase tracking-wider mt-10 mb-4 px-3">
+                Shaxsiy
+            </p>
+
+            <nav class="space-y-2">
+
+                <a href="pages/favorites.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100 transition">
+                    <span class="text-xl">☆</span>
+                    Sevimlilar
+                </a>
+
+                <a href="pages/profile.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100 transition">
+                    <span class="text-xl">◉</span>
+                    Profilim
+                </a>
+
+            </nav>
+
+
+            <!-- PASTKI QISM -->
+            <div class="mt-auto bg-indigo-50 rounded-2xl p-4">
+
+                <p class="font-bold text-sm text-indigo-900">
+                    Har kuni mashq qiling!
+                </p>
+
+                <p class="text-xs text-indigo-600 mt-2 leading-relaxed">
+                    Kichik qadamlar katta natijalarga olib keladi.
+                </p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ASOSIY SAHIFA -->
+        <main class="flex-1 md:ml-64 min-w-0 pb-24 md:pb-10">
+
+
+            <!-- YUQORI PANEL -->
+            <header class="bg-white border-b border-gray-200 px-5 md:px-10 py-5 sticky top-0 z-30">
+
+                <div class="max-w-6xl mx-auto flex items-center justify-between">
+
+                    <div>
+                        <p class="text-xs text-gray-400 font-medium">
+                            IELTS SPEAKING PLATFORMASI
+                        </p>
+
+                        <h2 class="text-xl md:text-2xl font-bold mt-1">
+                            Bosh sahifa
+                        </h2>
+                    </div>
+
+                    <a href="pages/profile.html"
+                       class="w-11 h-11 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">
+                        M
+                    </a>
+
+                </div>
+
+            </header>
+
+
+            <!-- KONTENT -->
+            <div class="max-w-6xl mx-auto px-5 md:px-10 py-8">
+
+
+                <!-- SALOMLASHISH -->
+                <section class="mb-9">
+
+                    <p class="text-gray-400 text-sm mb-2">
+                        Xush kelibsiz! 
+                    </p>
+
+                    <h1 class="text-3xl md:text-4xl font-bold tracking-tight">
+                        IELTS Speaking'ga
+                        <span class="text-indigo-600">tayyormisiz?</span>
+                    </h1>
+
+                    <p class="text-gray-500 mt-3 max-w-xl leading-relaxed">
+                        Ingliz tilida erkin gapirishni o‘rganing.
+                        Har kuni yangi savollar, namunaviy javoblar
+                        va foydali iboralar bilan mashq qiling.
+                    </p>
+
+                </section>
+
+
+                <!-- BANNER -->
+                <section class="bg-indigo-600 rounded-3xl p-6 md:p-9 text-white mb-9 relative overflow-hidden">
+
+                    <div class="relative z-10 max-w-xl">
+
+                        <span class="bg-white/15 text-xs font-semibold px-3 py-2 rounded-full">
+                            SIZNING O‘QUV MAYDONINGIZ
+                        </span>
+
+                        <h2 class="text-2xl md:text-3xl font-bold mt-5">
+                            IELTS sari birinchi qadamni tashlang!
+                        </h2>
+
+                        <p class="text-indigo-100 mt-3 text-sm md:text-base leading-relaxed">
+                            Speaking bo‘yicha bilimlaringizni oshiring,
+                            yangi so‘zlarni o‘rganing va o‘z ustingizda ishlang.
+                        </p>
+
+                        <a href="pages/part1.html"
+                           class="inline-flex items-center gap-2 bg-white text-indigo-600 font-bold px-6 py-3 rounded-xl mt-6 hover:bg-indigo-50 transition">
+
+                            Boshlash
+
+                            <span>→</span>
+
+                        </a>
+
+                    </div>
+
+                    <div class="absolute -right-10 -bottom-20 w-64 h-64 bg-white/10 rounded-full"></div>
+
+                    <div class="absolute right-16 -top-16 w-40 h-40 bg-white/10 rounded-full"></div>
+
+                </section>
+
+
+                <!-- NATIJALAR -->
+                <section class="mb-10">
+
+                    <div class="flex items-center justify-between mb-4">
+
+                        <div>
+                            <h3 class="text-xl font-bold">
+                                Mening natijalarim
+                            </h3>
+
+                            <p class="text-sm text-gray-400 mt-1">
+                                O‘rganish jarayoningiz
+                            </p>
+                        </div>
+
+                        <span id="progress-percent"
+                              class="text-indigo-600 font-bold text-xl">
+                            0%
+                        </span>
+
+                    </div>
+
+
+                    <div class="bg-white border border-gray-200 rounded-2xl p-5">
+
+                        <div class="w-full h-3 bg-gray-100 rounded-full overflow-hidden">
+
+                            <div id="progress-bar"
+                                 class="h-full bg-indigo-600 rounded-full transition-all duration-500"
+                                 style="width: 0%">
+                            </div>
+
+                        </div>
+
+                        <p class="text-sm text-gray-500 mt-3">
+                            <span id="learned-count">0</span> ta savol o‘rganildi
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- SPEAKING BO'LIMLARI -->
+                <section class="mb-10">
+
+                    <div class="mb-5">
+
+                        <h3 class="text-xl font-bold">
+                            Speaking bo‘limlari
+                        </h3>
+
+                        <p class="text-sm text-gray-400 mt-1">
+                            O‘zingizga kerakli bo‘limni tanlang.
+                        </p>
+
+                    </div>
+
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+
+                        <!-- PART 1 -->
+                        <a href="pages/part1.html"
+                           class="group bg-white border border-gray-200 rounded-2xl p-6 hover:border-indigo-300 hover:shadow-lg transition">
+
+                            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-lg">
+                                01
+                            </div>
+
+                            <h4 class="font-bold text-lg mt-5">
+                                Speaking Part 1
+                            </h4>
+
+                            <p class="text-sm text-gray-500 mt-2 leading-relaxed">
+                                Kundalik hayot, oila, o‘qish, ish va qiziqishlar haqida savollar.
+                            </p>
+
+                            <div class="flex items-center justify-between mt-6">
+
+                                <span class="text-xs text-gray-400">
+                                    Kirish va tanishuv
+                                </span>
+
+                                <span class="text-indigo-600 font-semibold group-hover:translate-x-1 transition">
+                                    Boshlash →
+                                </span>
+
+                            </div>
+
+                        </a>
+
+
+                        <!-- PART 2 -->
+                        <a href="pages/part2.html"
+                           class="group bg-white border border-gray-200 rounded-2xl p-6 hover:border-indigo-300 hover:shadow-lg transition">
+
+                            <div class="w-12 h-12 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center font-bold text-lg">
+                                02
+                            </div>
+
+                            <h4 class="font-bold text-lg mt-5">
+                                Speaking Part 2
+                            </h4>
+
+                            <p class="text-sm text-gray-500 mt-2 leading-relaxed">
+                                Cue Card mavzulari va uzoqroq javob berish mashqlari.
+                            </p>
+
+                            <div class="flex items-center justify-between mt-6">
+
+                                <span class="text-xs text-gray-400">
+                                    Uzluksiz nutq
+                                </span>
+
+                                <span class="text-indigo-600 font-semibold group-hover:translate-x-1 transition">
+                                    Boshlash →
+                                </span>
+
+                            </div>
+
+                        </a>
+
+
+                        <!-- PART 3 -->
+                        <a href="pages/part3.html"
+                           class="group bg-white border border-gray-200 rounded-2xl p-6 hover:border-indigo-300 hover:shadow-lg transition">
+
+                            <div class="w-12 h-12 rounded-2xl bg-orange-50 text-orange-600 flex items-center justify-center font-bold text-lg">
+                                03
+                            </div>
+
+                            <h4 class="font-bold text-lg mt-5">
+                                Speaking Part 3
+                            </h4>
+
+                            <p class="text-sm text-gray-500 mt-2 leading-relaxed">
+                                Murakkabroq savollar, fikr bildirish va muhokama qilish.
+                            </p>
+
+                            <div class="flex items-center justify-between mt-6">
+
+                                <span class="text-xs text-gray-400">
+                                    Muhokama
+                                </span>
+
+                                <span class="text-indigo-600 font-semibold group-hover:translate-x-1 transition">
+                                    Boshlash →
+                                </span>
+
+                            </div>
+
+                        </a>
+
+
+                    </div>
+
+                </section>
+
+
+                <!-- TEZKOR KIRISH -->
+                <section>
+
+                    <h3 class="text-xl font-bold mb-5">
+                        Tezkor kirish
+                    </h3>
+
+                    <div class="grid grid-cols-2 gap-4">
+
+
+                        <a href="pages/favorites.html"
+                           class="bg-white border border-gray-200 rounded-2xl p-5 hover:bg-gray-50 transition">
+
+                            <span class="text-2xl">☆</span>
+
+                            <h4 class="font-semibold mt-3">
+                                Sevimlilar
+                            </h4>
+
+                            <p class="text-xs text-gray-400 mt-1">
+                                Saqlangan savollar
+                            </p>
+
+                        </a>
+
+
+                        <a href="pages/profile.html"
+                           class="bg-white border border-gray-200 rounded-2xl p-5 hover:bg-gray-50 transition">
+
+                            <span class="text-2xl">◉</span>
+
+                            <h4 class="font-semibold mt-3">
+                                Profilim
+                            </h4>
+
+                            <p class="text-xs text-gray-400 mt-1">
+                                Shaxsiy natijalar
+                            </p>
+
+                        </a>
+
+
+                    </div>
+
+                </section>
+
+
+                <!-- FOOTER -->
+                <footer class="text-center text-xs text-gray-400 mt-12">
+                    IELTS Speaking © 2026 | Bilim olishda davom eting!
+                </footer>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- TELEFON UCHUN PASTKI MENYU -->
+    <nav class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 z-50">
+
+        <div class="grid grid-cols-5 h-[70px] items-center">
+
+            <a href="index.html"
+               class="flex flex-col items-center justify-center gap-1 text-indigo-600">
+
+                <span class="text-xl">⌂</span>
+
+                <span class="text-[10px] font-semibold">
+                    Bosh sahifa
+                </span>
+
+            </a>
+
+
+            <a href="pages/part1.html"
+               class="flex flex-col items-center justify-center gap-1 text-gray-400">
+
+                <span class="text-lg font-bold">01</span>
+
+                <span class="text-[10px]">
+                    Part 1
+                </span>
+
+            </a>
+
+
+            <a href="pages/part2.html"
+               class="flex flex-col items-center justify-center gap-1 text-gray-400">
+
+                <span class="text-lg font-bold">02</span>
+
+                <span class="text-[10px]">
+                    Part 2
+                </span>
+
+            </a>
+
+
+            <a href="pages/part3.html"
+               class="flex flex-col items-center justify-center gap-1 text-gray-400">
+
+                <span class="text-lg font-bold">03</span>
+
+                <span class="text-[10px]">
+                    Part 3
+                </span>
+
+            </a>
+
+
+            <a href="pages/profile.html"
+               class="flex flex-col items-center justify-center gap-1 text-gray-400">
+
+                <span class="text-xl">◉</span>
+
+                <span class="text-[10px]">
+                    Profil
+                </span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // O'rganilgan savollarni yuklash
+
+        function loadProgress() {
+
+            const learned = JSON.parse(
+                localStorage.getItem('ieltsLearned') || '[]'
+            );
+
+            const total = 100;
+
+            const percent = Math.min(
+                Math.round((learned.length / total) * 100),
+                100
+            );
+
+            document.getElementById('progress-percent').textContent =
+                percent + '%';
+
+            document.getElementById('progress-bar').style.width =
+                percent + '%';
+
+            document.getElementById('learned-count').textContent =
+                learned.length;
+
+        }
+
+        loadProgress();
+
+    </script>
+
+</body>
+</html>

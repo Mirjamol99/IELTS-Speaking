@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | IELTS Speaking Part 2</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+<div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+<a href="../../pages/part2.html"
+class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+<i data-lucide="arrow-left"></i>
+</a>
+<div>
+<p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+<h1 class="text-xl font-bold">Education</h1>
+</div>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+<div class="mb-8">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center">
+<i data-lucide="graduation-cap" class="w-6 h-6"></i>
+</div>
+<div>
+<h2 class="text-2xl sm:text-3xl font-bold">Education — Ta'lim</h2>
+<p class="text-sm text-slate-400">IELTS Speaking Part 2</p>
+</div>
+</div>
+<p class="text-slate-500 mt-3">
+Ta'lim, fanlar, kurslar, darslar va o'qituvchilar haqida 5 ta savol.
+</p>
+</div>
+
+<!-- STATISTICS -->
+
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+<h3 class="text-3xl font-bold">5</h3>
+</div>
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">O'rganilgan</p>
+<h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+</div>
+
+<div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jarayon</p>
+<h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+</div>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="relative mb-8">
+<i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+<input id="searchInput"
+type="text"
+placeholder="Savollarni qidirish..."
+class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500">
+</div>
+
+<h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+<p class="text-sm text-slate-400 mb-5">
+Savolni tanlang va javobni o'rganing.
+</p>
+
+<div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+IELTS Speaking Preparation
+</div>
+</footer>
+
+<script>
+
+const questions = [
+
+{
+id:1,
+title:"Describe a subject you enjoyed studying.",
+task:"Siz yoqtirib o'rgangan bir fan haqida gapirib bering.",
+
+points:[
+"What the subject was",
+"When you studied it",
+"Why you enjoyed it",
+"And how it has helped you"
+],
+
+pointsUz:[
+"Qaysi fan ekanini",
+"Uni qachon o'rganganingizni",
+"Nima uchun uni yoqtirganingizni",
+"Va u sizga qanday yordam berganini"
+],
+
+answer:`I would like to talk about a subject I enjoyed studying. It was Computer Science, and I studied it in high school. I really enjoyed this subject because I am interested in technology and creating things, especially websites and applications. The lessons were practical, and I could build small projects using HTML, CSS, and JavaScript. It also helped me develop my problem-solving skills and become more creative. Thanks to this subject, I decided to become a software engineer, and now I am working on my own projects.`,
+
+translation:`Men yoqtirib o'rgangan bir fan haqida gapirmoqchiman. Bu — Informatika (Computer Science) fani va men uni maktabda o'rganganman. Men bu fanni juda yoqtirganman, chunki men texnologiyaga va yangi narsalar yaratishga, ayniqsa web-saytlar va ilovalar ishlab chiqishga qiziqaman. Darslar amaliy bo'lgan va men HTML, CSS va JavaScript yordamida kichik loyihalar yaratishim mumkin edi. Bu fan menga muammolarni hal qilish ko'nikmasini rivojlantirishga va yanada ijodkor bo'lishga yordam berdi. Aynan shu fan tufayli men dasturchi (software engineer) bo'lishga qaror qildim va hozir o'z loyihalarim ustida ishlayapman.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["It was ...","Bu ... edi."],
+["I studied it in ...","Men uni ... da o'rganganman."],
+["I really enjoyed it because ...","Men uni juda yoqtirganman, chunki ..."],
+["The lessons were ...","Darslar ... edi."],
+["It helped me ...","U menga ... yordam berdi."],
+["Thanks to this subject, I decided ...","Aynan shu fan tufayli men ... qaror qildim."]
+]
+
+},
+
+{
+id:2,
+title:"Describe a skill you want to learn.",
+task:"Siz o'rganishni xohlagan bir ko'nikma haqida gapirib bering.",
+
+points:[
+"What the skill is",
+"How you plan to learn it",
+"Why you want to learn it",
+"And how it will be useful for you"
+],
+
+pointsUz:[
+"Qaysi ko'nikma ekanini",
+"Uni qanday o'rganmoqchi ekaningizni",
+"Nima uchun uni o'rganishni xohlayotganingizni",
+"Va u sizga qanday foyda berishini"
+],
+
+answer:`I would like to talk about a skill I want to learn. It is public speaking. I plan to learn it by watching online courses, practicing regularly, and joining speaking clubs, such as an English speaking club. I want to learn this skill because it will help me communicate my ideas clearly, become more confident, and perform better in interviews, presentations, and the IELTS speaking test. In the future, it will be very useful for my studies, career, and personal growth.`,
+
+translation:`Men o'rganishni xohlagan bir ko'nikma haqida gapirmoqchiman. Bu — omma oldida nutq so'zlash (public speaking). Men bu ko'nikmani onlayn kurslar ko'rish, muntazam mashq qilish va ingliz tili suhbat klubi kabi speaking klublarga qo'shilish orqali o'rganmoqchiman. Men uni o'rganishni xohlayman, chunki u fikrlarimni aniq ifodalashga, o'zimga ishonchli bo'lishga va intervyu, taqdimotlar hamda IELTS Speaking testida yaxshiroq natija ko'rsatishga yordam beradi. Kelajakda bu ko'nikma mening ta'limim, karyeram va shaxsiy rivojlanishim uchun juda foydali bo'ladi.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["It is ...","Bu ... ."],
+["I plan to learn it by ...","Men uni ... orqali o'rganmoqchiman."],
+["I want to learn this skill because ...","Men bu ko'nikmani o'rganishni xohlayman, chunki ..."],
+["It will help me ...","U menga ... yordam beradi."],
+["In the future, it will be ...","Kelajakda u ... bo'ladi."]
+]
+
+},
+
+{
+id:3,
+title:"Describe a course you would like to take.",
+task:"Siz o'qishni xohlagan bir kurs haqida gapirib bering.",
+
+points:[
+"What the course is",
+"Where and how you would take it",
+"What you expect to learn from it",
+"And why it is important for you"
+],
+
+pointsUz:[
+"Qaysi kurs ekanini",
+"Uni qayerda va qanday o'qimoqchi ekaningizni",
+"Undan nimalarni o'rganishni kutayotganingizni",
+"Va u siz uchun nega muhim ekanini"
+],
+
+answer:`I would like to talk about a course I would like to take. It is a Full-Stack Web Development course. I plan to take it online from a well-known platform such as Udemy or Coursera. The course will teach me both front-end and back-end development, including HTML, CSS, JavaScript, React, Node.js, and database basics. I expect to improve my practical skills, build real projects, and gain more experience. This course is important for me because it will help me become a professional developer and open more career opportunities in the future.`,
+
+translation:`Men o'qishni xohlagan bir kurs haqida gapirmoqchiman. Bu — Full-Stack Web Development kursi. Men uni Udemy yoki Coursera kabi mashhur platformalar orqali onlayn tarzda o'qimoqchiman. Ushbu kurs menga front-end va back-end dasturlashni, jumladan HTML, CSS, JavaScript, React, Node.js va ma'lumotlar bazasi asoslarini o'rgatadi. Men bu kursdan amaliy ko'nikmalarimni yaxshilashni, real loyihalar yaratishni va ko'proq tajriba orttirishni kutyapman. Ushbu kurs menga professional dasturchi bo'lishimga va kelajakda ko'proq ish imkoniyatlariga ega bo'lishimga yordam berishi uchun juda muhim.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["It is a course on/about ...","Bu ... bo'yicha kurs."],
+["I plan to take it ...","Men uni ... tarzda o'qimoqchiman."],
+["The course will teach me ...","Ushbu kurs menga ... o'rgatadi."],
+["I expect to ...","Men ... ni kutyapman."],
+["This course is important for me because ...","Ushbu kurs men uchun muhim, chunki ..."]
+]
+
+},
+
+{
+id:4,
+title:"Describe an interesting lesson you remember.",
+task:"Siz eslaydigan qiziqarli bir dars haqida gapirib bering.",
+
+points:[
+"What the lesson was about",
+"When and where you had it",
+"Why it was interesting",
+"And what you learned from it"
+],
+
+pointsUz:[
+"Dars nima haqida bo'lganini",
+"Uni qachon va qayerda o'tganingizni",
+"U nega qiziqarli bo'lganini",
+"Va undan nimalarni o'rganganingizni"
+],
+
+answer:`I would like to talk about an interesting lesson I remember. It was a robotics lesson at my school last year. In this lesson, we learned how to build a simple robot and program it to move using basic coding. It was very interesting because it was practical, and we worked in teams, which made it more fun. I was really excited to see our robot move at the end. From this lesson, I learned the importance of teamwork, problem-solving, and how technology works in real life.`,
+
+translation:`Men eslaydigan qiziqarli bir dars haqida gapirmoqchiman. Bu o'tgan yili maktabimda bo'lgan robototexnika darsi edi. Ushbu darsda biz oddiy robot yaratishni va uni asosiy dasturlash yordamida harakatlantirishni o'rgandik. Bu dars juda qiziqarli bo'ldi, chunki u amaliy edi va biz jamoada ishladik, bu esa uni yanada qiziqarli qildi. Dars oxirida robotimiz harakatlanayotganini ko'rish meni juda hayajonlantirdi. Ushbu darsdan men jamoada ishlash, muammolarni hal qilish va texnologiya hayotda qanday ishlashini o'rgandim.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["It was a lesson about ...","Bu ... haqida bo'lgan dars edi."],
+["I had it ...","Men uni ... da o'tganman."],
+["It was interesting because ...","U qiziqarli edi, chunki ..."],
+["From this lesson, I learned ...","Ushbu darsdan men ... o'rgandim."],
+["It helped me ...","U menga ... yordam berdi."]
+]
+
+},
+
+{
+id:5,
+title:"Describe a teacher who influenced you.",
+task:"Sizga ta'sir ko'rsatgan bir o'qituvchi haqida gapirib bering.",
+
+points:[
+"Who the teacher is",
+"When and where you met them",
+"How they influenced you",
+"And why you are grateful to them"
+],
+
+pointsUz:[
+"O'qituvchi kim ekanini",
+"Uni qachon va qayerda taniganingizni",
+"U sizga qanday ta'sir ko'rsatganini",
+"Va nega unga minnatdor ekaningizni"
+],
+
+answer:`I would like to talk about a teacher who influenced me. He is my computer science teacher, Mr. Aziz. I met him in high school two years ago. He influenced me a lot because he always supported my interest in programming, gave me extra materials, and encouraged me to build my own projects. He also taught me to be patient, solve problems step by step, and never give up. Thanks to him, I became more confident and decided to continue my career in the IT field. I am very grateful to him for his guidance and motivation.`,
+
+translation:`Men menga ta'sir ko'rsatgan bir o'qituvchi haqida gapirmoqchiman. U — mening informatika o'qituvchim, Aziz janoblari. Men uni ikki yil oldin maktabda taniganman. U menga juda katta ta'sir ko'rsatgan, chunki u dasturlashga bo'lgan qiziqishimni har doim qo'llab-quvvatlagan, menga qo'shimcha materiallar bergan va o'z loyihalarimni yaratishga undagan. Shuningdek, u menga sabrli bo'lishni, muammolarni bosqichma-bosqich hal qilishni va hech qachon taslim bo'lmaslikni o'rgatgan. Uning tufayli men o'zimga ko'proq ishonch hosil qildim va kelajakda IT sohasida faoliyat yuritishni tanladim. Men unga bergan yo'l-yo'riqlari va motivatsiyasi uchun juda minnatdorman.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["He/She is ...","U ... ."],
+["I met him/her ...","Men uni ... da taniganman."],
+["He/She influenced me ...","U menga ... ta'sir ko'rsatgan."],
+["Thanks to him/her, I ...","Uning tufayli men ..."],
+["I am very grateful to him/her ...","Men unga ... uchun juda minnatdorman."]
+]
+
+}
+
+];
+
+
+// STORAGE
+
+function getCompleted(){
+return JSON.parse(
+localStorage.getItem("part2-education-completed") || "[]"
+);
+}
+
+
+// STATISTICS
+
+function updateStats(){
+
+const completed=getCompleted();
+
+document.getElementById("completedCount").textContent=completed.length;
+
+document.getElementById("progressPercent").textContent=
+Math.round(completed.length/questions.length*100)+"%";
+
+}
+
+
+// SECTION
+
+function section(title,icon,content,color){
+
+const backgrounds={
+pink:"bg-pink-50",
+indigo:"bg-indigo-50/60",
+amber:"bg-amber-50"
+};
+
+const textColors={
+pink:"text-pink-600",
+indigo:"text-indigo-600",
+amber:"text-amber-600"
+};
+
+return `
+<div class="mt-5">
+
+<button onclick="toggleSection(this)"
+class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+<span class="flex items-center gap-2 ${textColors[color]}">
+<i data-lucide="${icon}" class="w-5 h-5"></i>
+${title}
+</span>
+
+<i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+</button>
+
+<div class="hidden mt-4 ${backgrounds[color]} rounded-xl p-4">
+${content}
+</div>
+
+</div>
+`;
+
+}
+
+
+// RENDER
+
+const container=document.getElementById("questionsContainer");
+
+function renderQuestions(data){
+
+container.innerHTML="";
+
+if(!data.length){
+
+container.innerHTML=`
+<div class="bg-white border rounded-2xl p-10 text-center">
+<i data-lucide="search-x" class="w-12 h-12 mx-auto text-slate-300 mb-3"></i>
+<h3 class="font-bold text-lg">Savol topilmadi</h3>
+<p class="text-slate-400 text-sm mt-2">Boshqa kalit so'z bilan qidiring.</p>
+</div>`;
+
+lucide.createIcons();
+return;
+
+}
+
+const completed=getCompleted();
+
+data.forEach(q=>{
+
+const done=completed.includes(q.id);
+
+const card=document.createElement("div");
+
+card.className="bg-white border rounded-2xl overflow-hidden";
+
+card.innerHTML=`
+
+<div class="p-5 sm:p-6">
+
+<div class="flex items-start justify-between gap-3">
+
+<div class="flex gap-3">
+
+<div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold">
+${String(q.id).padStart(2,"0")}
+</div>
+
+<div>
+<h3 class="font-bold text-lg sm:text-xl">${q.title}</h3>
+<p class="text-sm text-slate-400 mt-2">${q.task}</p>
+</div>
+
+</div>
+
+<span class="text-green-600">
+${done?'<i data-lucide="check-circle"></i>':''}
+</span>
+
+</div>
+
+
+<!-- CUE CARD -->
+
+<div class="mt-6 bg-indigo-50/60 rounded-xl p-5">
+
+<div class="flex items-center gap-2 text-indigo-600 font-bold mb-4">
+<i data-lucide="clipboard-list"></i>
+Cue Card
+</div>
+
+<h4 class="font-semibold mb-4">${q.title}</h4>
+
+<p class="text-xs font-bold text-slate-400 mb-3">YOU SHOULD SAY:</p>
+
+<div class="space-y-3">
+
+${q.points.map((p,i)=>`
+<div class="flex gap-3 items-start">
+<i data-lucide="${['book-open','calendar','star','check-circle'][i]}" class="w-5 h-5 text-indigo-600 shrink-0"></i>
+<span class="text-sm sm:text-base">${p}</span>
+</div>
+`).join("")}
+
+</div>
+</div>
+
+
+<!-- TASK TRANSLATION -->
+
+${section("Vazifa tarjimasi","languages",`
+
+<p class="font-medium mb-3">${q.task}</p>
+
+<p class="font-bold text-xs text-slate-500 mb-3">
+Quyidagilarni aytishingiz kerak:
+</p>
+
+<ul class="space-y-2">
+${q.pointsUz.map(p=>`
+<li class="text-sm text-slate-600 flex gap-2">
+<span class="text-pink-500">✓</span>${p}
+</li>
+`).join("")}
+</ul>
+
+`,"pink")}
+
+
+<!-- SAMPLE ANSWER -->
+
+<div class="mt-6">
+
+<div class="flex items-center justify-between mb-3">
+
+<h4 class="font-bold flex items-center gap-2">
+<i data-lucide="message-square" class="text-indigo-600"></i>
+Sample Answer
+</h4>
+
+<button onclick="copyAnswer(this)"
+data-copy="${encodeURIComponent(q.answer)}"
+class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+<i data-lucide="copy" class="w-4 h-4"></i>
+Nusxalash
+</button>
+
+</div>
+
+<div class="bg-slate-50 border rounded-xl p-5">
+<p class="text-sm sm:text-base leading-8">${q.answer}</p>
+</div>
+
+</div>
+
+
+<!-- TRANSLATION -->
+
+${section("Javob tarjimasi","languages",`
+
+<p class="text-sm sm:text-base leading-8 text-slate-700">
+${q.translation}
+</p>
+
+`,"indigo")}
+
+
+<!-- PHRASES -->
+
+${section("Foydali iboralar","book-marked",`
+
+<div class="grid sm:grid-cols-2">
+
+${q.phrases.map((p,i)=>`
+
+<div class="p-4 border-b ${i%2===0?'sm:border-r':''}">
+
+<p class="font-semibold text-sm mb-2">${p[0]}</p>
+
+<p class="text-sm text-slate-500">→ ${p[1]}</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"amber")}
+
+
+<!-- COMPLETE -->
+
+<div class="mt-6 pt-5 border-t">
+
+<button onclick="toggleComplete(${q.id})"
+
+class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+
+${done?'bg-green-50 text-green-600':'bg-indigo-600 text-white hover:bg-indigo-700'}">
+
+<i data-lucide="${done?'check-circle':'check'}"></i>
+
+${done?"O'rganildi":"O'rganildi deb belgilash"}
+
+</button>
+
+</div>
+
+</div>
+`;
+
+container.appendChild(card);
+
+});
+
+lucide.createIcons();
+
+}
+
+
+// TOGGLE SECTION
+
+function toggleSection(button){
+
+const content=button.nextElementSibling;
+
+content.classList.toggle("hidden");
+
+const icon=button.querySelector("i:last-child");
+
+icon.setAttribute(
+"data-lucide",
+content.classList.contains("hidden")?"chevron-down":"chevron-up"
+);
+
+lucide.createIcons();
+
+}
+
+
+// COMPLETE
+
+function toggleComplete(id){
+
+let completed=getCompleted();
+
+if(completed.includes(id)){
+completed=completed.filter(x=>x!==id);
+}else{
+completed.push(id);
+}
+
+localStorage.setItem(
+"part2-education-completed",
+JSON.stringify(completed)
+);
+
+updateStats();
+renderQuestions(filterQuestions());
+
+}
+
+
+// SEARCH
+
+function filterQuestions(){
+
+const search=document.getElementById("searchInput").value.toLowerCase().trim();
+
+return questions.filter(q=>
+
+q.title.toLowerCase().includes(search) ||
+
+q.task.toLowerCase().includes(search) ||
+
+q.answer.toLowerCase().includes(search) ||
+
+q.translation.toLowerCase().includes(search)
+
+);
+
+}
+
+document.getElementById("searchInput").addEventListener("input",()=>{
+renderQuestions(filterQuestions());
+});
+
+
+// COPY
+
+function copyAnswer(button){
+
+const text=decodeURIComponent(button.dataset.copy);
+
+navigator.clipboard.writeText(text).then(()=>{
+
+const old=button.innerHTML;
+
+button.innerHTML="✓ Nusxalandi";
+
+setTimeout(()=>{
+button.innerHTML=old;
+lucide.createIcons();
+},1500);
+
+});
+
+}
+
+
+// INITIALIZE
+
+updateStats();
+renderQuestions(questions);
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

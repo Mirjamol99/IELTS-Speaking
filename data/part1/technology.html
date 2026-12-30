@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology | IELTS Speaking</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+<div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden md:flex fixed left-0 top-0 w-64 h-screen bg-white border-r flex-col p-6 z-40">
+
+        <a href="../../index.html" class="flex items-center gap-3 mb-12">
+            <div class="w-11 h-11 bg-indigo-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">
+                I
+            </div>
+
+            <div>
+                <h1 class="font-bold text-lg">IELTS Speaking</h1>
+                <p class="text-xs text-gray-400">O‘rganish platformasi</p>
+            </div>
+        </a>
+
+        <p class="text-xs font-bold text-gray-400 uppercase mb-4 px-3">
+            Asosiy menyu
+        </p>
+
+        <nav class="space-y-2">
+
+            <a href="../../index.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="house" class="w-5 h-5"></i>
+                Bosh sahifa
+            </a>
+
+            <a href="../../pages/part1.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl bg-indigo-50 text-indigo-600 font-semibold">
+                <i data-lucide="book-open" class="w-5 h-5"></i>
+                Speaking Part 1
+            </a>
+
+            <a href="../../pages/part2.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+                Speaking Part 2
+            </a>
+
+            <a href="../../pages/part3.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="messages-square" class="w-5 h-5"></i>
+                Speaking Part 3
+            </a>
+
+        </nav>
+
+        <div class="mt-auto bg-indigo-50 rounded-2xl p-4">
+            <p class="font-bold text-sm text-indigo-900">
+                Har kuni mashq qiling!
+            </p>
+            <p class="text-xs text-indigo-600 mt-2">
+                Bilim olishda davom eting.
+            </p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="flex-1 md:ml-64 min-w-0 pb-24">
+
+        <!-- HEADER -->
+        <header class="bg-white border-b px-5 md:px-10 py-5 sticky top-0 z-30">
+
+            <div class="max-w-5xl mx-auto flex items-center justify-between">
+
+                <div>
+                    <p class="text-xs text-gray-400">SPEAKING PART 1</p>
+                    <h2 class="text-xl font-bold mt-1">Technology</h2>
+                </div>
+
+                <a href="../../pages/part1.html"
+                   class="flex items-center gap-2 text-indigo-600 text-sm font-semibold">
+
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Orqaga</span>
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <div class="max-w-5xl mx-auto px-5 md:px-10 py-8">
+
+            <!-- TOPIC -->
+            <section class="mb-8">
+
+                <div class="flex items-center gap-3 mb-4">
+
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="monitor-smartphone" class="w-6 h-6"></i>
+                    </div>
+
+                    <div>
+                        <h1 class="text-2xl md:text-3xl font-bold">
+                            Technology
+                        </h1>
+
+                        <p class="text-sm text-gray-400">
+                            Texnologiya
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="text-sm text-gray-500 leading-relaxed">
+                    Ushbu mavzuda texnologiya, kompyuter, sun'iy intellekt
+                    va ularning kundalik hayotdagi ahamiyati haqida
+                    gapirishni o‘rganasiz.
+                </p>
+
+            </section>
+
+
+            <!-- PROGRESS -->
+            <section class="bg-white border rounded-2xl p-5 mb-8">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <div>
+                        <h3 class="font-bold">O‘rganish jarayoni</h3>
+                        <p class="text-xs text-gray-400 mt-1">
+                            Barcha 5 ta savolni o‘rganing.
+                        </p>
+                    </div>
+
+                    <span id="progress-text"
+                          class="font-bold text-indigo-600">
+                        0/5
+                    </span>
+
+                </div>
+
+                <div class="h-2 bg-gray-100 rounded-full overflow-hidden">
+
+                    <div id="progress-bar"
+                         class="h-full bg-indigo-600 rounded-full transition-all"
+                         style="width: 0%">
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUESTIONS -->
+            <div id="questions-container" class="space-y-8"></div>
+
+
+            <!-- NAVIGATION -->
+            <div class="flex justify-between items-center mt-10 gap-4">
+
+                <a href="home.html"
+                   class="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-indigo-600">
+
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    Home and Accommodation
+
+                </a>
+
+                <a href="../../pages/part1.html"
+                   class="flex items-center gap-2 bg-indigo-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-indigo-700">
+
+                    Mavzular
+
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- MOBILE NAVIGATION -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t z-50">
+
+    <div class="grid grid-cols-5 h-[70px] items-center">
+
+        <a href="../../index.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="house" class="w-5 h-5"></i>
+            <span class="text-[10px]">Bosh sahifa</span>
+        </a>
+
+        <a href="../../pages/part1.html"
+           class="flex flex-col items-center gap-1 text-indigo-600">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <span class="text-[10px] font-semibold">Part 1</span>
+        </a>
+
+        <a href="../../pages/part2.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 2</span>
+        </a>
+
+        <a href="../../pages/part3.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="messages-square" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 3</span>
+        </a>
+
+        <a href="../../pages/profile.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="user-round" class="w-5 h-5"></i>
+            <span class="text-[10px]">Profil</span>
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+const questions = [
+
+    {
+        question: "Do you like technology?",
+        translation: "Siz texnologiyani yoqtirasizmi?",
+
+        answer: "Yes, I really like technology. It makes our life easier, faster, and more convenient. I use different technologies every day, such as a smartphone, laptop, and the internet.",
+
+        uzbek: "Ha, men texnologiyani juda yoqtiraman. U hayotimizni osonroq, tezroq va qulayroq qiladi. Men har kuni smartfon, noutbuk va internet kabi turli texnologiyalardan foydalanaman.",
+
+        phrases: [
+            ["Yes, I really like ...", "Ha, men ... ni juda yoqtiraman."],
+            ["It makes our life easier.", "U hayotimizni osonroq qiladi."],
+            ["Faster and more convenient.", "Tezroq va qulayroq."],
+            ["I use ... every day.", "Men har kuni ... dan foydalanaman."],
+            ["Such as ...", "Masalan, ... kabi."]
+        ]
+    },
+
+    {
+        question: "How often do you use a computer?",
+        translation: "Siz kompyuterdan qanchalik tez-tez foydalanasiz?",
+
+        answer: "I use a computer every day. I usually use it for work, studying, and programming. I spend around 3 to 4 hours on it daily.",
+
+        uzbek: "Men kompyuterdan har kuni foydalanaman. Men uni odatda ish, o‘qish va dasturlash uchun ishlataman. Odatda, kuniga taxminan 3–4 soat vaqt sarflayman.",
+
+        phrases: [
+            ["I use a computer ...", "Men kompyuterdan ... foydalanaman."],
+            ["Every day / every week.", "Har kuni / har hafta."],
+            ["I usually use it for ...", "Men uni odatda ... uchun ishlataman."],
+            ["For work, studying, and ...", "Ish, o‘qish va ... uchun."],
+            ["I spend around ... hours on it.", "Men unga taxminan ... soat vaqt sarflayman."]
+        ]
+    },
+
+    {
+        question: "What do you use your computer for?",
+        translation: "Siz kompyuterdan nima uchun foydalanasiz?",
+
+        answer: "I use my computer for several purposes. I mainly use it for studying, programming, and working on my projects. I also use it for watching educational videos and browsing the internet.",
+
+        uzbek: "Men kompyuterdan bir nechta maqsadlarda foydalanaman. Asosan, uni o‘qish, dasturlash va o‘z loyihalarim ustida ishlash uchun ishlataman. Shuningdek, ta'limiy videolar ko‘rish va internetda ma'lumot izlash uchun ham foydalanaman.",
+
+        phrases: [
+            ["I use my computer for ...", "Men kompyuterdan ... uchun foydalanaman."],
+            ["For several purposes.", "Bir nechta maqsadlarda."],
+            ["I mainly use it for ...", "Asosan, uni ... uchun ishlataman."],
+            ["Studying / programming.", "O‘qish / dasturlash."],
+            ["Working on my projects.", "O‘z loyihalarim ustida ishlash."],
+            ["Watching educational videos.", "Ta'limiy videolar ko‘rish."],
+            ["Browsing the internet.", "Internetda ma'lumot izlash."]
+        ]
+    },
+
+    {
+        question: "Do you use artificial intelligence?",
+        translation: "Siz sun'iy intellektdan foydalanasizmi?",
+
+        answer: "Yes, I do. I often use artificial intelligence in my daily life. I use it to get information quickly, learn new things, and also to help me with my studying and programming tasks.",
+
+        uzbek: "Ha, foydalanaman. Men sun'iy intellektdan kundalik hayotimda tez-tez foydalanaman. Uni ma'lumotlarni tez topish, yangi narsalarni o‘rganish va shuningdek, o‘qishim hamda dasturlash vazifalarimda menga yordam berish uchun ishlataman.",
+
+        phrases: [
+            ["Yes, I do.", "Ha, foydalanaman."],
+            ["I often use AI ...", "Men sun'iy intellektdan ..."],
+            ["In my daily life.", "Kundalik hayotimda."],
+            ["To get information quickly.", "Ma'lumotlarni tez topish uchun."],
+            ["To learn new things.", "Yangi narsalarni o‘rganish uchun."],
+            ["To help me with ...", "... da menga yordam berish uchun."]
+        ]
+    },
+
+    {
+        question: "Do you think technology is important?",
+        translation: "Sizningcha, texnologiya muhimmi?",
+
+        answer: "Yes, I think technology is very important. It makes our lives easier, saves time, and helps us in many areas, such as education, work, communication, and health.",
+
+        uzbek: "Ha, menimcha, texnologiya juda muhim. U hayotimizni osonlashtiradi, vaqtni tejaydi va ta'lim, ish, aloqa va sog‘liqni saqlash kabi ko‘plab sohalarda bizga yordam beradi.",
+
+        phrases: [
+            ["Yes, I think ...", "Ha, menimcha ..."],
+            ["It is very important.", "U juda muhim."],
+            ["It makes our lives easier.", "U hayotimizni osonlashtiradi."],
+            ["It saves time.", "U vaqtni tejaydi."],
+            ["It helps us in many areas.", "U ko‘plab sohalarda bizga yordam beradi."],
+            ["Such as ...", "Masalan, ... kabi."]
+        ]
+    }
+
+];
+
+
+// RENDER QUESTIONS
+
+const container = document.getElementById("questions-container");
+
+function renderQuestions() {
+
+    container.innerHTML = questions.map((item, index) => {
+
+        const id = `technology-${index + 1}`;
+
+        return `
+
+        <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                 data-id="${id}">
+
+            <div class="flex justify-between items-start gap-3 mb-6">
+
+                <div>
+
+                    <span class="text-xs font-bold text-indigo-600">
+                        SAVOL ${String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <h2 class="text-xl md:text-2xl font-bold mt-2">
+                        ${item.question}
+                    </h2>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        ${item.translation}
+                    </p>
+
+                </div>
+
+                <button onclick="toggleFavorite('${id}')"
+                        class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+
+                    <i data-lucide="bookmark" class="w-5 h-5"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- ANSWER -->
+
+            <div class="mb-6">
+
+                <div class="flex items-center gap-2 mb-3">
+
+                    <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                        Answer
+                    </span>
+
+                    <span class="text-xs text-gray-400">
+                        Inglizcha javob
+                    </span>
+
+                </div>
+
+                <p class="text-gray-800 leading-8 text-base md:text-lg">
+                    ${item.answer}
+                </p>
+
+            </div>
+
+
+            <!-- TRANSLATION -->
+
+            <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                <span class="text-pink-600 text-sm font-bold">
+                    Tarjimasi
+                </span>
+
+                <p class="text-gray-700 leading-7 mt-2">
+                    ${item.uzbek}
+                </p>
+
+            </div>
+
+
+            <!-- PHRASES -->
+
+            <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                <h3 class="font-bold text-indigo-700 mb-4">
+                    Foydali iboralar
+                </h3>
+
+                <div class="space-y-3">
+
+                    ${item.phrases.map(phrase => `
+
+                        <div class="grid grid-cols-2 gap-3 text-sm">
+
+                            <span class="font-medium">
+                                ${phrase[0]}
+                            </span>
+
+                            <span class="text-gray-500">
+                                ${phrase[1]}
+                            </span>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- LEARNED BUTTON -->
+
+            <button onclick="markLearned('${id}')"
+                    class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
+                O‘rganildi
+
+            </button>
+
+        </section>
+
+        `;
+
+    }).join("");
+
+    lucide.createIcons();
+
+    updateButtons();
+    updateFavorites();
+
+}
+
+
+// LOCAL STORAGE
+
+function getLearned() {
+    return JSON.parse(
+        localStorage.getItem("ieltsLearned") || "[]"
+    );
+}
+
+function getFavorites() {
+    return JSON.parse(
+        localStorage.getItem("ieltsFavorites") || "[]"
+    );
+}
+
+
+// MARK LEARNED
+
+function markLearned(id) {
+
+    let learned = getLearned();
+
+    if (learned.includes(id)) {
+        learned = learned.filter(item => item !== id);
+    } else {
+        learned.push(id);
+    }
+
+    localStorage.setItem(
+        "ieltsLearned",
+        JSON.stringify(learned)
+    );
+
+    updateButtons();
+
+}
+
+
+// PROGRESS
+
+function updateProgress() {
+
+    const learned = getLearned();
+
+    const count = questions.filter((item, index) =>
+        learned.includes(`technology-${index + 1}`)
+    ).length;
+
+    document.getElementById("progress-text").textContent =
+        `${count}/5`;
+
+    document.getElementById("progress-bar").style.width =
+        `${count / 5 * 100}%`;
+
+}
+
+
+// BUTTONS
+
+function updateButtons() {
+
+    const learned = getLearned();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+        const button = card.querySelector(".learn-btn");
+
+        const active = learned.includes(id);
+
+        button.className = active
+            ? "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition"
+            : "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition";
+
+        button.innerHTML = active
+            ? '<i data-lucide="check-check" class="w-5 h-5"></i> O‘rganildi'
+            : '<i data-lucide="check-circle" class="w-5 h-5"></i> O‘rganildi';
+
+    });
+
+    updateProgress();
+    lucide.createIcons();
+
+}
+
+
+// FAVORITES
+
+function toggleFavorite(id) {
+
+    let favorites = getFavorites();
+
+    if (favorites.includes(id)) {
+        favorites = favorites.filter(item => item !== id);
+    } else {
+        favorites.push(id);
+    }
+
+    localStorage.setItem(
+        "ieltsFavorites",
+        JSON.stringify(favorites)
+    );
+
+    updateFavorites();
+
+}
+
+
+function updateFavorites() {
+
+    const favorites = getFavorites();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+        const button = card.querySelector(".favorite-btn");
+
+        const active = favorites.includes(id);
+
+        button.classList.toggle("text-indigo-600", active);
+        button.classList.toggle("text-gray-400", !active);
+
+        button.innerHTML = active
+            ? '<i data-lucide="bookmark-check" class="w-5 h-5"></i>'
+            : '<i data-lucide="bookmark" class="w-5 h-5"></i>';
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+// START
+
+renderQuestions();
+
+</script>
+
+</body>
+</html>

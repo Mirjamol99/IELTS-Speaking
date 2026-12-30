@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | IELTS Part 3</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+  <div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+
+    <a href="../../pages/part3.html"
+       class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+      <i data-lucide="arrow-left"></i>
+    </a>
+
+    <div>
+      <p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+      <h1 class="text-xl font-bold">Education</h1>
+    </div>
+
+  </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+  <div class="mb-8">
+
+    <div class="flex items-center gap-3">
+
+      <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center">
+        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+      </div>
+
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold">Education</h2>
+        <p class="text-sm text-slate-400">
+          Ta’lim — IELTS Speaking Part 3
+        </p>
+      </div>
+
+    </div>
+
+    <p class="text-slate-500 mt-3">
+      Ta’limning ahamiyati, onlayn o‘qish, amaliy ko‘nikmalar,
+      o‘qituvchilar va texnologiya haqida 5 ta savol.
+    </p>
+
+  </div>
+
+  <!-- Statistics -->
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+    <div class="bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+      <h3 class="text-3xl font-bold">5</h3>
+    </div>
+
+    <div class="bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">O‘rganilgan</p>
+      <h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+    </div>
+
+    <div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">Jarayon</p>
+      <h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+    </div>
+
+  </div>
+
+  <!-- Search -->
+
+  <div class="relative mb-8">
+
+    <i data-lucide="search"
+       class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+
+    <input
+      id="searchInput"
+      type="text"
+      placeholder="Savollarni qidirish..."
+      class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500"
+    >
+
+  </div>
+
+  <h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+
+  <p class="text-sm text-slate-400 mb-5">
+    Savolni tanlang va javobni o‘rganing.
+  </p>
+
+  <div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+<footer class="bg-white border-t mt-12">
+  <div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+    IELTS Speaking Preparation
+  </div>
+</footer>
+
+<script>
+
+// ===================================
+// QUESTIONS DATA
+// ===================================
+
+const questions = [
+
+{
+id:1,
+
+title:"Why is education important in modern society?",
+
+task:"Zamonaviy jamiyatda ta’lim nima uchun muhim?",
+
+answer:`I think education is extremely important in modern society for several reasons. First, it gives people useful knowledge and practical skills that they need in everyday life. Second, it creates better career opportunities and helps people find good jobs. In addition, education develops critical thinking and teaches people how to solve problems. Overall, I believe education is the key to personal development and a successful future.`,
+
+translation:`Menimcha, zamonaviy jamiyatda ta’lim bir nechta sabablarga ko‘ra juda muhim. Birinchidan, u odamlarga kundalik hayotda kerak bo‘ladigan foydali bilim va amaliy ko‘nikmalarni beradi. Ikkinchidan, yaxshi kasbiy imkoniyatlar yaratadi va odamlarga yaxshi ish topishga yordam beradi. Bundan tashqari, ta’lim tanqidiy fikrlashni rivojlantiradi va muammolarni hal qilishni o‘rgatadi. Umuman olganda, menimcha, ta’lim shaxsiy rivojlanish va muvaffaqiyatli kelajakning kalitidir.`,
+
+ideas:[
+["Useful knowledge","foydali bilimlar."],
+["Practical skills","amaliy ko‘nikmalar."],
+["Career opportunities","kasbiy imkoniyatlar."],
+["Critical thinking","tanqidiy fikrlash."],
+["Solve problems","muammolarni hal qilish."],
+["Personal development","shaxsiy rivojlanish."]
+],
+
+phrases:[
+["I think education is extremely important ...","Menimcha, ta’lim juda muhim ..."],
+["First, it gives people useful ...","Birinchidan, u odamlarga foydali ... beradi."],
+["Second, it creates better ...","Ikkinchidan, u yaxshiroq ... yaratadi."],
+["In addition, education develops ...","Bundan tashqari, ta’lim ...ni rivojlantiradi."],
+["Overall, I believe education is ...","Umuman olganda, menimcha, ta’lim ..."],
+["It is the key to ...","Bu ...ning kalitidir."]
+]
+
+},
+
+{
+id:2,
+
+title:"Is online education as effective as traditional education?",
+
+task:"Onlayn ta’lim an’anaviy ta’lim kabi samaralimi?",
+
+answer:`I think online education can be as effective as traditional education, but it depends on the student. First, online learning is very convenient because students can study from anywhere. Second, it provides access to many courses and educational resources. However, traditional education offers more direct communication with teachers and classmates. It can also help students stay focused. Overall, I believe both methods have advantages, and the best choice depends on personal needs.`,
+
+translation:`Menimcha, onlayn ta’lim an’anaviy ta’lim kabi samarali bo‘lishi mumkin, lekin bu o‘quvchiga bog‘liq. Birinchidan, onlayn o‘qish juda qulay, chunki o‘quvchilar istalgan joydan ta’lim olishlari mumkin. Ikkinchidan, u ko‘plab kurslar va ta’lim resurslaridan foydalanish imkonini beradi. Biroq, an’anaviy ta’lim o‘qituvchilar va sinfdoshlar bilan bevosita muloqot qilish imkonini beradi. Bu o‘quvchilarga diqqatni jamlashga ham yordam beradi. Umuman olganda, menimcha, ikkala usulning ham afzalliklari bor va eng yaxshi tanlov shaxsiy ehtiyojlarga bog‘liq.`,
+
+ideas:[
+["Convenient learning","qulay ta’lim."],
+["Study from anywhere","istalgan joydan o‘qish."],
+["Educational resources","ta’lim resurslari."],
+["Direct communication","bevosita muloqot."],
+["Stay focused","diqqatni jamlash."],
+["Personal needs","shaxsiy ehtiyojlar."]
+],
+
+phrases:[
+["I think online education can be ...","Menimcha, onlayn ta’lim ... bo‘lishi mumkin."],
+["First, online learning is ...","Birinchidan, onlayn ta’lim ..."],
+["Second, it provides access to ...","Ikkinchidan, u ...dan foydalanish imkonini beradi."],
+["However, traditional education offers ...","Biroq, an’anaviy ta’lim ...ni taklif qiladi."],
+["Overall, I believe both methods ...","Umuman olganda, menimcha, ikkala usul ..."],
+["The best choice depends on ...","Eng yaxshi tanlov ...ga bog‘liq."]
+]
+
+},
+
+{
+id:3,
+
+title:"Should students learn practical skills at school?",
+
+task:"O‘quvchilar maktabda amaliy ko‘nikmalarni o‘rganishi kerakmi?",
+
+answer:`Yes, I strongly believe students should learn practical skills at school. First, these skills prepare them for real-life situations, such as managing money and communicating with others. Second, practical knowledge can help students become more independent and responsible. In addition, learning computer skills and problem-solving can improve their future career opportunities. Overall, I think schools should combine theoretical knowledge with practical education.`,
+
+translation:`Ha, men o‘quvchilar maktabda amaliy ko‘nikmalarni o‘rganishi kerak deb qat’iy ishonaman. Birinchidan, bu ko‘nikmalar ularni pulni boshqarish va boshqalar bilan muloqot qilish kabi haqiqiy hayotiy vaziyatlarga tayyorlaydi. Ikkinchidan, amaliy bilimlar o‘quvchilarning mustaqil va mas’uliyatli bo‘lishiga yordam beradi. Bundan tashqari, kompyuter ko‘nikmalari va muammolarni hal qilishni o‘rganish kelajakdagi kasbiy imkoniyatlarini yaxshilashi mumkin. Umuman olganda, menimcha, maktablar nazariy bilimlarni amaliy ta’lim bilan birlashtirishi kerak.`,
+
+ideas:[
+["Practical skills","amaliy ko‘nikmalar."],
+["Real-life situations","hayotiy vaziyatlar."],
+["Manage money","pulni boshqarish."],
+["Independent and responsible","mustaqil va mas’uliyatli."],
+["Computer skills","kompyuter ko‘nikmalari."],
+["Theoretical knowledge","nazariy bilimlar."]
+],
+
+phrases:[
+["Yes, I strongly believe ...","Ha, men qat’iy ishonamanki ..."],
+["First, these skills prepare ...","Birinchidan, bu ko‘nikmalar ...ni tayyorlaydi."],
+["Second, practical knowledge can ...","Ikkinchidan, amaliy bilim ... mumkin."],
+["In addition, learning computer skills ...","Bundan tashqari, kompyuter ko‘nikmalarini o‘rganish ..."],
+["Overall, I think schools should ...","Umuman olganda, menimcha, maktablar ..."],
+["They should combine ... with ...","Ular ...ni ... bilan birlashtirishi kerak."]
+]
+
+},
+
+{
+id:4,
+
+title:"What makes a good teacher?",
+
+task:"Yaxshi o‘qituvchini qanday fazilatlar ajratib turadi?",
+
+answer:`I believe a good teacher should have several important qualities. First, they should be patient and understand that every student learns differently. Second, they need good communication skills to explain difficult subjects in a simple way. In addition, a good teacher should motivate students and encourage them to ask questions. Overall, I think the best teachers are those who make learning interesting and help students achieve their goals.`,
+
+translation:`Menimcha, yaxshi o‘qituvchi bir nechta muhim fazilatlarga ega bo‘lishi kerak. Birinchidan, ular sabrli bo‘lishi va har bir o‘quvchi har xil o‘rganishini tushunishi kerak. Ikkinchidan, murakkab mavzularni sodda tarzda tushuntirish uchun yaxshi muloqot qobiliyatiga ega bo‘lishlari kerak. Bundan tashqari, yaxshi o‘qituvchi o‘quvchilarni rag‘batlantirishi va savol berishga undashi kerak. Umuman olganda, menimcha, eng yaxshi o‘qituvchilar ta’limni qiziqarli qiladigan va o‘quvchilarga maqsadlariga erishishda yordam beradigan insonlardir.`,
+
+ideas:[
+["Patient","sabrli."],
+["Communication skills","muloqot qobiliyatlari."],
+["Explain difficult subjects","murakkab mavzularni tushuntirish."],
+["Motivate students","o‘quvchilarni rag‘batlantirish."],
+["Encourage questions","savol berishga undash."],
+["Achieve their goals","maqsadlariga erishish."]
+],
+
+phrases:[
+["I believe a good teacher should ...","Menimcha, yaxshi o‘qituvchi ... kerak."],
+["First, they should be ...","Birinchidan, ular ... bo‘lishi kerak."],
+["Second, they need good ...","Ikkinchidan, ularga yaxshi ... kerak."],
+["In addition, a good teacher should ...","Bundan tashqari, yaxshi o‘qituvchi ... kerak."],
+["Overall, I think the best teachers ...","Umuman olganda, menimcha, eng yaxshi o‘qituvchilar ..."],
+["They help students achieve ...","Ular o‘quvchilarga ...ga erishishda yordam beradi."]
+]
+
+},
+
+{
+id:5,
+
+title:"How has technology changed education?",
+
+task:"Texnologiya ta’limni qanday o‘zgartirdi?",
+
+answer:`Technology has changed education in many positive ways. First, students can access information quickly through the internet and educational websites. Second, online platforms allow people to study different subjects from home. In addition, modern technology makes lessons more interactive through videos and digital tools. However, spending too much time on devices can sometimes distract students. Overall, I believe technology has made education more accessible, flexible and convenient.`,
+
+translation:`Texnologiya ta’limni ko‘plab ijobiy jihatdan o‘zgartirdi. Birinchidan, o‘quvchilar internet va ta’lim saytlaridan foydalanib, ma’lumotlarni tez topishlari mumkin. Ikkinchidan, onlayn platformalar odamlarga uydan turib turli fanlarni o‘rganish imkonini beradi. Bundan tashqari, zamonaviy texnologiya videolar va raqamli vositalar orqali darslarni yanada interaktiv qiladi. Biroq, qurilmalardan juda ko‘p foydalanish ba’zida o‘quvchilarning diqqatini chalg‘itishi mumkin. Umuman olganda, menimcha, texnologiya ta’limni yanada qulay, moslashuvchan va foydalanish oson qildi.`,
+
+ideas:[
+["Access information quickly","ma’lumotni tez topish."],
+["Online platforms","onlayn platformalar."],
+["Study from home","uydan turib o‘qish."],
+["Interactive lessons","interaktiv darslar."],
+["Digital tools","raqamli vositalar."],
+["Accessible and flexible","qulay va moslashuvchan."]
+],
+
+phrases:[
+["Technology has changed education ...","Texnologiya ta’limni ... o‘zgartirdi."],
+["First, students can access ...","Birinchidan, o‘quvchilar ...dan foydalana oladi."],
+["Second, online platforms allow ...","Ikkinchidan, onlayn platformalar ...ga imkon beradi."],
+["In addition, modern technology makes ...","Bundan tashqari, zamonaviy texnologiya ...ni qiladi."],
+["However, spending too much time ...","Biroq, juda ko‘p vaqt ..."],
+["Overall, I believe technology has ...","Umuman olganda, menimcha, texnologiya ..."]
+]
+
+}
+
+];
+
+
+// ===================================
+// LOCAL STORAGE
+// ===================================
+
+const STORAGE_KEY = "part3-education-completed";
+
+function getCompleted() {
+  return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+}
+
+
+// ===================================
+// STATISTICS
+// ===================================
+
+function updateStats() {
+
+  const done = getCompleted();
+
+  document.getElementById("completedCount").textContent = done.length;
+
+  document.getElementById("progressPercent").textContent =
+    Math.round(done.length / questions.length * 100) + "%";
+
+}
+
+
+// ===================================
+// COLLAPSIBLE SECTION
+// ===================================
+
+function section(title, icon, content, color) {
+
+  const bg = {
+    pink: "bg-pink-50",
+    indigo: "bg-indigo-50/60",
+    amber: "bg-amber-50"
+  };
+
+  const tc = {
+    pink: "text-pink-600",
+    indigo: "text-indigo-600",
+    amber: "text-amber-600"
+  };
+
+  return `
+    <div class="mt-5">
+
+      <button onclick="toggleSection(this)"
+        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+        <span class="flex items-center gap-2 ${tc[color]}">
+          <i data-lucide="${icon}" class="w-5 h-5"></i>
+          ${title}
+        </span>
+
+        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+      </button>
+
+      <div class="hidden mt-4 ${bg[color]} rounded-xl p-4">
+        ${content}
+      </div>
+
+    </div>
+  `;
+
+}
+
+
+// ===================================
+// RENDER QUESTIONS
+// ===================================
+
+function renderQuestions(data) {
+
+  const container = document.getElementById("questionsContainer");
+
+  container.innerHTML = "";
+
+  if (!data.length) {
+
+    container.innerHTML = `
+      <div class="bg-white border rounded-2xl p-10 text-center">
+        <h3 class="font-bold text-lg">Savol topilmadi</h3>
+        <p class="text-slate-400 text-sm mt-2">
+          Boshqa kalit so‘z bilan qidiring.
+        </p>
+      </div>
+    `;
+
+    lucide.createIcons();
+
+    return;
+  }
+
+  const completed = getCompleted();
+
+  data.forEach(q => {
+
+    const done = completed.includes(q.id);
+
+    const card = document.createElement("div");
+
+    card.className = "bg-white border rounded-2xl overflow-hidden";
+
+    card.innerHTML = `
+
+      <div class="p-5 sm:p-6">
+
+        <div class="flex items-start justify-between gap-3">
+
+          <div class="flex gap-3">
+
+            <div class="w-10 h-10 shrink-0 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center font-bold">
+              ${String(q.id).padStart(2, "0")}
+            </div>
+
+            <div>
+              <h3 class="font-bold text-lg sm:text-xl">
+                ${q.title}
+              </h3>
+
+              <p class="text-sm text-slate-400 mt-2">
+                ${q.task}
+              </p>
+            </div>
+
+          </div>
+
+          <span class="text-green-600">
+            ${done ? '<i data-lucide="check-circle"></i>' : ""}
+          </span>
+
+        </div>
+
+
+        ${section(
+          "Tarjimasi (Savol)",
+          "languages",
+          `<p class="font-medium">${q.task}</p>`,
+          "pink"
+        )}
+
+
+        <div class="mt-6">
+
+          <div class="flex items-center justify-between mb-3">
+
+            <h4 class="font-bold flex items-center gap-2">
+              <i data-lucide="message-square" class="text-indigo-600"></i>
+              Sample Answer
+            </h4>
+
+            <button
+              onclick="copyAnswer(this)"
+              data-copy="${encodeURIComponent(q.answer)}"
+              class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              Nusxalash
+
+            </button>
+
+          </div>
+
+
+          <div class="bg-slate-50 border rounded-xl p-5">
+
+            <p class="text-xs font-bold text-indigo-500 mb-3">
+              ≈ 25–30 SECONDS
+            </p>
+
+            <p class="text-sm sm:text-base leading-8">
+              ${q.answer}
+            </p>
+
+          </div>
+
+        </div>
+
+
+        ${section(
+          "Javob tarjimasi",
+          "languages",
+          `<p class="text-sm sm:text-base leading-8 text-slate-700">${q.translation}</p>`,
+          "indigo"
+        )}
+
+
+        ${section(
+          "Asosiy g‘oyalar (Main Ideas)",
+          "target",
+
+          `
+            <div class="space-y-3">
+
+              ${q.ideas.map(p => `
+
+                <div class="p-3 border-b border-slate-200">
+
+                  <p class="font-semibold text-sm mb-1">
+
+                    <span class="bg-indigo-100 text-indigo-700 px-2 py-1 rounded-lg">
+                      ${p[0]}
+                    </span>
+
+                  </p>
+
+                  <p class="text-sm text-slate-600">
+                    → ${p[1]}
+                  </p>
+
+                </div>
+
+              `).join("")}
+
+            </div>
+          `,
+
+          "pink"
+        )}
+
+
+        ${section(
+          "Foydali iboralar (Useful Phrases)",
+          "message-circle",
+
+          `
+            <div class="grid sm:grid-cols-2">
+
+              ${q.phrases.map((p, i) => `
+
+                <div class="p-4 border-b ${i % 2 === 0 ? "sm:border-r" : ""}">
+
+                  <p class="font-semibold text-sm mb-2">
+                    ${p[0]}
+                  </p>
+
+                  <p class="text-sm text-slate-500">
+                    → ${p[1]}
+                  </p>
+
+                </div>
+
+              `).join("")}
+
+            </div>
+          `,
+
+          "amber"
+        )}
+
+
+        <div class="mt-6 pt-5 border-t">
+
+          <button
+            onclick="toggleComplete(${q.id})"
+
+            class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+            ${done ? "bg-green-50 text-green-600" : "bg-indigo-600 text-white hover:bg-indigo-700"}">
+
+            <i data-lucide="${done ? "check-circle" : "check"}"></i>
+
+            ${done ? "O‘rganildi" : "O‘rganildi deb belgilash"}
+
+          </button>
+
+        </div>
+
+      </div>
+
+    `;
+
+    container.appendChild(card);
+
+  });
+
+  lucide.createIcons();
+
+}
+
+
+// ===================================
+// OPEN / CLOSE SECTIONS
+// ===================================
+
+function toggleSection(button) {
+
+  const content = button.nextElementSibling;
+
+  content.classList.toggle("hidden");
+
+  button.querySelector("i:last-child").setAttribute(
+    "data-lucide",
+    content.classList.contains("hidden")
+      ? "chevron-down"
+      : "chevron-up"
+  );
+
+  lucide.createIcons();
+
+}
+
+
+// ===================================
+// COMPLETE QUESTION
+// ===================================
+
+function toggleComplete(id) {
+
+  let done = getCompleted();
+
+  done = done.includes(id)
+    ? done.filter(x => x !== id)
+    : [...done, id];
+
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(done));
+
+  updateStats();
+
+  renderQuestions(filterQuestions());
+
+}
+
+
+// ===================================
+// SEARCH
+// ===================================
+
+function filterQuestions() {
+
+  const s = document.getElementById("searchInput").value
+    .toLowerCase()
+    .trim();
+
+  return questions.filter(q =>
+
+    [
+      q.title,
+      q.task,
+      q.answer,
+      q.translation,
+      ...q.ideas.flat(),
+      ...q.phrases.flat()
+
+    ].join(" ").toLowerCase().includes(s)
+
+  );
+
+}
+
+document.getElementById("searchInput").addEventListener(
+  "input",
+  () => renderQuestions(filterQuestions())
+);
+
+
+// ===================================
+// COPY ANSWER
+// ===================================
+
+function copyAnswer(button) {
+
+  navigator.clipboard.writeText(
+    decodeURIComponent(button.dataset.copy)
+
+  ).then(() => {
+
+    const old = button.innerHTML;
+
+    button.innerHTML = "✓ Nusxalandi";
+
+    setTimeout(() => {
+
+      button.innerHTML = old;
+
+      lucide.createIcons();
+
+    }, 1500);
+
+  }).catch(() => {
+
+    alert("Nusxalash amalga oshmadi.");
+
+  });
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

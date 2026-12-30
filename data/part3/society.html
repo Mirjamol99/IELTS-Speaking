@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Society | IELTS Speaking Part 3</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+<div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+<a href="../../pages/part3.html"
+class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+<i data-lucide="arrow-left"></i>
+</a>
+<div>
+<p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+<h1 class="text-xl font-bold">Society</h1>
+</div>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+<div class="mb-8">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center">
+<i data-lucide="users" class="w-6 h-6"></i>
+</div>
+<div>
+<h2 class="text-2xl sm:text-3xl font-bold">Society — Jamiyat</h2>
+<p class="text-sm text-slate-400">IELTS Speaking Part 3</p>
+</div>
+</div>
+<p class="text-slate-500 mt-3">
+Jamiyat, muloqot, yoshlar muammolari va jamoaga yordam haqida 5 ta savol.
+</p>
+</div>
+
+<!-- STATISTICS -->
+
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+<h3 class="text-3xl font-bold">5</h3>
+</div>
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">O'rganilgan</p>
+<h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+</div>
+
+<div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jarayon</p>
+<h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+</div>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="relative mb-8">
+<i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+<input id="searchInput"
+type="text"
+placeholder="Savollarni qidirish..."
+class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500">
+</div>
+
+<h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+<p class="text-sm text-slate-400 mb-5">
+Savolni tanlang va javobni o'rganing.
+</p>
+
+<div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+IELTS Speaking Preparation
+</div>
+</footer>
+
+<script>
+
+// ========================================
+// QUESTIONS
+// ========================================
+
+const questions = [
+
+{
+id:1,
+
+title:"How has society changed in recent years?",
+
+task:"So'nggi yillarda jamiyat qanday o'zgardi?",
+
+answer:`In my opinion, society has changed a lot in recent years, mainly because of technology. People are now more connected through the internet and social media, which makes communication easier and faster. Lifestyles have also become busier, and people are more focused on work and personal goals. In addition, there is greater awareness of issues such as mental health, environmental protection, and equality. Overall, I think these changes have made society more modern, open-minded, and globally connected.`,
+
+translation:`Mening fikrimcha, jamiyat so'nggi yillarda, asosan, texnologiya tufayli ancha o'zgardi. Hozir odamlar internet va ijtimoiy tarmoqlar orqali yanada ko'proq bog'langan, bu esa muloqotni oson va tez qiladi. Turmush tarzi ham yanada shoshilinch bo'lib qoldi va odamlar ko'proq ish hamda shaxsiy maqsadlariga e'tibor qaratmoqda. Bundan tashqari, ruhiy salomatlik, atrof-muhitni muhofaza qilish va tenglik kabi masalalar bo'yicha ham xabardorlik oshdi. Umuman olganda, menimcha, bu o'zgarishlar jamiyatni yanada zamonaviy, ochiq fikrli va global darajada bog'langan qildi.`,
+
+ideas:[
+["Technology","texnologiya."],
+["Connected","bog'langanlik."],
+["Busier lifestyle","yanada shoshilinch turmush tarzi."],
+["Awareness","xabardorlik."],
+["Equality","tenglik."],
+["Open-minded","ochiq fikrlilik."]
+],
+
+phrases:[
+["In my opinion, society has changed ...","Mening fikrimcha, jamiyat ... o'zgardi."],
+["Mainly because of ...","Asosan, ... tufayli."],
+["People are now more ...","Odamlar hozir yanada ..."],
+["Lifestyles have also become ...","Turmush tarzi ham ... bo'ldi."],
+["In addition, there is greater ...","Bundan tashqari, ... yanada oshdi."],
+["Overall, I think these changes have ...","Umuman olganda, menimcha, bu o'zgarishlar ..."]
+]
+
+},
+
+{
+id:2,
+
+title:"Why is communication important?",
+
+task:"Nega muloqot (kommunikatsiya) muhim?",
+
+answer:`In my opinion, communication is very important in both personal and professional life. It helps us share ideas, express our feelings, and understand each other better. Good communication can also build strong relationships, avoid misunderstandings, and solve problems more easily. In the workplace, it is essential for teamwork and achieving common goals. Overall, I believe communication makes our life easier, more cooperative, and more successful.`,
+
+translation:`Mening fikrimcha, muloqot ham shaxsiy, ham kasbiy hayotda juda muhim. U bizga g'oyalarni almashish, his-tuyg'ularimizni ifoda etish va bir-birimizni yaxshiroq tushunish imkonini beradi. Yaxshi muloqot shuningdek, mustahkam munosabatlar qurish, noto'g'ri tushunishlarning oldini olish va muammolarni osonroq hal qilishga yordam beradi. Ish joyida u jamoada samarali ishlash va umumiy maqsadlarga erishish uchun zarur. Umuman olganda, menimcha, muloqot hayotimizni osonroq, yanada hamkorlikka asoslangan va muvaffaqiyatli qiladi.`,
+
+ideas:[
+["Share ideas","g'oyalarni almashish."],
+["Understand each other","bir-birini tushunish."],
+["Build relationships","munosabatlarni mustahkamlash."],
+["Solve problems","muammolarni hal qilish."],
+["Teamwork","jamoada ishlash."]
+],
+
+phrases:[
+["In my opinion, communication is ...","Mening fikrimcha, muloqot ..."],
+["It helps us ...","U bizga ... yordam beradi."],
+["Good communication can also ...","Yaxshi muloqot yana ..."],
+["In the workplace, it is essential ...","Ish joyida bu ... uchun zarur."],
+["Overall, I believe communication ...","Umuman olganda, menimcha, muloqot ..."]
+]
+
+},
+
+{
+id:3,
+
+title:"What problems do young people face today?",
+
+task:"Bugungi kunda yoshlar qanday muammolarga duch kelishadi?",
+
+answer:`I think young people face several problems today. One of the main problems is academic pressure, because they have to study hard and get good results. Another problem is stress and anxiety, which can be caused by exams, future plans, or social media. Many young people also struggle with finding a good job and building a stable career. In addition, some of them may feel lonely or lack self-confidence. Overall, I believe these challenges can affect their mental health and future opportunities.`,
+
+translation:`Mening fikrimcha, bugungi kunda yoshlar bir nechta muammolarga duch kelishadi. Asosiy muammolardan biri — ta'limdagi bosim, chunki ular qattiq o'qishlari va yaxshi natijalarga erishishlari kerak. Yana bir muammo — stress va xavotir, bu imtihonlar, kelajak rejalari yoki ijtimoiy tarmoqlar sababli yuzaga kelishi mumkin. Ko'plab yoshlar, shuningdek, yaxshi ish topish va barqaror karyera qurishda ham qiynalishadi. Bundan tashqari, ba'zilari o'zini yolg'iz his qilishi yoki o'ziga ishonchi kam bo'lishi mumkin. Umuman olganda, menimcha, bu muammolar ularning ruhiy salomatligi va kelajakdagi imkoniyatlariga ta'sir ko'rsatishi mumkin.`,
+
+ideas:[
+["Academic pressure","ta'limdagi bosim."],
+["Stress and anxiety","stress va xavotir."],
+["Finding a good job","yaxshi ish topish."],
+["Lonely","o'zini yolg'iz his qilish."],
+["Self-confidence","o'ziga ishonch."],
+["Mental health","ruhiy salomatlik."]
+],
+
+phrases:[
+["I think young people face ...","Menimcha, yoshlar ... duch kelishadi."],
+["One of the main problems is ...","Asosiy muammolardan biri ..."],
+["Another problem is ...","Yana bir muammo ..."],
+["Many young people also struggle ...","Ko'plab yoshlar ham ... qiynalishadi."],
+["In addition, some of them may ...","Bundan tashqari, ularning ba'zilari ..."],
+["Overall, I believe these challenges ...","Umuman olganda, menimcha, bu qiyinchiliklar ..."]
+]
+
+},
+
+{
+id:4,
+
+title:"How can people help their communities?",
+
+task:"Odamlar o'z jamoalariga qanday yordam berishlari mumkin?",
+
+answer:`I think there are many ways people can help their communities. First, they can take part in volunteer work, such as cleaning public areas, planting trees, or helping people in need. Second, people can support local events and projects, which can make the community stronger and more united. In addition, they can share their knowledge and skills, for example by teaching, giving advice, or mentoring young people. Finally, being kind, respectful, and responsible in daily life also makes a big difference. Overall, I believe that everyone can contribute to a better and more caring community.`,
+
+translation:`Mening fikrimcha, odamlar o'z jamoalariga yordam berishning ko'plab yo'llari bor. Birinchidan, ular ko'ngilli ishlarda ishtirok etishlari mumkin, masalan, jamoat joylarini tozalash, daraxt ekish yoki yordamga muhtoj odamlarga ko'maklashish. Ikkinchidan, odamlar mahalliy tadbirlar va loyihalarni qo'llab-quvvatlashlari mumkin, bu jamoani yanada kuchli va birdam qiladi. Bundan tashqari, ular o'z bilim va ko'nikmalarini ulashishlari mumkin, masalan, o'qitish, maslahat berish yoki yoshlarni yo'naltirish. Nihoyat, kundalik hayotda mehribon, hurmatli va mas'uliyatli bo'lish ham katta ahamiyatga ega. Umuman olganda, har bir inson yaxshiroq va mehribon jamoa qurishga hissa qo'sha oladi.`,
+
+ideas:[
+["Volunteer work","ko'ngilli ishlar."],
+["Support local events","mahalliy tadbirlarni qo'llab-quvvatlash."],
+["Share knowledge and skills","bilim va ko'nikmalarni ulashish."],
+["Kind and respectful","mehribon va hurmatli bo'lish."],
+["Stronger community","yanada kuchli va birdam jamoa."]
+],
+
+phrases:[
+["I think there are many ways ...","Menimcha, ko'plab yo'llar mavjud ..."],
+["First, people can take part in ...","Birinchidan, odamlar ... ishtirok etishlari mumkin."],
+["Second, they can support ...","Ikkinchidan, ular ... qo'llab-quvvatlashlari mumkin."],
+["In addition, they can share ...","Bundan tashqari, ular ... ulashishlari mumkin."],
+["Finally, being kind, respectful, and ...","Nihoyat, mehribon, hurmatli va ... bo'lish."],
+["Overall, I believe that everyone can ...","Umuman olganda, menimcha, har bir inson ..."]
+]
+
+},
+
+{
+id:5,
+
+title:"Are people becoming less social nowadays?",
+
+task:"Hozirgi kunda odamlar oldingiga qaraganda kamroq ijtimoiy bo'lib qolayaptimi?",
+
+answer:`In my opinion, yes, people are becoming less social nowadays, and there are several reasons for this. One main reason is the increased use of technology, especially social media, which can make people spend more time online instead of meeting in person. Another reason is the busy lifestyle, because many people are focused on work, study and personal goals. In addition, some people may feel more comfortable staying at home, for example, watching movies, playing games or working remotely. However, I don't think it is a completely negative change, because technology also helps us stay connected with others in different ways.`,
+
+translation:`Mening fikrimcha, ha, hozirgi kunda odamlar oldingiga qaraganda kamroq ijtimoiy bo'lib qolayotgan, va buning bir nechta sabablari bor. Asosiy sabablardan biri — texnologiyadan, ayniqsa ijtimoiy tarmoqlardan ko'proq foydalanishdir, bu odamlarni real hayotda uchrashish o'rniga ko'proq onlayn vaqt o'tkazishga olib keladi. Yana bir sabab — band turmush tarzi, chunki ko'plab odamlar ish, o'qish va shaxsiy maqsadlariga ko'proq e'tibor qaratishadi. Bundan tashqari, ba'zi odamlar uyda qolishni yanada qulay deb bilishadi, masalan, film ko'rish, o'yin o'ynash yoki masofadan ishlash. Biroq, menimcha, bu butunlay salbiy o'zgarish emas, chunki texnologiya bizga boshqalar bilan turli yo'llar orqali aloqada bo'lishga ham yordam beradi.`,
+
+ideas:[
+["Increased use of technology","texnologiyadan ko'proq foydalanish."],
+["Busy lifestyle","band turmush tarzi."],
+["Staying at home","uyda qolishni afzal ko'rish."],
+["Not completely negative","butunlay salbiy emas."],
+["Stay connected","aloqada bo'lib turish."]
+],
+
+phrases:[
+["In my opinion, yes, people are ...","Mening fikrimcha, ha, odamlar ..."],
+["One main reason is ...","Asosiy sabablardan biri ..."],
+["Another reason is ...","Yana bir sabab ..."],
+["In addition, some people may ...","Bundan tashqari, ba'zi odamlar ..."],
+["However, I don't think it is ...","Biroq, menimcha, bu ... emas."],
+["Because technology also helps us ...","Chunki texnologiya bizga ... yordam beradi."]
+]
+
+}
+
+];
+
+
+// ========================================
+// STORAGE
+// ========================================
+
+function getCompleted(){
+return JSON.parse(
+localStorage.getItem("part3-society-completed") || "[]"
+);
+}
+
+
+// ========================================
+// STATISTICS
+// ========================================
+
+function updateStats(){
+
+const completed=getCompleted();
+
+document.getElementById("completedCount").textContent=completed.length;
+
+document.getElementById("progressPercent").textContent=
+Math.round(completed.length/questions.length*100)+"%";
+
+}
+
+
+// ========================================
+// SECTION
+// ========================================
+
+function section(title,icon,content,color){
+
+const backgrounds={
+pink:"bg-pink-50",
+indigo:"bg-indigo-50/60",
+amber:"bg-amber-50"
+};
+
+const textColors={
+pink:"text-pink-600",
+indigo:"text-indigo-600",
+amber:"text-amber-600"
+};
+
+return `
+<div class="mt-5">
+
+<button onclick="toggleSection(this)"
+class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+<span class="flex items-center gap-2 ${textColors[color]}">
+<i data-lucide="${icon}" class="w-5 h-5"></i>
+${title}
+</span>
+
+<i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+</button>
+
+<div class="hidden mt-4 ${backgrounds[color]} rounded-xl p-4">
+${content}
+</div>
+
+</div>
+`;
+
+}
+
+
+// ========================================
+// RENDER
+// ========================================
+
+const container=document.getElementById("questionsContainer");
+
+function renderQuestions(data){
+
+container.innerHTML="";
+
+if(!data.length){
+
+container.innerHTML=`
+<div class="bg-white border rounded-2xl p-10 text-center">
+<i data-lucide="search-x" class="w-12 h-12 mx-auto text-slate-300 mb-3"></i>
+<h3 class="font-bold text-lg">Savol topilmadi</h3>
+<p class="text-slate-400 text-sm mt-2">Boshqa kalit so'z bilan qidiring.</p>
+</div>`;
+
+lucide.createIcons();
+return;
+
+}
+
+const completed=getCompleted();
+
+data.forEach(q=>{
+
+const done=completed.includes(q.id);
+
+const card=document.createElement("div");
+
+card.className="bg-white border rounded-2xl overflow-hidden";
+
+card.innerHTML=`
+
+<div class="p-5 sm:p-6">
+
+<div class="flex items-start justify-between gap-3">
+
+<div class="flex gap-3">
+
+<div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold">
+${String(q.id).padStart(2,"0")}
+</div>
+
+<div>
+<h3 class="font-bold text-lg sm:text-xl">${q.title}</h3>
+<p class="text-sm text-slate-400 mt-2">${q.task}</p>
+</div>
+
+</div>
+
+<span class="text-green-600">
+${done?'<i data-lucide="check-circle"></i>':''}
+</span>
+
+</div>
+
+${section("Tarjimasi (Savol)","languages",`
+<p class="font-medium mb-3">${q.task}</p>
+`,"pink")}
+
+<div class="mt-6">
+
+<div class="flex items-center justify-between mb-3">
+
+<h4 class="font-bold flex items-center gap-2">
+<i data-lucide="message-square" class="text-indigo-600"></i>
+Sample Answer
+</h4>
+
+<button onclick="copyAnswer(this)"
+data-copy="${encodeURIComponent(q.answer)}"
+class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+
+<i data-lucide="copy" class="w-4 h-4"></i>
+Nusxalash
+
+</button>
+
+</div>
+
+<div class="bg-slate-50 border rounded-xl p-5">
+
+<p class="text-xs font-bold text-indigo-500 mb-3">
+≈ 25–30 SECONDS
+</p>
+
+<p class="text-sm sm:text-base leading-8">${q.answer}</p>
+
+</div>
+
+</div>
+
+${section("Javob tarjimasi","languages",`
+<p class="text-sm sm:text-base leading-8 text-slate-700">
+${q.translation}
+</p>
+`,"indigo")}
+
+${section("Asosiy g'oyalar (Main Ideas)","target",`
+
+<div class="space-y-3">
+
+${q.ideas.map(p=>`
+
+<div class="p-3 border-b border-slate-200">
+
+<p class="font-semibold text-sm mb-1">
+<span class="bg-indigo-100 text-indigo-700 px-2 py-1 rounded-lg">
+${p[0]}
+</span>
+</p>
+
+<p class="text-sm text-slate-600">
+→ ${p[1]}
+</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"pink")}
+
+${section("Foydali iboralar (Useful Phrases)","message-circle",`
+
+<div class="grid sm:grid-cols-2">
+
+${q.phrases.map((p,i)=>`
+
+<div class="p-4 border-b ${i%2===0?'sm:border-r':''}">
+
+<p class="font-semibold text-sm mb-2">
+${p[0]}
+</p>
+
+<p class="text-sm text-slate-500">
+→ ${p[1]}
+</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"amber")}
+
+<div class="mt-6 pt-5 border-t">
+
+<button onclick="toggleComplete(${q.id})"
+
+class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+
+${done?'bg-green-50 text-green-600':'bg-indigo-600 text-white hover:bg-indigo-700'}">
+
+<i data-lucide="${done?'check-circle':'check'}"></i>
+
+${done?"O'rganildi":"O'rganildi deb belgilash"}
+
+</button>
+
+</div>
+
+</div>
+`;
+
+container.appendChild(card);
+
+});
+
+lucide.createIcons();
+
+}
+
+
+// ========================================
+// TOGGLE SECTION
+// ========================================
+
+function toggleSection(button){
+
+const content=button.nextElementSibling;
+
+content.classList.toggle("hidden");
+
+const icon=button.querySelector("i:last-child");
+
+icon.setAttribute(
+"data-lucide",
+content.classList.contains("hidden")?"chevron-down":"chevron-up"
+);
+
+lucide.createIcons();
+
+}
+
+
+// ========================================
+// COMPLETE
+// ========================================
+
+function toggleComplete(id){
+
+let completed=getCompleted();
+
+if(completed.includes(id)){
+completed=completed.filter(x=>x!==id);
+}else{
+completed.push(id);
+}
+
+localStorage.setItem(
+"part3-society-completed",
+JSON.stringify(completed)
+);
+
+updateStats();
+
+renderQuestions(filterQuestions());
+
+}
+
+
+// ========================================
+// SEARCH
+// ========================================
+
+function filterQuestions(){
+
+const search=document.getElementById("searchInput").value.toLowerCase().trim();
+
+return questions.filter(q=>
+
+q.title.toLowerCase().includes(search) ||
+q.task.toLowerCase().includes(search) ||
+q.answer.toLowerCase().includes(search) ||
+q.translation.toLowerCase().includes(search) ||
+q.ideas.some(p=>p.join(" ").toLowerCase().includes(search)) ||
+q.phrases.some(p=>p.join(" ").toLowerCase().includes(search))
+
+);
+
+}
+
+document.getElementById("searchInput").addEventListener("input",()=>{
+renderQuestions(filterQuestions());
+});
+
+
+// ========================================
+// COPY
+// ========================================
+
+function copyAnswer(button){
+
+const text=decodeURIComponent(button.dataset.copy);
+
+navigator.clipboard.writeText(text).then(()=>{
+
+const old=button.innerHTML;
+
+button.innerHTML="✓ Nusxalandi";
+
+setTimeout(()=>{
+button.innerHTML=old;
+lucide.createIcons();
+},1500);
+
+});
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

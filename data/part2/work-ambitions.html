@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work and Ambitions | IELTS Speaking</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+<div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+<a href="../../pages/part2.html"
+class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+<i data-lucide="arrow-left"></i>
+</a>
+<div>
+<p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+<h1 class="text-xl font-bold">Work and Ambitions</h1>
+</div>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+<div class="mb-8">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center">
+<i data-lucide="briefcase-business" class="w-6 h-6"></i>
+</div>
+<div>
+<h2 class="text-2xl sm:text-3xl font-bold">Work and Ambitions</h2>
+<p class="text-sm text-slate-400">Ish va maqsadlar — IELTS Speaking Part 2</p>
+</div>
+</div>
+<p class="text-slate-500 mt-3">
+Kasbiy maqsadlar, loyihalar, biznes va kelajakdagi ishlar haqida 5 ta savol.
+</p>
+</div>
+
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+<h3 class="text-3xl font-bold">5</h3>
+</div>
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">O'rganilgan</p>
+<h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+</div>
+
+<div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jarayon</p>
+<h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+</div>
+
+</div>
+
+<div class="relative mb-8">
+<i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+<input id="searchInput"
+type="text"
+placeholder="Savollarni qidirish..."
+class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500">
+</div>
+
+<h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+<p class="text-sm text-slate-400 mb-5">Savolni tanlang va javobni o'rganing.</p>
+
+<div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+IELTS Speaking Preparation
+</div>
+</footer>
+
+<script>
+
+const questions = [
+
+{
+id:1,
+title:"Describe your dream job.",
+task:"Sizning orzuingizdagi ish haqida gapirib bering.",
+
+points:[
+"What the job is",
+"Why you want to do it",
+"What skills it requires",
+"And how you plan to get it"
+],
+
+pointsUz:[
+"Ish nima ekanini",
+"Nega uni qilishni xohlayotganingizni",
+"U qanday ko'nikmalarni talab qilishini",
+"Va bu ishni olish uchun qanday reja qilganingizni"
+],
+
+answer:`I would like to talk about my dream job. My dream job is to become a software engineer. I want to do this job because I really enjoy technology and creating useful solutions, such as websites and applications. It requires skills like problem-solving, logical thinking, programming languages, and good communication. To get this job, I plan to improve my coding skills, build real projects like BiznesOS, get professional certificates, and gain experience through internships or freelance work.`,
+
+translation:`Men o'z orzuimdagi ish haqida gapirmoqchiman. Mening orzuimdagi ish — software engineer, ya'ni dasturiy ta'minot muhandisi bo'lish. Men bu ishni qilishni xohlayman, chunki men texnologiyalarni juda yaxshi ko'raman va veb-saytlar hamda ilovalar kabi foydali yechimlar yaratishdan zavqlanaman. Bu ish muammolarni hal qilish, mantiqiy fikrlash, dasturlash tillarini bilish va yaxshi muloqot qilish kabi ko'nikmalarni talab qiladi. Bu ishni olish uchun men dasturlash ko'nikmalarimni rivojlantirish, BiznesOS kabi haqiqiy loyihalar yaratish, kasbiy sertifikatlar olish va amaliy tajriba to'plashni rejalashtirganman.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["My dream job is ...","Mening orzuimdagi ish ..."],
+["I want to do this job because ...","Men bu ishni qilishni xohlayman, chunki ..."],
+["It requires skills like ...","Bu ish ... kabi ko'nikmalarni talab qiladi."],
+["To get this job, I plan to ...","Bu ishni olish uchun men ... ni rejalashtirganman."],
+["In the future, I hope to ...","Kelajakda men ... umid qilaman."]
+]
+},
+
+{
+id:2,
+title:"Describe a project you are proud of.",
+task:"Siz faxrlanadigan bir loyiha haqida gapirib bering.",
+
+points:[
+"What the project is",
+"When and how you made it",
+"What the main features are",
+"And why you are proud of it"
+],
+
+pointsUz:[
+"Loyiha nima ekanini",
+"Uni qachon va qanday yaratganingizni",
+"Uning asosiy funksiyalari nimaligini",
+"Va nega u bilan faxrlanishingizni"
+],
+
+answer:`I would like to talk about a project I am proud of. The project is called BiznesOS. I created it by myself as a business management web application. It helps small businesses manage their products, sales, expenses, and debts in one place. It has a clean and simple design, and it is responsive, so it works well on both computers and phones. I am proud of it because I planned, designed, and developed it on my own, and it has been very useful for real business needs.`,
+
+translation:`Men faxrlanadigan bir loyiha haqida gapirmoqchiman. Bu loyiha BiznesOS deb ataladi. Men uni mustaqil ravishda yaratganman. U kichik bizneslar uchun mahsulotlar, savdolar, xarajatlar va qarzlarni bitta joydan boshqarishga yordam beradigan veb-ilova. Loyiha sodda va chiroyli dizaynga ega, shuningdek, responsive bo'lib, ham kompyuterda, ham telefonda yaxshi ishlaydi. Men bu loyiha bilan faxrlanaman, chunki uni to'liq o'zim rejalashtirdim, dizayn qildim va dasturladim. U biznes ehtiyojlari uchun juda foydali bo'ldi.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["The project is called ...","Bu loyiha ... deb ataladi."],
+["I created it ...","Men uni ... yaratganman."],
+["It is a ... that helps ...","U ... ga yordam beradigan ..."],
+["It has ... features.","Unda ... funksiyalar mavjud."],
+["I am proud of it because ...","Men bu loyiha bilan faxrlanaman, chunki ..."]
+]
+},
+
+{
+id:3,
+title:"Describe a goal you achieved.",
+task:"Siz erishgan bir maqsad haqida gapirib bering.",
+
+points:[
+"What the goal was",
+"When you achieved it",
+"How you achieved it",
+"And how you felt about it"
+],
+
+pointsUz:[
+"Maqsad nima bo'lganini",
+"Uni qachon amalga oshirganingizni",
+"Unga qanday erishganingizni",
+"Va bu sizda qanday hissiyot uyg'otganini"
+],
+
+answer:`I would like to talk about a goal I achieved. My goal was to build my own web project and finish it. I achieved it a few months ago when I completed BiznesOS, a business management web application. To reach this goal, I studied web development every day, practiced a lot, solved different problems, and stayed consistent even when it was difficult. When I finally finished the project, I felt very proud and happy because I could turn my idea into a real and useful product. It also gave me more confidence and motivated me to set bigger goals for the future.`,
+
+translation:`Men erishgan bir maqsad haqida gapirmoqchiman. Mening maqsadim o'z veb-loyihamni yaratish va uni yakunlash edi. Men bu maqsadga bir necha oy oldin BiznesOS — biznesni boshqarish uchun mo'ljallangan veb-ilovani tugatganimda erishdim. Bu maqsadga erishish uchun men har kuni veb-dasturlashni o'rgandim, ko'p amaliyot qildim, turli muammolarni hal qildim va qiyinchiliklar bo'lsa ham, izchil ravishda davom ettirdim. Loyihani nihoyat tugatganimda, o'zimni juda faxrli va baxtli his qildim, chunki g'oyamni haqiqiy va foydali mahsulotga aylantira oldim. Bu menga yanada ko'proq ishonch berdi va kelajakda kattaroq maqsadlar qo'yishga undadi.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["My goal was to ...","Mening maqsadim ... edi."],
+["I achieved it ...","Men unga ... erishdim."],
+["To reach this goal, I ...","Bu maqsadga erishish uchun men ..."],
+["When I finished it, I felt ...","Uni tugatganimda, men ... his qildim."],
+["It gave me ... and motivated me ...","Bu menga ... berdi va meni ... undadi."]
+]
+},
+
+{
+id:4,
+title:"Describe a business you would like to start.",
+task:"Siz ochishni istagan biznes haqida gapirib bering.",
+
+points:[
+"What the business is",
+"Why you want to start it",
+"How you would run it",
+"And what you hope to achieve"
+],
+
+pointsUz:[
+"Biznes nima ekanini",
+"Uni nima uchun ochmoqchi ekaningizni",
+"Uni qanday boshqarishni rejalashtirayotganingizni",
+"Va undan qanday natijaga erishmoqchi ekaningizni"
+],
+
+answer:`I would like to talk about a business I would like to start. I want to start an IT education center. The main idea is to teach practical programming skills such as web development, Python, and other modern technologies. I want to start this business because there is a high demand for IT skills in Uzbekistan, and I want to help young people build a good career in technology. I would run it by creating quality courses, hiring experienced teachers, and offering both online and offline classes. I hope to make it a well-known and successful education center that helps many students get jobs and achieve their goals.`,
+
+translation:`Men ochishni istagan biznes haqida gapirmoqchiman. Men IT o'quv markazini ochmoqchiman. Asosiy g'oya — web development, Python va boshqa zamonaviy texnologiyalar bo'yicha amaliy dasturlash ko'nikmalarini o'rgatish. Men bu biznesni ochmoqchiman, chunki O'zbekistonda IT sohasiga talab yuqori va men yoshlarga texnologiya sohasida yaxshi martaba qurishga yordam bermoqchiman. Uni sifatli kurslar yaratish, tajribali o'qituvchilarni jalb qilish va onlayn hamda oflayn darslarni taklif qilish orqali boshqarishni rejalashtiraman. Men bu o'quv markazi mashhur va muvaffaqiyatli markazga aylanishini, ko'plab o'quvchilarga ish topishda va o'z maqsadlariga erishishda yordam berishini umid qilaman.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["I want to start ...","Men ... ochmoqchiman."],
+["The main idea is to ...","Asosiy g'oya — ..."],
+["I want to start it because ...","Men uni ... sababli ochmoqchiman."],
+["I would run it by ...","Uni ... orqali boshqaraman."],
+["I hope to ...","Men ... ni umid qilaman."]
+]
+},
+
+{
+id:5,
+title:"Describe a job you would like to try.",
+task:"Siz sinab ko'rishni istagan ish haqida gapirib bering.",
+
+points:[
+"What the job is",
+"Why you would like to try it",
+"What skills it may require",
+"And how it could be useful for you in the future"
+],
+
+pointsUz:[
+"Ish nima ekanini",
+"Uni nima uchun sinab ko'rishni istayotganingizni",
+"U qanday ko'nikmalarni talab qilishi mumkinligini",
+"Va u kelajakda siz uchun qanday foydali bo'lishini"
+],
+
+answer:`I would like to talk about a job I would like to try. I would like to try working as a product manager in an IT company. This job interests me because it combines technology, business, and teamwork. I want to try it to understand how real products are planned, developed, and delivered to users. It may require skills such as communication, problem-solving, project management, and a basic understanding of technology. I think it could be very useful for me in the future because it will help me gain leadership experience, learn how to work with different teams, and prepare me to create my own products or business later.`,
+
+translation:`Men sinab ko'rishni istagan ish haqida gapirmoqchiman. Men IT kompaniyasida mahsulot menejeri (product manager) sifatida ishlashni sinab ko'rishni istardim. Bu ish meni qiziqtiradi, chunki u texnologiya, biznes va jamoada ishlashni birlashtiradi. Men uni sinab ko'rishni xohlayman, chunki haqiqiy mahsulotlar qanday rejalashtirilishi, ishlab chiqilishi va foydalanuvchilarga yetkazib berilishini tushunmoqchiman. Bu ish muloqot, muammolarni hal qilish, loyiha boshqaruvi va texnologiya bo'yicha asosiy bilimlarni talab qilishi mumkin. Menimcha, bu kelajakda men uchun juda foydali bo'ladi, chunki u menga yetakchilik tajribasini beradi, turli jamoalar bilan ishlashni o'rgatadi va keyinchalik o'z mahsulotim yoki biznesimni yaratishga tayyorlaydi.`,
+
+phrases:[
+["I would like to talk about ...","Men ... haqida gapirmoqchiman."],
+["I would like to try ...","Men ... ni sinab ko'rishni istardim."],
+["This job interests me because ...","Bu ish meni qiziqtiradi, chunki ..."],
+["I want to try it to ...","Men uni ... uchun sinab ko'rmoqchiman."],
+["It may require skills such as ...","U ... kabi ko'nikmalarni talab qilishi mumkin."],
+["I think it could be useful because ...","Menimcha, u foydali bo'ladi, chunki ..."]
+]
+}
+
+];
+
+const STORAGE_KEY="part2-work-ambitions-completed";
+
+function getCompleted(){
+return JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");
+}
+
+function updateStats(){
+const completed=getCompleted();
+document.getElementById("completedCount").textContent=completed.length;
+document.getElementById("progressPercent").textContent=
+Math.round(completed.length/questions.length*100)+"%";
+}
+
+function section(title,icon,content,color){
+
+const backgrounds={
+pink:"bg-pink-50",
+indigo:"bg-indigo-50/60",
+amber:"bg-amber-50"
+};
+
+const textColors={
+pink:"text-pink-600",
+indigo:"text-indigo-600",
+amber:"text-amber-600"
+};
+
+return `
+<div class="mt-5">
+<button onclick="toggleSection(this)"
+class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+<span class="flex items-center gap-2 ${textColors[color]}">
+<i data-lucide="${icon}" class="w-5 h-5"></i>
+${title}
+</span>
+
+<i data-lucide="chevron-down" class="w-5 h-5"></i>
+</button>
+
+<div class="hidden mt-4 ${backgrounds[color]} rounded-xl p-4">
+${content}
+</div>
+</div>
+`;
+}
+
+function renderQuestions(data){
+
+const container=document.getElementById("questionsContainer");
+container.innerHTML="";
+
+if(!data.length){
+container.innerHTML=`
+<div class="bg-white border rounded-2xl p-10 text-center">
+<i data-lucide="search-x" class="w-12 h-12 mx-auto text-slate-300 mb-3"></i>
+<h3 class="font-bold text-lg">Savol topilmadi</h3>
+</div>`;
+lucide.createIcons();
+return;
+}
+
+const completed=getCompleted();
+
+data.forEach(q=>{
+
+const done=completed.includes(q.id);
+
+const card=document.createElement("div");
+card.className="bg-white border rounded-2xl overflow-hidden";
+
+card.innerHTML=`
+
+<div class="p-5 sm:p-6">
+
+<div class="flex items-start justify-between gap-3">
+
+<div class="flex gap-3">
+
+<div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold">
+${String(q.id).padStart(2,"0")}
+</div>
+
+<div>
+<h3 class="font-bold text-lg sm:text-xl">${q.title}</h3>
+<p class="text-sm text-slate-400 mt-2">${q.task}</p>
+</div>
+
+</div>
+
+<span class="text-green-600">
+${done?'<i data-lucide="check-circle"></i>':''}
+</span>
+
+</div>
+
+<div class="mt-6 bg-indigo-50/60 rounded-xl p-5">
+
+<div class="flex items-center gap-2 text-indigo-600 font-bold mb-4">
+<i data-lucide="clipboard-list"></i>
+Cue Card
+</div>
+
+<h4 class="font-semibold mb-4">${q.title}</h4>
+
+<p class="text-xs font-bold text-slate-400 mb-3">YOU SHOULD SAY:</p>
+
+<div class="space-y-3">
+${q.points.map((p,i)=>`
+<div class="flex gap-3 items-start">
+<i data-lucide="${['briefcase-business','calendar','star','check-circle'][i]}" class="w-5 h-5 text-indigo-600 shrink-0"></i>
+<span class="text-sm sm:text-base">${p}</span>
+</div>
+`).join("")}
+</div>
+
+</div>
+
+${section("Vazifa tarjimasi","languages",`
+
+<p class="font-medium mb-3">${q.task}</p>
+
+<p class="font-bold text-xs text-slate-500 mb-3">
+Quyidagilarni aytishingiz kerak:
+</p>
+
+<ul class="space-y-2">
+${q.pointsUz.map(p=>`
+<li class="text-sm text-slate-600 flex gap-2">
+<span class="text-pink-500">✓</span>${p}
+</li>
+`).join("")}
+</ul>
+
+`,"pink")}
+
+<div class="mt-6">
+
+<div class="flex items-center justify-between mb-3">
+
+<h4 class="font-bold flex items-center gap-2">
+<i data-lucide="message-square" class="text-indigo-600"></i>
+Sample Answer
+</h4>
+
+<button onclick="copyAnswer(this)"
+data-copy="${encodeURIComponent(q.answer)}"
+class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+<i data-lucide="copy" class="w-4 h-4"></i>
+Nusxalash
+</button>
+
+</div>
+
+<div class="bg-slate-50 border rounded-xl p-5">
+<p class="text-sm sm:text-base leading-8">${q.answer}</p>
+</div>
+
+</div>
+
+${section("Javob tarjimasi","languages",`
+
+<p class="text-sm sm:text-base leading-8 text-slate-700">
+${q.translation}
+</p>
+
+`,"indigo")}
+
+${section("Foydali iboralar","book-marked",`
+
+<div class="grid sm:grid-cols-2">
+
+${q.phrases.map((p,i)=>`
+
+<div class="p-4 border-b ${i%2===0?'sm:border-r':''}">
+
+<p class="font-semibold text-sm mb-2">${p[0]}</p>
+
+<p class="text-sm text-slate-500">→ ${p[1]}</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"amber")}
+
+<div class="mt-6 pt-5 border-t">
+
+<button onclick="toggleComplete(${q.id})"
+
+class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+
+${done?'bg-green-50 text-green-600':'bg-indigo-600 text-white hover:bg-indigo-700'}">
+
+<i data-lucide="${done?'check-circle':'check'}"></i>
+
+${done?"O'rganildi":"O'rganildi deb belgilash"}
+
+</button>
+
+</div>
+
+</div>
+`;
+
+container.appendChild(card);
+
+});
+
+lucide.createIcons();
+}
+
+function toggleSection(button){
+
+const content=button.nextElementSibling;
+content.classList.toggle("hidden");
+
+const icon=button.querySelector("i:last-child");
+
+icon.setAttribute(
+"data-lucide",
+content.classList.contains("hidden")?"chevron-down":"chevron-up"
+);
+
+lucide.createIcons();
+}
+
+function toggleComplete(id){
+
+let completed=getCompleted();
+
+if(completed.includes(id)){
+completed=completed.filter(x=>x!==id);
+}else{
+completed.push(id);
+}
+
+localStorage.setItem(STORAGE_KEY,JSON.stringify(completed));
+
+updateStats();
+renderQuestions(filterQuestions());
+}
+
+function filterQuestions(){
+
+const search=document.getElementById("searchInput").value.toLowerCase().trim();
+
+return questions.filter(q=>
+
+q.title.toLowerCase().includes(search) ||
+q.task.toLowerCase().includes(search) ||
+q.answer.toLowerCase().includes(search) ||
+q.translation.toLowerCase().includes(search)
+
+);
+}
+
+document.getElementById("searchInput").addEventListener("input",()=>{
+renderQuestions(filterQuestions());
+});
+
+function copyAnswer(button){
+
+const text=decodeURIComponent(button.dataset.copy);
+
+navigator.clipboard.writeText(text).then(()=>{
+
+const old=button.innerHTML;
+button.innerHTML="✓ Nusxalandi";
+
+setTimeout(()=>{
+button.innerHTML=old;
+lucide.createIcons();
+},1500);
+
+});
+
+}
+
+updateStats();
+renderQuestions(questions);
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

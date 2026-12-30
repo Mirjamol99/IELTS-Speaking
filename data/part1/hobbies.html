@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies | IELTS Speaking</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+<div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden md:flex fixed left-0 top-0 w-64 h-screen bg-white border-r flex-col p-6 z-40">
+
+        <a href="../../index.html" class="flex items-center gap-3 mb-12">
+            <div class="w-11 h-11 bg-indigo-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">
+                I
+            </div>
+
+            <div>
+                <h1 class="font-bold text-lg">IELTS Speaking</h1>
+                <p class="text-xs text-gray-400">O‘rganish platformasi</p>
+            </div>
+        </a>
+
+        <p class="text-xs font-bold text-gray-400 uppercase mb-4 px-3">
+            Asosiy menyu
+        </p>
+
+        <nav class="space-y-2">
+
+            <a href="../../index.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="house" class="w-5 h-5"></i>
+                Bosh sahifa
+            </a>
+
+            <a href="../../pages/part1.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl bg-indigo-50 text-indigo-600 font-semibold">
+                <i data-lucide="book-open" class="w-5 h-5"></i>
+                Speaking Part 1
+            </a>
+
+            <a href="../../pages/part2.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+                Speaking Part 2
+            </a>
+
+            <a href="../../pages/part3.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="messages-square" class="w-5 h-5"></i>
+                Speaking Part 3
+            </a>
+
+        </nav>
+
+        <div class="mt-auto bg-indigo-50 rounded-2xl p-4">
+            <p class="font-bold text-sm text-indigo-900">
+                Har kuni mashq qiling!
+            </p>
+            <p class="text-xs text-indigo-600 mt-2">
+                Bilim olishda davom eting.
+            </p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="flex-1 md:ml-64 min-w-0 pb-24">
+
+        <!-- HEADER -->
+        <header class="bg-white border-b px-5 md:px-10 py-5 sticky top-0 z-30">
+
+            <div class="max-w-5xl mx-auto flex items-center justify-between">
+
+                <div>
+                    <p class="text-xs text-gray-400">SPEAKING PART 1</p>
+                    <h2 class="text-xl font-bold mt-1">Hobbies</h2>
+                </div>
+
+                <a href="../../pages/part1.html"
+                   class="flex items-center gap-2 text-indigo-600 text-sm font-semibold">
+
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Orqaga</span>
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <div class="max-w-5xl mx-auto px-5 md:px-10 py-8">
+
+            <!-- TOPIC -->
+            <section class="mb-8">
+
+                <div class="flex items-center gap-3 mb-4">
+
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="heart" class="w-6 h-6"></i>
+                    </div>
+
+                    <div>
+                        <h1 class="text-2xl md:text-3xl font-bold">
+                            Hobbies
+                        </h1>
+
+                        <p class="text-sm text-gray-400">
+                            Sevimli mashg‘ulotlar
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="text-sm text-gray-500 leading-relaxed">
+                    Ushbu mavzuda bo‘sh vaqt, sevimli mashg‘ulotlar,
+                    sport, kitob o‘qish va yangi narsalarni o‘rganish
+                    haqida gapirishni o‘rganasiz.
+                </p>
+
+            </section>
+
+
+            <!-- PROGRESS -->
+            <section class="bg-white border rounded-2xl p-5 mb-8">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <div>
+                        <h3 class="font-bold">O‘rganish jarayoni</h3>
+                        <p class="text-xs text-gray-400 mt-1">
+                            Barcha 5 ta savolni o‘rganing.
+                        </p>
+                    </div>
+
+                    <span id="progress-text"
+                          class="font-bold text-indigo-600">
+                        0/5
+                    </span>
+
+                </div>
+
+                <div class="h-2 bg-gray-100 rounded-full overflow-hidden">
+
+                    <div id="progress-bar"
+                         class="h-full bg-indigo-600 rounded-full transition-all"
+                         style="width: 0%">
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUESTIONS -->
+            <div id="questions-container" class="space-y-8"></div>
+
+
+            <!-- NAVIGATION -->
+            <div class="flex justify-between items-center mt-10 gap-4">
+
+                <a href="technology.html"
+                   class="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-indigo-600">
+
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    Technology
+
+                </a>
+
+                <a href="../../pages/part1.html"
+                   class="flex items-center gap-2 bg-indigo-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-indigo-700">
+
+                    Mavzular
+
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- MOBILE NAVIGATION -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t z-50">
+
+    <div class="grid grid-cols-5 h-[70px] items-center">
+
+        <a href="../../index.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="house" class="w-5 h-5"></i>
+            <span class="text-[10px]">Bosh sahifa</span>
+        </a>
+
+        <a href="../../pages/part1.html"
+           class="flex flex-col items-center gap-1 text-indigo-600">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <span class="text-[10px] font-semibold">Part 1</span>
+        </a>
+
+        <a href="../../pages/part2.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 2</span>
+        </a>
+
+        <a href="../../pages/part3.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="messages-square" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 3</span>
+        </a>
+
+        <a href="../../pages/profile.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="user-round" class="w-5 h-5"></i>
+            <span class="text-[10px]">Profil</span>
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+const questions = [
+
+    {
+        question: "What do you do in your free time?",
+        translation: "Bo‘sh vaqtingizda nima bilan shug‘ullanasiz?",
+
+        answer: "In my free time, I usually code and work on my own projects. I also like watching educational videos, reading books, and sometimes playing football with my friends.",
+
+        uzbek: "Bo‘sh vaqtimda odatda dasturlash bilan shug‘ullanaman va o‘z loyihalarim ustida ishlayman. Shuningdek, ta’limiy videolar ko‘rishni, kitob o‘qishni yoqtiraman va ba’zan do‘stlarim bilan futbol o‘ynayman.",
+
+        phrases: [
+            ["In my free time, ...", "Bo‘sh vaqtimda, ..."],
+            ["I usually ...", "Odatda, ..."],
+            ["I also like ...", "Shuningdek, ... yoqtiraman."],
+            ["I enjoy ...", "Men ... zavq olaman."],
+            ["I'm interested in ...", "Men ... ga qiziqaman."],
+            ["Sometimes I ...", "Ba’zan men ..."]
+        ]
+    },
+
+    {
+        question: "What are your hobbies?",
+        translation: "Sizning sevimli mashg‘ulotlaringiz nimalar?",
+
+        answer: "My hobbies are programming, reading books, and playing football. I really enjoy coding because it helps me be creative and build useful projects. I also like reading, as it improves my knowledge and vocabulary.",
+
+        uzbek: "Mening sevimli mashg‘ulotlarim dasturlash, kitob o‘qish va futbol o‘ynashdir. Men dasturlashni juda yoqtiraman, chunki u menga ijodkor bo‘lishga va foydali loyihalar yaratishga yordam beradi. Shuningdek, kitob o‘qishni ham yoqtiraman, chunki u mening bilimim va lug‘at boyligimni oshiradi.",
+
+        phrases: [
+            ["My hobbies are ...", "Mening hobbilарim ..."],
+            ["I really enjoy ...", "Men ... ni juda yoqtiraman."],
+            ["I like ...", "Men ... ni yoqtiraman."],
+            ["Because it helps me ...", "Chunki u menga ... yordam beradi."],
+            ["It improves my ...", "U mening ... ni oshiradi."]
+        ]
+    },
+
+    {
+        question: "Do you prefer indoor or outdoor activities?",
+        translation: "Siz yopiq joydagi faoliyatlarni afzal ko‘rasizmi yoki ochiq havodagilarni?",
+
+        answer: "I prefer a balance of both indoor and outdoor activities. Indoors, I enjoy coding, reading, and watching educational videos. Outdoors, I like playing football and going for a walk because they help me stay active and healthy.",
+
+        uzbek: "Men ikkala turdagi faoliyatni ham muvozanatda afzal ko‘raman. Yopiq joylarda dasturlash, kitob o‘qish va ta’limiy videolar ko‘rishdan zavqlanaman. Ochiq havoda esa futbol o‘ynash va sayr qilishni yoqtiraman, chunki ular menga faol va sog‘lom bo‘lib turishga yordam beradi.",
+
+        phrases: [
+            ["I prefer ...", "Men ... ni afzal ko‘raman."],
+            ["I enjoy ...", "Men ... dan zavqlanaman."],
+            ["I like ...", "Men ... ni yoqtiraman."],
+            ["... because ...", "... chunki ..."],
+            ["They help me ...", "Ular menga ... yordam beradi."]
+        ]
+    },
+
+    {
+        question: "Have your hobbies changed since childhood?",
+        translation: "Bolaligingizdan beri sizning mashg‘ulotlaringiz o‘zgarganmi?",
+
+        answer: "Yes, my hobbies have changed a lot since childhood. When I was a child, I mainly enjoyed playing outdoor games, such as football, and watching cartoons. Now, I'm more interested in coding, reading books, and learning new skills online. I still play football sometimes, but I spend more time on my studies and projects.",
+
+        uzbek: "Ha, mening mashg‘ulotlarim bolaligimdan beri ancha o‘zgargan. Bola bo‘lganimda asosan futbol o‘ynash kabi ochiq havodagi o‘yinlardan zavqlanardim va multfilmlar ko‘rardim. Hozir esa men ko‘proq dasturlash, kitob o‘qish va onlayn yangi ko‘nikmalarni o‘rganishga qiziqaman. Hali ham ba’zan futbol o‘ynayman, lekin endi ko‘proq o‘qish va loyihalarimga vaqt ajrataman.",
+
+        phrases: [
+            ["Yes, my hobbies have ...", "Ha, mening mashg‘ulotlarim ..."],
+            ["When I was a child, ...", "Bola bo‘lganimda ..."],
+            ["Now, I'm more interested in ...", "Hozir esa men ko‘proq ... ga qiziqaman."],
+            ["I still ... sometimes.", "Hali ham ... ba’zan."],
+            ["I spend more time on ...", "Men endi ko‘proq ... ga vaqt ajrataman."]
+        ]
+    },
+
+    {
+        question: "Do you enjoy learning new things in your free time?",
+        translation: "Bo‘sh vaqtingizda yangi narsalarni o‘rganishdan zavqlanasizmi?",
+
+        answer: "Yes, I really enjoy learning new things in my free time. I think it is a great way to improve myself and gain new skills. For example, I often learn about web development, watch tutorials, and practice coding. It keeps me motivated and helps me become more confident.",
+
+        uzbek: "Ha, men bo‘sh vaqtimda yangi narsalarni o‘rganishdan juda zavqlanaman. Menimcha, bu o‘zimni rivojlantirish va yangi ko‘nikmalar egallashning ajoyib usuli. Masalan, men ko‘pincha web-dasturlash haqida o‘rganaman, darslik videolarini tomosha qilaman va kod yozish amaliyotini qilaman. Bu meni doim motivatsiyada ushlab turadi va o‘zimga bo‘lgan ishonchimni oshiradi.",
+
+        phrases: [
+            ["Yes, I really enjoy ...", "Ha, men juda zavqlanaman ..."],
+            ["In my free time, ...", "Bo‘sh vaqtimda ..."],
+            ["I think it is a great way ...", "Menimcha, bu ajoyib usul ..."],
+            ["For example, ...", "Masalan, ..."],
+            ["It keeps me ...", "Bu meni ... da ushlab turadi."],
+            ["It helps me become ...", "Bu menga ... bo‘lishga yordam beradi."]
+        ]
+    }
+
+];
+
+
+// RENDER QUESTIONS
+
+const container = document.getElementById("questions-container");
+
+function renderQuestions() {
+
+    container.innerHTML = questions.map((item, index) => {
+
+        const id = `hobbies-${index + 1}`;
+
+        return `
+
+        <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                 data-id="${id}">
+
+            <div class="flex justify-between items-start gap-3 mb-6">
+
+                <div>
+
+                    <span class="text-xs font-bold text-indigo-600">
+                        SAVOL ${String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <h2 class="text-xl md:text-2xl font-bold mt-2">
+                        ${item.question}
+                    </h2>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        ${item.translation}
+                    </p>
+
+                </div>
+
+                <button onclick="toggleFavorite('${id}')"
+                        class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+
+                    <i data-lucide="bookmark" class="w-5 h-5"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- ANSWER -->
+
+            <div class="mb-6">
+
+                <div class="flex items-center gap-2 mb-3">
+
+                    <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                        Answer
+                    </span>
+
+                    <span class="text-xs text-gray-400">
+                        Inglizcha javob
+                    </span>
+
+                </div>
+
+                <p class="text-gray-800 leading-8 text-base md:text-lg">
+                    ${item.answer}
+                </p>
+
+            </div>
+
+
+            <!-- TRANSLATION -->
+
+            <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                <span class="text-pink-600 text-sm font-bold">
+                    Tarjimasi
+                </span>
+
+                <p class="text-gray-700 leading-7 mt-2">
+                    ${item.uzbek}
+                </p>
+
+            </div>
+
+
+            <!-- PHRASES -->
+
+            <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                <h3 class="font-bold text-indigo-700 mb-4">
+                    Foydali iboralar
+                </h3>
+
+                <div class="space-y-3">
+
+                    ${item.phrases.map(phrase => `
+
+                        <div class="grid grid-cols-2 gap-3 text-sm">
+
+                            <span class="font-medium">
+                                ${phrase[0]}
+                            </span>
+
+                            <span class="text-gray-500">
+                                ${phrase[1]}
+                            </span>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- LEARNED BUTTON -->
+
+            <button onclick="markLearned('${id}')"
+                    class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
+                O‘rganildi
+
+            </button>
+
+        </section>
+
+        `;
+
+    }).join("");
+
+    lucide.createIcons();
+
+    updateButtons();
+    updateFavorites();
+
+}
+
+
+// LOCAL STORAGE
+
+function getLearned() {
+
+    return JSON.parse(
+        localStorage.getItem("ieltsLearned") || "[]"
+    );
+
+}
+
+
+function getFavorites() {
+
+    return JSON.parse(
+        localStorage.getItem("ieltsFavorites") || "[]"
+    );
+
+}
+
+
+// MARK LEARNED
+
+function markLearned(id) {
+
+    let learned = getLearned();
+
+    if (learned.includes(id)) {
+
+        learned = learned.filter(item => item !== id);
+
+    } else {
+
+        learned.push(id);
+
+    }
+
+    localStorage.setItem(
+        "ieltsLearned",
+        JSON.stringify(learned)
+    );
+
+    updateButtons();
+
+}
+
+
+// PROGRESS
+
+function updateProgress() {
+
+    const learned = getLearned();
+
+    const count = questions.filter((item, index) =>
+        learned.includes(`hobbies-${index + 1}`)
+    ).length;
+
+    document.getElementById("progress-text").textContent =
+        `${count}/5`;
+
+    document.getElementById("progress-bar").style.width =
+        `${count / 5 * 100}%`;
+
+}
+
+
+// BUTTONS
+
+function updateButtons() {
+
+    const learned = getLearned();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+        const button = card.querySelector(".learn-btn");
+
+        const active = learned.includes(id);
+
+        button.className = active
+            ? "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition"
+            : "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition";
+
+        button.innerHTML = active
+            ? '<i data-lucide="check-check" class="w-5 h-5"></i> O‘rganildi'
+            : '<i data-lucide="check-circle" class="w-5 h-5"></i> O‘rganildi';
+
+    });
+
+    updateProgress();
+    lucide.createIcons();
+
+}
+
+
+// FAVORITES
+
+function toggleFavorite(id) {
+
+    let favorites = getFavorites();
+
+    if (favorites.includes(id)) {
+
+        favorites = favorites.filter(item => item !== id);
+
+    } else {
+
+        favorites.push(id);
+
+    }
+
+    localStorage.setItem(
+        "ieltsFavorites",
+        JSON.stringify(favorites)
+    );
+
+    updateFavorites();
+
+}
+
+
+function updateFavorites() {
+
+    const favorites = getFavorites();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+        const button = card.querySelector(".favorite-btn");
+
+        const active = favorites.includes(id);
+
+        button.classList.toggle("text-indigo-600", active);
+        button.classList.toggle("text-gray-400", !active);
+
+        button.innerHTML = active
+            ? '<i data-lucide="bookmark-check" class="w-5 h-5"></i>'
+            : '<i data-lucide="bookmark" class="w-5 h-5"></i>';
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+// START
+
+renderQuestions();
+
+</script>
+
+</body>
+</html>

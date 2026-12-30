@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work and Career | IELTS Speaking Part 3</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+<div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+<a href="../../pages/part3.html"
+class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+<i data-lucide="arrow-left"></i>
+</a>
+<div>
+<p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+<h1 class="text-xl font-bold">Work and Career</h1>
+</div>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+<div class="mb-8">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center">
+<i data-lucide="briefcase-business" class="w-6 h-6"></i>
+</div>
+<div>
+<h2 class="text-2xl sm:text-3xl font-bold">Work and Career — Ish va kasb</h2>
+<p class="text-sm text-slate-400">IELTS Speaking Part 3</p>
+</div>
+</div>
+<p class="text-slate-500 mt-3">
+Ish, kasb tanlash, muvaffaqiyat, maosh va ish hayoti haqida 5 ta savol.
+</p>
+</div>
+
+<!-- STATISTICS -->
+
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+<h3 class="text-3xl font-bold">5</h3>
+</div>
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">O'rganilgan</p>
+<h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+</div>
+
+<div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jarayon</p>
+<h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+</div>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="relative mb-8">
+<i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+<input id="searchInput"
+type="text"
+placeholder="Savollarni qidirish..."
+class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500">
+</div>
+
+<h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+<p class="text-sm text-slate-400 mb-5">
+Savolni tanlang va javobni o'rganing.
+</p>
+
+<div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+IELTS Speaking Preparation
+</div>
+</footer>
+
+<script>
+
+// ========================================
+// QUESTIONS
+// ========================================
+
+const questions = [
+
+{
+id:1,
+
+title:"What makes a person successful in their career?",
+
+task:"Odamning kasbida muvaffaqiyatli bo'lishiga nimalar sabab bo'ladi?",
+
+answer:`I think several factors make a person successful in their career. First, having a clear goal is very important because it gives direction and motivation. Second, hard work and consistency help people improve and achieve their goals. In addition, continuous learning and developing new skills are also essential, especially in today's fast-changing world. Good communication and teamwork skills can also lead to success. Finally, I believe a positive attitude, such as being responsible, patient and open to new challenges, is key to a successful career.`,
+
+translation:`Menimcha, odamning kasbida muvaffaqiyatli bo'lishiga bir nechta omillar sabab bo'ladi. Birinchidan, aniq maqsadga ega bo'lish juda muhim, chunki u yo'nalish va motivatsiya beradi. Ikkinchidan, mehnat qilish va doimiylik odamga o'z maqsadlariga erishishda yordam beradi. Bundan tashqari, uzluksiz o'qish va yangi ko'nikmalarni rivojlantirish ham muhim, ayniqsa hozirgi tez o'zgarayotgan dunyoda. Yaxshi muloqot va jamoada ishlash ko'nikmalari ham muvaffaqiyatga olib keladi. Nihoyat, mas'uliyatli, sabrli va yangi qiyinchiliklarga ochiq bo'lish kabi ijobiy munosabat muvaffaqiyatli karyeraning asosiy kalitidir.`,
+
+ideas:[
+["Clear goal","aniq maqsad."],
+["Hard work","mehnat qilish."],
+["Continuous learning","uzluksiz o'qish, yangi ko'nikmalar."],
+["Teamwork","jamoada ishlash."],
+["Positive attitude","ijobiy munosabat (mas'uliyat, sabr, ochiqlik)."]
+],
+
+phrases:[
+["I think several factors make a person ...","Menimcha, bir nechta omillar odamni ... qiladi."],
+["First, having a clear goal ...","Birinchidan, aniq maqsadga ega bo'lish ..."],
+["Second, hard work and consistency ...","Ikkinchidan, mehnat va doimiylik ..."],
+["In addition, continuous learning ...","Bundan tashqari, uzluksiz o'qish ..."],
+["Good communication and teamwork ...","Yaxshi muloqot va jamoada ishlash ..."],
+["Finally, I believe a positive attitude ...","Nihoyat, menimcha, ijobiy munosabat ..."]
+]
+
+},
+
+{
+id:2,
+
+title:"Is salary the most important factor when choosing a job?",
+
+task:"Ish tanlashda maosh eng muhim omilmi?",
+
+answer:`In my opinion, salary is important when choosing a job, but it is not the only factor. A good salary can give financial security and a comfortable life, so it definitely matters. However, other factors are also very important, such as job satisfaction, work environment, career growth and a healthy work-life balance. For example, if a job has a high salary but is very stressful, I don't think it would be a good choice. Overall, I believe we should consider several factors, not just the salary, when choosing a job.`,
+
+translation:`Mening fikrimcha, ish tanlashda maosh muhim, lekin u yagona omil emas. Yaxshi maosh moliyaviy barqarorlik va qulay hayot berishi mumkin, shuning uchun u albatta ahamiyatga ega. Biroq, boshqa omillar ham juda muhim, masalan, ishdan qoniqish, ish muhiti, karyera o'sishi va ish bilan shaxsiy hayot o'rtasidagi muvozanat. Masalan, agar ishning maoshi yuqori bo'lsa, lekin juda stressli bo'lsa, menimcha, bu yaxshi tanlov bo'lmaydi. Umuman olganda, ish tanlashda faqat maoshni emas, bir nechta omillarni hisobga olish kerak.`,
+
+ideas:[
+["Salary","muhim, moliyaviy barqarorlik beradi."],
+["Not the only factor","yagona omil emas."],
+["Job satisfaction","ishdan qoniqish."],
+["Career growth","karyera o'sishi."],
+["Work-life balance","ish va shaxsiy hayot muvozanati."]
+],
+
+phrases:[
+["In my opinion, salary is important, but ...","Mening fikrimcha, maosh muhim, lekin ..."],
+["It can give financial security ...","Bu moliyaviy barqarorlik berishi mumkin ..."],
+["However, other factors are also ...","Biroq, boshqa omillar ham ..."],
+["Such as job satisfaction, ...","Masalan, ishdan qoniqish, ..."],
+["For example, if a job has a high salary ...","Masalan, agar ishning maoshi yuqori bo'lsa ..."],
+["Overall, I believe we should consider ...","Umuman olganda, menimcha, biz ... hisobga olishimiz kerak."]
+]
+
+},
+
+{
+id:3,
+
+title:"Why do people change their jobs?",
+
+task:"Odamlar nega ish joylarini o'zgartiradilar?",
+
+answer:`People change their jobs for several reasons. First, they may look for a better salary to improve their living standards. Second, they might want new challenges and opportunities to develop their skills and gain more experience. Third, some people change their jobs because they are not satisfied with the work environment, such as a bad boss, too much stress, or a lack of work-life balance. Overall, people usually change their jobs to have a more successful and happier career.`,
+
+translation:`Odamlar bir nechta sabablar tufayli ish joylarini o'zgartiradilar. Birinchidan, ular yashash sharoitlarini yaxshilash uchun yuqoriroq maosh topishni xohlashlari mumkin. Ikkinchidan, ular o'z ko'nikmalarini rivojlantirish va ko'proq tajriba orttirish uchun yangi qiyinchiliklar va imkoniyatlar izlashadi. Uchinchidan, ba'zi odamlar ish muhitidan qoniqmagani uchun ish joyini o'zgartiradilar, masalan, yomon rahbar, ortiqcha stress yoki ish va shaxsiy hayot muvozanatining yo'qligi. Umuman olganda, odamlar odatda yanada muvaffaqiyatli va baxtli karyeraga ega bo'lish uchun ish joylarini o'zgartiradilar.`,
+
+ideas:[
+["Better salary","yuqoriroq maosh topish."],
+["New challenges","yangi qiyinchiliklar va imkoniyatlar."],
+["Develop skills","ko'nikmalarni rivojlantirish."],
+["Work environment","ish muhiti (rahbar, stress va boshqalar)."],
+["Work-life balance","ish va shaxsiy hayot muvozanati."]
+],
+
+phrases:[
+["People change their jobs for ...","Odamlar ishlarini ... uchun o'zgartiradilar."],
+["First, they may look for ...","Birinchidan, ular ... izlashlari mumkin."],
+["Second, they might want ...","Ikkinchidan, ular ... xohlashlari mumkin."],
+["Third, some people change their jobs ...","Uchinchidan, ba'zi odamlar ishlarini ..."],
+["Such as a bad boss, too much stress ...","Masalan, yomon rahbar, ortiqcha stress ..."],
+["Overall, people usually change their jobs to ...","Umuman olganda, odamlar ishlarini ... uchun o'zgartiradilar."]
+]
+
+},
+
+{
+id:4,
+
+title:"What skills are important in the workplace?",
+
+task:"Ish joyida qaysi ko'nikmalar muhim?",
+
+answer:`I think several skills are important in the workplace. First, communication skills are essential because they help us work well with colleagues and share ideas clearly. Second, teamwork is also very important, as most jobs require working with other people. Third, problem-solving skills are useful because they help us find effective solutions when facing challenges. In addition, time management and adaptability are also key, especially in a fast-changing work environment. Overall, a combination of these skills can help people be more productive and successful.`,
+
+translation:`Menimcha, ish joyida bir nechta ko'nikmalar muhim. Birinchidan, muloqot qilish ko'nikmalari juda muhim, chunki ular hamkasblar bilan yaxshi ishlashga va g'oyalarni aniq ifodalashga yordam beradi. Ikkinchidan, jamoada ishlash ham muhim, chunki ko'pgina ishlar boshqalar bilan hamkorlikda bajariladi. Uchinchidan, muammolarni hal qilish ko'nikmalari foydali, chunki ular qiyinchiliklar yuzaga kelganda samarali yechim topishga yordam beradi. Bundan tashqari, vaqtni boshqarish va moslashuvchanlik ham juda muhim, ayniqsa tez o'zgaradigan ish muhitida. Umuman olganda, bu ko'nikmalarning uyg'unligi odamlarga yanada samarali va muvaffaqiyatli bo'lishga yordam beradi.`,
+
+ideas:[
+["Communication skills","muloqot qilish ko'nikmalari."],
+["Teamwork","jamoada ishlash."],
+["Problem-solving skills","muammolarni hal qilish ko'nikmalari."],
+["Time management","vaqtni boshqarish."],
+["Adaptability","moslashuvchanlik."]
+],
+
+phrases:[
+["I think several skills are important ...","Menimcha, bir nechta ko'nikmalar muhim ..."],
+["First, communication skills ...","Birinchidan, muloqot ko'nikmalari ..."],
+["Second, teamwork is also ...","Ikkinchidan, jamoada ishlash ham ..."],
+["Third, problem-solving skills ...","Uchinchidan, muammolarni hal qilish ko'nikmalari ..."],
+["In addition, time management and ...","Bundan tashqari, vaqtni boshqarish va ..."],
+["Overall, a combination of these skills ...","Umuman olganda, bu ko'nikmalarning uyg'unligi ..."]
+]
+
+},
+
+{
+id:5,
+
+title:"Do you think working from home is a good idea?",
+
+task:"Uyda turib ishlash yaxshi g'oya, deb o'ylaysizmi?",
+
+answer:`Yes, I think working from home can be a good idea in many cases. It offers more flexibility, saves time and money on commuting, and helps people keep a better work-life balance. Many people can also focus better and be more productive at home. However, it also has some disadvantages. For example, some people may feel lonely or find it hard to separate work from personal life. Overall, I think it is a good option, especially when there is trust and good communication in the team.`,
+
+translation:`Ha, menimcha, ko'plab holatlarda uyda turib ishlash yaxshi g'oya bo'lishi mumkin. U ko'proq moslashuvchanlik beradi, qatnovga ketadigan vaqt va pulni tejaydi va ish hamda shaxsiy hayot o'rtasida yaxshiroq muvozanat saqlashga yordam beradi. Ko'plab odamlar uyda yanada yaxshi diqqatini jamlab, samaraliroq ishlashlari ham mumkin. Biroq, uning ba'zi kamchiliklari ham bor. Masalan, ba'zi odamlar o'zini yolg'iz his qilishi yoki ish va shaxsiy hayotni ajratishda qiyinchiliklarga duch kelishi mumkin. Umuman olganda, menimcha, agar jamoada ishonch va yaxshi muloqot bo'lsa, uyda ishlash yaxshi tanlovdir.`,
+
+ideas:[
+["Flexibility","moslashuvchanlik."],
+["Saves time and money","vaqt va pulni tejaydi."],
+["Work-life balance","ish va shaxsiy hayot muvozanati."],
+["Productive","samaraliroq bo'lish."],
+["Disadvantages","kamchiliklar."],
+["Trust and communication","ishonch va yaxshi muloqot."]
+],
+
+phrases:[
+["Yes, I think working from home ...","Ha, menimcha, uyda ishlash ..."],
+["It offers more flexibility ...","U ko'proq moslashuvchanlik beradi ..."],
+["It helps people keep a ...","Bu odamlarga ... saqlashga yordam beradi."],
+["Many people can also ...","Ko'plab odamlar ham ..."],
+["However, it also has some ...","Biroq, uning ba'zi ... ham bor."],
+["Overall, I think it is a good option ...","Umuman olganda, menimcha, bu yaxshi tanlov ..."]
+]
+
+}
+
+];
+
+
+// ========================================
+// STORAGE
+// ========================================
+
+function getCompleted(){
+return JSON.parse(
+localStorage.getItem("part3-work-career-completed") || "[]"
+);
+}
+
+
+// ========================================
+// STATISTICS
+// ========================================
+
+function updateStats(){
+
+const completed=getCompleted();
+
+document.getElementById("completedCount").textContent=completed.length;
+
+document.getElementById("progressPercent").textContent=
+Math.round(completed.length/questions.length*100)+"%";
+
+}
+
+
+// ========================================
+// SECTION
+// ========================================
+
+function section(title,icon,content,color){
+
+const backgrounds={
+pink:"bg-pink-50",
+indigo:"bg-indigo-50/60",
+amber:"bg-amber-50"
+};
+
+const textColors={
+pink:"text-pink-600",
+indigo:"text-indigo-600",
+amber:"text-amber-600"
+};
+
+return `
+<div class="mt-5">
+
+<button onclick="toggleSection(this)"
+class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+<span class="flex items-center gap-2 ${textColors[color]}">
+<i data-lucide="${icon}" class="w-5 h-5"></i>
+${title}
+</span>
+
+<i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+</button>
+
+<div class="hidden mt-4 ${backgrounds[color]} rounded-xl p-4">
+${content}
+</div>
+
+</div>
+`;
+
+}
+
+
+// ========================================
+// RENDER
+// ========================================
+
+const container=document.getElementById("questionsContainer");
+
+function renderQuestions(data){
+
+container.innerHTML="";
+
+if(!data.length){
+
+container.innerHTML=`
+<div class="bg-white border rounded-2xl p-10 text-center">
+<i data-lucide="search-x" class="w-12 h-12 mx-auto text-slate-300 mb-3"></i>
+<h3 class="font-bold text-lg">Savol topilmadi</h3>
+<p class="text-slate-400 text-sm mt-2">Boshqa kalit so'z bilan qidiring.</p>
+</div>`;
+
+lucide.createIcons();
+return;
+
+}
+
+const completed=getCompleted();
+
+data.forEach(q=>{
+
+const done=completed.includes(q.id);
+
+const card=document.createElement("div");
+
+card.className="bg-white border rounded-2xl overflow-hidden";
+
+card.innerHTML=`
+
+<div class="p-5 sm:p-6">
+
+<div class="flex items-start justify-between gap-3">
+
+<div class="flex gap-3">
+
+<div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold">
+${String(q.id).padStart(2,"0")}
+</div>
+
+<div>
+<h3 class="font-bold text-lg sm:text-xl">${q.title}</h3>
+<p class="text-sm text-slate-400 mt-2">${q.task}</p>
+</div>
+
+</div>
+
+<span class="text-green-600">
+${done?'<i data-lucide="check-circle"></i>':''}
+</span>
+
+</div>
+
+
+<!-- QUESTION TRANSLATION -->
+
+${section("Tarjimasi (Savol)","languages",`
+<p class="font-medium mb-3">${q.task}</p>
+`,"pink")}
+
+
+<!-- SAMPLE ANSWER -->
+
+<div class="mt-6">
+
+<div class="flex items-center justify-between mb-3">
+
+<h4 class="font-bold flex items-center gap-2">
+<i data-lucide="message-square" class="text-indigo-600"></i>
+Sample Answer
+</h4>
+
+<button onclick="copyAnswer(this)"
+data-copy="${encodeURIComponent(q.answer)}"
+class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+
+<i data-lucide="copy" class="w-4 h-4"></i>
+Nusxalash
+
+</button>
+
+</div>
+
+<div class="bg-slate-50 border rounded-xl p-5">
+
+<p class="text-xs font-bold text-indigo-500 mb-3">
+≈ 25–30 SECONDS
+</p>
+
+<p class="text-sm sm:text-base leading-8">${q.answer}</p>
+
+</div>
+
+</div>
+
+
+<!-- ANSWER TRANSLATION -->
+
+${section("Javob tarjimasi","languages",`
+<p class="text-sm sm:text-base leading-8 text-slate-700">
+${q.translation}
+</p>
+`,"indigo")}
+
+
+<!-- MAIN IDEAS -->
+
+${section("Asosiy g'oyalar (Main Ideas)","target",`
+
+<div class="space-y-3">
+
+${q.ideas.map(p=>`
+
+<div class="p-3 border-b border-slate-200">
+
+<p class="font-semibold text-sm mb-1">
+<span class="bg-indigo-100 text-indigo-700 px-2 py-1 rounded-lg">
+${p[0]}
+</span>
+</p>
+
+<p class="text-sm text-slate-600">
+→ ${p[1]}
+</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"pink")}
+
+
+<!-- USEFUL PHRASES -->
+
+${section("Foydali iboralar (Useful Phrases)","message-circle",`
+
+<div class="grid sm:grid-cols-2">
+
+${q.phrases.map((p,i)=>`
+
+<div class="p-4 border-b ${i%2===0?'sm:border-r':''}">
+
+<p class="font-semibold text-sm mb-2">
+${p[0]}
+</p>
+
+<p class="text-sm text-slate-500">
+→ ${p[1]}
+</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"amber")}
+
+
+<!-- COMPLETE -->
+
+<div class="mt-6 pt-5 border-t">
+
+<button onclick="toggleComplete(${q.id})"
+
+class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+
+${done?'bg-green-50 text-green-600':'bg-indigo-600 text-white hover:bg-indigo-700'}">
+
+<i data-lucide="${done?'check-circle':'check'}"></i>
+
+${done?"O'rganildi":"O'rganildi deb belgilash"}
+
+</button>
+
+</div>
+
+</div>
+`;
+
+container.appendChild(card);
+
+});
+
+lucide.createIcons();
+
+}
+
+
+// ========================================
+// TOGGLE SECTION
+// ========================================
+
+function toggleSection(button){
+
+const content=button.nextElementSibling;
+
+content.classList.toggle("hidden");
+
+const icon=button.querySelector("i:last-child");
+
+icon.setAttribute(
+"data-lucide",
+content.classList.contains("hidden")?"chevron-down":"chevron-up"
+);
+
+lucide.createIcons();
+
+}
+
+
+// ========================================
+// COMPLETE
+// ========================================
+
+function toggleComplete(id){
+
+let completed=getCompleted();
+
+if(completed.includes(id)){
+completed=completed.filter(x=>x!==id);
+}else{
+completed.push(id);
+}
+
+localStorage.setItem(
+"part3-work-career-completed",
+JSON.stringify(completed)
+);
+
+updateStats();
+
+renderQuestions(filterQuestions());
+
+}
+
+
+// ========================================
+// SEARCH
+// ========================================
+
+function filterQuestions(){
+
+const search=document.getElementById("searchInput").value.toLowerCase().trim();
+
+return questions.filter(q=>
+
+q.title.toLowerCase().includes(search) ||
+q.task.toLowerCase().includes(search) ||
+q.answer.toLowerCase().includes(search) ||
+q.translation.toLowerCase().includes(search) ||
+q.ideas.some(p=>p.join(" ").toLowerCase().includes(search)) ||
+q.phrases.some(p=>p.join(" ").toLowerCase().includes(search))
+
+);
+
+}
+
+document.getElementById("searchInput").addEventListener("input",()=>{
+renderQuestions(filterQuestions());
+});
+
+
+// ========================================
+// COPY
+// ========================================
+
+function copyAnswer(button){
+
+const text=decodeURIComponent(button.dataset.copy);
+
+navigator.clipboard.writeText(text).then(()=>{
+
+const old=button.innerHTML;
+
+button.innerHTML="✓ Nusxalandi";
+
+setTimeout(()=>{
+button.innerHTML=old;
+lucide.createIcons();
+},1500);
+
+});
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

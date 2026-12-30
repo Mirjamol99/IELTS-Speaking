@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Work and Study | IELTS Speaking</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+    <!-- ASOSIY KONTEYNER -->
+    <div class="min-h-screen flex">
+
+        <!-- DESKTOP SIDEBAR -->
+        <aside class="hidden md:flex fixed left-0 top-0 w-64 h-screen bg-white border-r flex-col p-6 z-40">
+
+            <a href="../../index.html" class="flex items-center gap-3 mb-12">
+
+                <div class="w-11 h-11 bg-indigo-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">
+                    I
+                </div>
+
+                <div>
+                    <h1 class="font-bold text-lg">IELTS Speaking</h1>
+                    <p class="text-xs text-gray-400">O‘rganish platformasi</p>
+                </div>
+
+            </a>
+
+            <p class="text-xs font-bold text-gray-400 uppercase mb-4 px-3">
+                Asosiy menyu
+            </p>
+
+            <nav class="space-y-2">
+
+                <a href="../../index.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                    <i data-lucide="house" class="w-5 h-5"></i>
+                    Bosh sahifa
+                </a>
+
+                <a href="../../pages/part1.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl bg-indigo-50 text-indigo-600 font-semibold">
+                    <i data-lucide="book-open" class="w-5 h-5"></i>
+                    Speaking Part 1
+                </a>
+
+                <a href="../../pages/part2.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                    <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+                    Speaking Part 2
+                </a>
+
+                <a href="../../pages/part3.html"
+                   class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                    <i data-lucide="messages-square" class="w-5 h-5"></i>
+                    Speaking Part 3
+                </a>
+
+            </nav>
+
+            <div class="mt-auto bg-indigo-50 rounded-2xl p-4">
+                <p class="font-bold text-sm text-indigo-900">
+                    Har kuni mashq qiling!
+                </p>
+                <p class="text-xs text-indigo-600 mt-2">
+                    Bilim olishda davom eting.
+                </p>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="flex-1 md:ml-64 min-w-0 pb-24 md:pb-10">
+
+            <!-- HEADER -->
+            <header class="bg-white border-b px-5 md:px-10 py-5 sticky top-0 z-30">
+
+                <div class="max-w-5xl mx-auto flex items-center justify-between">
+
+                    <div>
+                        <p class="text-xs text-gray-400">SPEAKING PART 1</p>
+
+                        <h2 class="text-xl font-bold mt-1">
+                            Work and Study
+                        </h2>
+                    </div>
+
+                    <a href="../../pages/part1.html"
+                       class="flex items-center gap-2 text-indigo-600 text-sm font-semibold">
+
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+
+                        <span class="hidden sm:inline">Mavzularga qaytish</span>
+
+                    </a>
+
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+            <div class="max-w-5xl mx-auto px-5 md:px-10 py-8">
+
+                <!-- TOPIC INFO -->
+                <section class="mb-8">
+
+                    <div class="flex items-center gap-3 mb-4">
+
+                        <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                        </div>
+
+                        <div>
+                            <h1 class="text-2xl md:text-3xl font-bold">
+                                Work and Study
+                            </h1>
+
+                            <p class="text-sm text-gray-400">
+                                Ish va ta'lim
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">
+                        Ushbu mavzuda o‘qish, dasturlash, kelajakdagi
+                        kasb va ta'lim haqidagi savollarni o‘rganamiz.
+                    </p>
+
+                </section>
+
+
+                <!-- PROGRESS -->
+                <section class="bg-white border rounded-2xl p-5 mb-8">
+
+                    <div class="flex justify-between items-center mb-3">
+
+                        <div>
+                            <h3 class="font-bold">O‘rganish jarayoni</h3>
+                            <p class="text-xs text-gray-400 mt-1">
+                                Barcha savollarni o‘rganib chiqing.
+                            </p>
+                        </div>
+
+                        <span id="progress-text"
+                              class="font-bold text-indigo-600">
+                            0/5
+                        </span>
+
+                    </div>
+
+                    <div class="h-2 bg-gray-100 rounded-full overflow-hidden">
+
+                        <div id="progress-bar"
+                             class="h-full bg-indigo-600 rounded-full transition-all"
+                             style="width: 0%">
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- QUESTIONS -->
+                <div class="space-y-8">
+
+
+                    <!-- QUESTION 1 -->
+                    <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                             data-id="work-study-1">
+
+                        <div class="flex justify-between items-start gap-3 mb-5">
+
+                            <div>
+                                <span class="text-xs font-bold text-indigo-600">
+                                    SAVOL 01
+                                </span>
+
+                                <h2 class="text-xl md:text-2xl font-bold mt-2">
+                                    Do you work or study?
+                                </h2>
+
+                                <p class="text-sm text-gray-500 mt-2">
+                                    Siz ishlaysizmi yoki o‘qiysizmi?
+                                </p>
+                            </div>
+
+                            <button onclick="toggleFavorite('work-study-1', this)"
+                                    class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+
+                                <i data-lucide="bookmark" class="w-5 h-5"></i>
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- ANSWER -->
+                        <div class="mb-6">
+
+                            <div class="flex items-center gap-2 mb-3">
+
+                                <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                                    Answer
+                                </span>
+
+                                <span class="text-xs text-gray-400">
+                                    Inglizcha javob
+                                </span>
+
+                            </div>
+
+                            <p class="text-gray-800 leading-8 text-base md:text-lg">
+                                I am currently a student, but I am also interested in programming.
+                                I build websites and work on my own projects.
+                                I really enjoy learning new things about technology.
+                            </p>
+
+                        </div>
+
+
+                        <!-- TRANSLATION -->
+                        <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                            <span class="text-pink-600 text-sm font-bold">
+                                Tarjimasi
+                            </span>
+
+                            <p class="text-gray-700 leading-7 mt-2">
+                                Men hozirda o‘quvchiman, lekin dasturlashga ham qiziqaman.
+                                Men veb-saytlar yarataman va o‘z loyihalarim ustida ishlayman.
+                                Texnologiya haqida yangi narsalarni o‘rganish menga juda yoqadi.
+                            </p>
+
+                        </div>
+
+
+                        <!-- USEFUL PHRASES -->
+                        <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                            <h3 class="font-bold text-indigo-700 mb-4">
+                                Foydali iboralar
+                            </h3>
+
+                            <div class="space-y-3">
+
+                                <div class="grid grid-cols-2 gap-3 text-sm">
+                                    <span>Currently</span>
+                                    <span class="text-gray-500">Hozirda</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3 text-sm">
+                                    <span>I am interested in</span>
+                                    <span class="text-gray-500">Men ... ga qiziqaman</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3 text-sm">
+                                    <span>I build websites</span>
+                                    <span class="text-gray-500">Men veb-saytlar yarataman</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3 text-sm">
+                                    <span>I work on my own projects</span>
+                                    <span class="text-gray-500">Men o‘z loyihalarim ustida ishlayman</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3 text-sm">
+                                    <span>I really enjoy</span>
+                                    <span class="text-gray-500">Menga juda yoqadi</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3 text-sm">
+                                    <span>Learning new things</span>
+                                    <span class="text-gray-500">Yangi narsalarni o‘rganish</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- LEARNED BUTTON -->
+                        <button onclick="markLearned('work-study-1', this)"
+                                class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                            <i data-lucide="check-circle" class="w-5 h-5"></i>
+
+                            O‘rganildi
+
+                        </button>
+
+                    </section>
+
+
+
+                    <!-- QUESTION 2 -->
+                    <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                             data-id="work-study-2">
+
+                        <div class="flex justify-between items-start gap-3 mb-5">
+
+                            <div>
+                                <span class="text-xs font-bold text-indigo-600">SAVOL 02</span>
+
+                                <h2 class="text-xl md:text-2xl font-bold mt-2">
+                                    What do you study?
+                                </h2>
+
+                                <p class="text-sm text-gray-500 mt-2">
+                                    Siz nima o‘qiysiz?
+                                </p>
+                            </div>
+
+                            <button onclick="toggleFavorite('work-study-2', this)"
+                                    class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+                                <i data-lucide="bookmark" class="w-5 h-5"></i>
+                            </button>
+
+                        </div>
+
+
+                        <div class="mb-6">
+
+                            <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                                Answer
+                            </span>
+
+                            <p class="text-gray-800 leading-8 text-base md:text-lg mt-4">
+                                I study programming and web development.
+                                I am learning how to build modern and useful websites and applications.
+                            </p>
+
+                        </div>
+
+
+                        <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                            <span class="text-pink-600 text-sm font-bold">
+                                Tarjimasi
+                            </span>
+
+                            <p class="text-gray-700 leading-7 mt-2">
+                                Men dasturlash va veb-dasturlashni o‘qiyman.
+                                Men zamonaviy va foydali veb-saytlar hamda
+                                ilovalar yaratishni o‘rganyapman.
+                            </p>
+
+                        </div>
+
+
+                        <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                            <h3 class="font-bold text-indigo-700 mb-4">
+                                Foydali iboralar
+                            </h3>
+
+                            <div class="space-y-3 text-sm">
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I study ...</span>
+                                    <span class="text-gray-500">Men ... ni o‘qiyman</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I am learning ...</span>
+                                    <span class="text-gray-500">Men ... ni o‘rganyapman</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Web development</span>
+                                    <span class="text-gray-500">Veb-dasturlash</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Build websites</span>
+                                    <span class="text-gray-500">Veb-saytlar yaratmoq</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Applications</span>
+                                    <span class="text-gray-500">Ilovalar</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Modern and useful</span>
+                                    <span class="text-gray-500">Zamonaviy va foydali</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <button onclick="markLearned('work-study-2', this)"
+                                class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                            <i data-lucide="check-circle" class="w-5 h-5"></i>
+                            O‘rganildi
+
+                        </button>
+
+                    </section>
+
+
+
+                    <!-- QUESTION 3 -->
+                    <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                             data-id="work-study-3">
+
+                        <div class="flex justify-between items-start gap-3 mb-5">
+
+                            <div>
+                                <span class="text-xs font-bold text-indigo-600">SAVOL 03</span>
+
+                                <h2 class="text-xl md:text-2xl font-bold mt-2">
+                                    Why did you choose this subject?
+                                </h2>
+
+                                <p class="text-sm text-gray-500 mt-2">
+                                    Nega aynan shu yo‘nalishni tanladingiz?
+                                </p>
+                            </div>
+
+                            <button onclick="toggleFavorite('work-study-3', this)"
+                                    class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+                                <i data-lucide="bookmark" class="w-5 h-5"></i>
+                            </button>
+
+                        </div>
+
+
+                        <div class="mb-6">
+
+                            <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                                Answer
+                            </span>
+
+                            <p class="text-gray-800 leading-8 text-base md:text-lg mt-4">
+                                I chose this subject because I am really interested in technology.
+                                I enjoy solving problems and creating useful things,
+                                such as websites and applications.
+                            </p>
+
+                        </div>
+
+
+                        <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                            <span class="text-pink-600 text-sm font-bold">
+                                Tarjimasi
+                            </span>
+
+                            <p class="text-gray-700 leading-7 mt-2">
+                                Men bu yo‘nalishni texnologiyaga katta qiziqishim borligi uchun tanladim.
+                                Men muammolarni hal qilishni va veb-saytlar hamda ilovalar kabi
+                                foydali narsalarni yaratishni yoqtiraman.
+                            </p>
+
+                        </div>
+
+
+                        <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                            <h3 class="font-bold text-indigo-700 mb-4">
+                                Foydali iboralar
+                            </h3>
+
+                            <div class="space-y-3 text-sm">
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I chose this subject ...</span>
+                                    <span class="text-gray-500">Men bu yo‘nalishni tanladim ...</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I am really interested in ...</span>
+                                    <span class="text-gray-500">Men ... ga juda qiziqaman</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I enjoy ...</span>
+                                    <span class="text-gray-500">Men ... ni yoqtiraman</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Solving problems</span>
+                                    <span class="text-gray-500">Muammolarni hal qilish</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Creating useful things</span>
+                                    <span class="text-gray-500">Foydali narsalarni yaratish</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Such as ...</span>
+                                    <span class="text-gray-500">Masalan, ...</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <button onclick="markLearned('work-study-3', this)"
+                                class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                            <i data-lucide="check-circle" class="w-5 h-5"></i>
+                            O‘rganildi
+
+                        </button>
+
+                    </section>
+
+
+
+                    <!-- QUESTION 4 -->
+                    <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                             data-id="work-study-4">
+
+                        <div class="flex justify-between items-start gap-3 mb-5">
+
+                            <div>
+                                <span class="text-xs font-bold text-indigo-600">SAVOL 04</span>
+
+                                <h2 class="text-xl md:text-2xl font-bold mt-2">
+                                    Do you enjoy studying?
+                                </h2>
+
+                                <p class="text-sm text-gray-500 mt-2">
+                                    O‘qishni yoqtirasizmi?
+                                </p>
+                            </div>
+
+                            <button onclick="toggleFavorite('work-study-4', this)"
+                                    class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+                                <i data-lucide="bookmark" class="w-5 h-5"></i>
+                            </button>
+
+                        </div>
+
+
+                        <div class="mb-6">
+
+                            <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                                Answer
+                            </span>
+
+                            <p class="text-gray-800 leading-8 text-base md:text-lg mt-4">
+                                Yes, I do. I really enjoy studying because I like learning new things,
+                                especially about technology. It helps me to improve my skills
+                                and reach my future goals.
+                            </p>
+
+                        </div>
+
+
+                        <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                            <span class="text-pink-600 text-sm font-bold">
+                                Tarjimasi
+                            </span>
+
+                            <p class="text-gray-700 leading-7 mt-2">
+                                Ha, yoqtiraman. Men o‘qishni juda yoqtiraman,
+                                chunki yangi narsalarni o‘rganishni, ayniqsa texnologiya haqida
+                                o‘rganishni yaxshi ko‘raman. Bu mening ko‘nikmalarimni
+                                rivojlantirishga va kelajakdagi maqsadlarimga erishishga yordam beradi.
+                            </p>
+
+                        </div>
+
+
+                        <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                            <h3 class="font-bold text-indigo-700 mb-4">
+                                Foydali iboralar
+                            </h3>
+
+                            <div class="space-y-3 text-sm">
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Yes, I do.</span>
+                                    <span class="text-gray-500">Ha, yoqtiraman.</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I really enjoy ...</span>
+                                    <span class="text-gray-500">Men ... ni juda yoqtiraman.</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I like learning ...</span>
+                                    <span class="text-gray-500">Men ... ni o‘rganishni yaxshi ko‘raman.</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Especially ...</span>
+                                    <span class="text-gray-500">Ayniqsa, ...</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>It helps me to ...</span>
+                                    <span class="text-gray-500">Bu menga ... yordam beradi.</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Improve my skills</span>
+                                    <span class="text-gray-500">Ko‘nikmalarimni rivojlantirish</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Reach my future goals</span>
+                                    <span class="text-gray-500">Kelajakdagi maqsadlarimga erishish</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <button onclick="markLearned('work-study-4', this)"
+                                class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                            <i data-lucide="check-circle" class="w-5 h-5"></i>
+                            O‘rganildi
+
+                        </button>
+
+                    </section>
+
+
+
+                    <!-- QUESTION 5 -->
+                    <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                             data-id="work-study-5">
+
+                        <div class="flex justify-between items-start gap-3 mb-5">
+
+                            <div>
+                                <span class="text-xs font-bold text-indigo-600">SAVOL 05</span>
+
+                                <h2 class="text-xl md:text-2xl font-bold mt-2">
+                                    What would you like to do in the future?
+                                </h2>
+
+                                <p class="text-sm text-gray-500 mt-2">
+                                    Kelajakda nima bilan shug‘ullanishni xohlaysiz?
+                                </p>
+                            </div>
+
+                            <button onclick="toggleFavorite('work-study-5', this)"
+                                    class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+                                <i data-lucide="bookmark" class="w-5 h-5"></i>
+                            </button>
+
+                        </div>
+
+
+                        <div class="mb-6">
+
+                            <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                                Answer
+                            </span>
+
+                            <p class="text-gray-800 leading-8 text-base md:text-lg mt-4">
+                                In the future, I would like to become a professional software engineer.
+                                I want to build useful and modern applications that can solve real
+                                problems and help people in their daily lives.
+                            </p>
+
+                        </div>
+
+
+                        <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                            <span class="text-pink-600 text-sm font-bold">
+                                Tarjimasi
+                            </span>
+
+                            <p class="text-gray-700 leading-7 mt-2">
+                                Kelajakda men professional dasturchi bo‘lishni xohlayman.
+                                Men odamlarga kundalik hayotda yordam beradigan va real muammolarni
+                                hal qiladigan foydali va zamonaviy ilovalar yaratmoqchiman.
+                            </p>
+
+                        </div>
+
+
+                        <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                            <h3 class="font-bold text-indigo-700 mb-4">
+                                Foydali iboralar
+                            </h3>
+
+                            <div class="space-y-3 text-sm">
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>In the future ...</span>
+                                    <span class="text-gray-500">Kelajakda ...</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I would like to ...</span>
+                                    <span class="text-gray-500">Men ... ni xohlardim.</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Become a professional ...</span>
+                                    <span class="text-gray-500">... bo‘lishni xohlayman.</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>I want to ...</span>
+                                    <span class="text-gray-500">Men ... ni istayman.</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Build useful applications</span>
+                                    <span class="text-gray-500">Foydali ilovalar yaratmoq</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Solve real problems</span>
+                                    <span class="text-gray-500">Haqiqiy muammolarni hal qilmoq</span>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-3">
+                                    <span>Help people in their daily lives</span>
+                                    <span class="text-gray-500">Odamlarga kundalik hayotda yordam bermoq</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <button onclick="markLearned('work-study-5', this)"
+                                class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                            <i data-lucide="check-circle" class="w-5 h-5"></i>
+                            O‘rganildi
+
+                        </button>
+
+                    </section>
+
+
+                </div>
+
+
+                <!-- FOOTER NAVIGATION -->
+                <div class="flex justify-between items-center mt-10 gap-4">
+
+                    <a href="../../pages/part1.html"
+                       class="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-indigo-600">
+
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                        Barcha mavzular
+
+                    </a>
+
+                    <a href="hometown.html"
+                       class="flex items-center gap-2 bg-indigo-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-indigo-700">
+
+                        Keyingi mavzu
+
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <nav class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t z-50">
+
+        <div class="grid grid-cols-5 h-[70px] items-center">
+
+            <a href="../../index.html"
+               class="flex flex-col items-center gap-1 text-gray-400">
+                <i data-lucide="house" class="w-5 h-5"></i>
+                <span class="text-[10px]">Bosh sahifa</span>
+            </a>
+
+            <a href="../../pages/part1.html"
+               class="flex flex-col items-center gap-1 text-indigo-600">
+                <i data-lucide="book-open" class="w-5 h-5"></i>
+                <span class="text-[10px] font-semibold">Part 1</span>
+            </a>
+
+            <a href="../../pages/part2.html"
+               class="flex flex-col items-center gap-1 text-gray-400">
+                <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+                <span class="text-[10px]">Part 2</span>
+            </a>
+
+            <a href="../../pages/part3.html"
+               class="flex flex-col items-center gap-1 text-gray-400">
+                <i data-lucide="messages-square" class="w-5 h-5"></i>
+                <span class="text-[10px]">Part 3</span>
+            </a>
+
+            <a href="../../pages/profile.html"
+               class="flex flex-col items-center gap-1 text-gray-400">
+                <i data-lucide="user-round" class="w-5 h-5"></i>
+                <span class="text-[10px]">Profil</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // O‘RGANILGAN SAVOLLAR
+
+        function getLearned() {
+            return JSON.parse(
+                localStorage.getItem("ieltsLearned") || "[]"
+            );
+        }
+
+
+        // PROGRESS YANGILASH
+
+        function updateProgress() {
+
+            const learned = getLearned();
+
+            const count = [1, 2, 3, 4, 5].filter(number =>
+                learned.includes(`work-study-${number}`)
+            ).length;
+
+            const percent = count / 5 * 100;
+
+            document.getElementById("progress-text").textContent =
+                `${count}/5`;
+
+            document.getElementById("progress-bar").style.width =
+                percent + "%";
+
+        }
+
+
+        // O‘RGANILDI BELGILASH
+
+        function markLearned(id, button) {
+
+            let learned = getLearned();
+
+            if (learned.includes(id)) {
+
+                learned = learned.filter(item => item !== id);
+
+            } else {
+
+                learned.push(id);
+
+            }
+
+            localStorage.setItem(
+                "ieltsLearned",
+                JSON.stringify(learned)
+            );
+
+            updateProgress();
+            updateButtons();
+
+        }
+
+
+        // TUGMALARNI YANGILASH
+
+        function updateButtons() {
+
+            const learned = getLearned();
+
+            document.querySelectorAll(".question-card").forEach(card => {
+
+                const id = card.dataset.id;
+
+                const button = card.querySelector(".learn-btn");
+
+                const isLearned = learned.includes(id);
+
+                button.className = isLearned
+                    ? "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition"
+                    : "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition";
+
+                button.innerHTML = isLearned
+                    ? '<i data-lucide="check-check" class="w-5 h-5"></i> O‘rganildi'
+                    : '<i data-lucide="check-circle" class="w-5 h-5"></i> O‘rganildi';
+
+            });
+
+            lucide.createIcons();
+
+        }
+
+
+        // SEVIMLILARGA SAQLASH
+
+        function toggleFavorite(id, button) {
+
+            let favorites = JSON.parse(
+                localStorage.getItem("ieltsFavorites") || "[]"
+            );
+
+            if (favorites.includes(id)) {
+
+                favorites = favorites.filter(item => item !== id);
+
+            } else {
+
+                favorites.push(id);
+
+            }
+
+            localStorage.setItem(
+                "ieltsFavorites",
+                JSON.stringify(favorites)
+            );
+
+            updateFavorites();
+
+        }
+
+
+        // SEVIMLILAR HOLATI
+
+        function updateFavorites() {
+
+            const favorites = JSON.parse(
+                localStorage.getItem("ieltsFavorites") || "[]"
+            );
+
+            document.querySelectorAll(".question-card").forEach(card => {
+
+                const id = card.dataset.id;
+
+                const button = card.querySelector(".favorite-btn");
+
+                const active = favorites.includes(id);
+
+                button.classList.toggle("text-indigo-600", active);
+                button.classList.toggle("text-gray-400", !active);
+
+                button.innerHTML = active
+                    ? '<i data-lucide="bookmark-check" class="w-5 h-5"></i>'
+                    : '<i data-lucide="bookmark" class="w-5 h-5"></i>';
+
+            });
+
+            lucide.createIcons();
+
+        }
+
+
+        // BOSHLANG‘ICH HOLAT
+
+        updateProgress();
+        updateButtons();
+        updateFavorites();
+
+        lucide.createIcons();
+
+    </script>
+
+</body>
+</html>

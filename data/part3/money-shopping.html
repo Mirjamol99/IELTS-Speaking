@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Money and Shopping | IELTS Part 3</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+<div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+<a href="../../pages/part3.html"
+class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+<i data-lucide="arrow-left"></i>
+</a>
+<div>
+<p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+<h1 class="text-xl font-bold">Money and Shopping</h1>
+</div>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+<div class="mb-8">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center">
+<i data-lucide="shopping-cart" class="w-6 h-6"></i>
+</div>
+<div>
+<h2 class="text-2xl sm:text-3xl font-bold">Money and Shopping</h2>
+<p class="text-sm text-slate-400">Pul va xarid — IELTS Speaking Part 3</p>
+</div>
+</div>
+<p class="text-slate-500 mt-3">
+Pul, xarid qilish, tejash, reklama va onlayn xarid haqida 5 ta savol.
+</p>
+</div>
+
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+<h3 class="text-3xl font-bold">5</h3>
+</div>
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">O'rganilgan</p>
+<h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+</div>
+
+<div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jarayon</p>
+<h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+</div>
+
+</div>
+
+<div class="relative mb-8">
+<i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+<input id="searchInput"
+type="text"
+placeholder="Savollarni qidirish..."
+class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500">
+</div>
+
+<h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+<p class="text-sm text-slate-400 mb-5">Savolni tanlang va javobni o'rganing.</p>
+
+<div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+IELTS Speaking Preparation
+</div>
+</footer>
+
+<script>
+
+const questions = [
+
+{
+id:1,
+title:"Why do people enjoy shopping?",
+task:"Odamlar nega xarid qilishni yoqtirishadi?",
+
+answer:`People enjoy shopping for several reasons. First, it can be a fun and relaxing activity, especially when they have free time. Second, shopping allows people to buy things they need, such as clothes, food or daily items, which makes their life more comfortable. Third, many people enjoy discovering new products and following the latest trends. In addition, shopping can be a way to reward themselves after hard work or achieving a goal. Finally, it also gives people a sense of happiness and satisfaction, especially when they find something they really like. Overall, I think shopping is enjoyable because it combines both practical needs and emotional benefits.`,
+
+translation:`Odamlar bir nechta sababga ko'ra xarid qilishni yoqtirishadi. Birinchidan, bu qiziqarli va dam olishga yordam beradigan mashg'ulot bo'lishi mumkin, ayniqsa bo'sh vaqtlarida. Ikkinchidan, xarid qilish odamlarga kiyim, oziq-ovqat yoki kundalik buyumlar kabi zarur narsalarni sotib olish imkonini beradi. Bu esa ularning hayotini yanada qulay qiladi. Uchinchidan, ko'plab odamlar yangi mahsulotlarni kashf qilishni va so'nggi trendlarni kuzatishni yoqtirishadi. Bundan tashqari, xarid qilish qiyin mehnatdan so'ng o'zini mukofotlash usuli ham bo'lishi mumkin. Nihoyat, bu odamlarga baxt va qoniqish hissini beradi. Umuman olganda, menimcha, xarid qilish ham amaliy ehtiyojlarni, ham hissiy manfaatlarni birlashtirgani uchun yoqimli.`,
+
+ideas:[
+["Fun and relaxing","qiziqarli va dam olishga yordam beradi."],
+["Buy necessary things","kerakli narsalarni sotib olish."],
+["Discover new products","yangi mahsulotlarni kashf qilish."],
+["Reward themselves","o'zini mukofotlash."],
+["Happiness and satisfaction","baxt va qoniqish hissi."],
+["Practical and emotional benefits","ham amaliy, ham hissiy manfaatlar."]
+],
+
+phrases:[
+["People enjoy shopping for several ...","Odamlar xarid qilishni bir nechta ... uchun yoqtirishadi."],
+["First, it can be a fun and ...","Birinchidan, bu qiziqarli va ... bo'lishi mumkin."],
+["Second, shopping allows people to ...","Ikkinchidan, xarid qilish odamlarga ... imkonini beradi."],
+["Third, many people enjoy ...","Uchinchidan, ko'p odamlar ... yoqtirishadi."],
+["In addition, shopping can be a way to ...","Bundan tashqari, xarid qilish ... usuli bo'lishi mumkin."],
+["Finally, it also gives people a sense of ...","Nihoyat, bu odamlarga ... hissini beradi."],
+["Overall, I think shopping is enjoyable ...","Umuman olganda, menimcha, xarid qilish yoqimli ..."]
+]
+},
+
+{
+id:2,
+title:"Are people spending more money than in the past?",
+task:"Odamlar o'tmishga qaraganda hozir ko'proq pul sarflayaptimi?",
+
+answer:`Yes, I think people are spending more money than in the past. There are several reasons for this. First, prices are higher now, especially for food, housing and daily goods, so people have to spend more. Second, there are many new products and services, such as smartphones, online subscriptions and delivery services, which encourage people to spend. In addition, online shopping has made it easier and more convenient to buy things, and this often leads to more spending. People also tend to spend more on leisure and entertainment, like traveling, eating out and hobbies. Overall, I believe that modern life gives people more choices and convenience, but it also makes them spend more money than before.`,
+
+translation:`Ha, menimcha, odamlar o'tmishga qaraganda hozir ko'proq pul sarflashmoqda. Buning bir nechta sabablari bor. Birinchidan, hozir narxlar, ayniqsa oziq-ovqat, uy-joy va kundalik tovarlar uchun oshgan, shuning uchun odamlar ko'proq pul sarflashga majbur. Ikkinchidan, smartfonlar, onlayn obunalar va yetkazib berish xizmatlari kabi ko'plab yangi mahsulot va xizmatlar mavjud. Ular odamlarni ko'proq pul sarflashga undaydi. Bundan tashqari, onlayn xarid qilish narsalarni sotib olishni oson va qulay qilgan, bu esa ko'pincha ko'proq xarajat qilishga olib keladi. Odamlar, shuningdek, sayohat, tashqarida ovqatlanish va sevimli mashg'ulotlar kabi dam olish faoliyatlariga ham ko'proq pul sarflashadi. Umuman olganda, zamonaviy hayot odamlarga ko'proq tanlov va qulaylik beradi, lekin ularni ko'proq pul sarflashga ham undaydi.`,
+
+ideas:[
+["Higher prices","narxlarning oshishi."],
+["New products and services","yangi mahsulot va xizmatlar."],
+["Online shopping","onlayn xarid qilish."],
+["Leisure and entertainment","dam olish va ko'ngilochar faoliyatlar."],
+["More choices and convenience","ko'proq tanlov va qulaylik."]
+],
+
+phrases:[
+["Yes, I think people are spending ...","Ha, menimcha, odamlar ... sarflashmoqda."],
+["There are several reasons for this ...","Buning bir nechta sabablari bor ..."],
+["First, prices are higher now ...","Birinchidan, hozir narxlar yuqoriroq ..."],
+["Second, there are many new products ...","Ikkinchidan, ko'plab yangi mahsulotlar bor ..."],
+["In addition, online shopping has ...","Bundan tashqari, onlayn xarid ..."],
+["People also tend to spend more on ...","Odamlar ... uchun ham ko'proq pul sarflashga moyil."],
+["Overall, I believe that modern life ...","Umuman olganda, menimcha, zamonaviy hayot ..."]
+]
+},
+
+{
+id:3,
+title:"Why is saving money important?",
+task:"Nega pul tejash muhim?",
+
+answer:`I think saving money is very important for several reasons. First, it gives us financial security, because we can use our savings when unexpected situations happen, such as illness, an urgent repair or losing a job. Second, it helps us achieve our long-term goals, like buying a house, starting a business or studying abroad. In addition, saving money reduces stress, because we feel more confident and prepared for the future. It also helps us avoid debt, which can be a big problem for many people. Overall, I believe that saving money is a responsible habit that gives us more freedom, stability and a better life.`,
+
+translation:`Menimcha, pul tejash bir nechta sabablarga ko'ra juda muhim. Birinchidan, u bizga moliyaviy xavfsizlik beradi, chunki kutilmagan vaziyatlar, masalan, kasallik, shoshilinch ta'mirlash yoki ishni yo'qotish kabi holatlarda jamg'armamizdan foydalanishimiz mumkin. Ikkinchidan, u bizga uzoq muddatli maqsadlarimizga erishishga yordam beradi. Masalan, uy sotib olish, biznes boshlash yoki chet elda o'qish. Bundan tashqari, pul tejash stressni kamaytiradi, chunki biz kelajak uchun o'zimizni ishonchliroq va tayyor his qilamiz. Shuningdek, u qarzdorlikdan qochishga yordam beradi. Umuman olganda, menimcha, pul tejash mas'uliyatli odat bo'lib, bizga ko'proq erkinlik, barqarorlik va yaxshiroq hayot beradi.`,
+
+ideas:[
+["Financial security","moliyaviy xavfsizlik."],
+["Long-term goals","uzoq muddatli maqsadlar (uy, biznes, ta'lim)."],
+["Reduce stress","stressni kamaytirish."],
+["Avoid debt","qarzdorlikdan qochish."],
+["A responsible habit","mas'uliyatli odat."],
+["Freedom and stability","erkinlik va barqarorlik."]
+],
+
+phrases:[
+["I think saving money is very ...","Menimcha, pul tejash juda ..."],
+["First, it gives us financial ...","Birinchidan, u bizga moliyaviy ... beradi."],
+["Second, it helps us achieve ...","Ikkinchidan, u bizga ... erishishga yordam beradi."],
+["In addition, saving money reduces ...","Bundan tashqari, pul tejash ... kamaytiradi."],
+["It also helps us avoid ...","Bu bizga ...dan qochishga ham yordam beradi."],
+["Overall, I believe that saving money ...","Umuman olganda, menimcha, pul tejash ..."]
+]
+},
+
+{
+id:4,
+title:"Do advertisements influence people's decisions?",
+task:"Reklamalar odamlarning qarorlariga ta'sir qiladimi?",
+
+answer:`Yes, I believe advertisements do influence people's decisions. They are designed to attract attention, create interest and make products look more useful or popular. For example, when I see an advertisement for a new smartphone, it often makes me want to learn more about it and sometimes even buy it. Advertisements can also create a need for things that we don't really need. However, I think the influence depends on the person. Some people are careful and compare different options before buying, while others can be easily persuaded. Overall, I believe advertisements have a strong influence on many people's decisions, especially when they are creative and convincing.`,
+
+translation:`Ha, menimcha, reklamalar odamlarning qarorlariga ta'sir qiladi. Ular e'tiborni jalb qilish, qiziqish uyg'otish va mahsulotlarni yanada foydali yoki ommabop ko'rsatish uchun yaratiladi. Masalan, yangi smartfon haqidagi reklamani ko'rganimda, u ko'pincha menda bu haqda ko'proq ma'lumot olish istagini uyg'otadi va ba'zan hatto uni sotib olishga undaydi. Reklamalar, shuningdek, bizga aslida kerak bo'lmagan narsalarga ham ehtiyoj yaratishi mumkin. Biroq, menimcha, bu ta'sir odamning o'ziga bog'liq. Ba'zi odamlar ehtiyotkor bo'lib, xarid qilishdan oldin turli variantlarni solishtiradilar, boshqalari esa tez ishonib qoladilar. Umuman olganda, menimcha, reklamalar ko'plab odamlarning qarorlariga kuchli ta'sir qiladi, ayniqsa ular ijodiy va ishonarli bo'lsa.`,
+
+ideas:[
+["Attract attention","e'tiborni jalb qilish."],
+["Create interest","qiziqish uyg'otish."],
+["Make products look useful","mahsulotlarni foydali ko'rsatish."],
+["Create a need","ehtiyoj yaratish."],
+["Depends on the person","odamning o'ziga bog'liq."],
+["A strong influence","kuchli ta'sir."]
+],
+
+phrases:[
+["Yes, I believe advertisements do ...","Ha, menimcha, reklamalar ..."],
+["They are designed to attract ...","Ular ... jalb qilish uchun yaratilgan."],
+["For example, when I see an ...","Masalan, men ... ko'rganimda."],
+["Advertisements can also create ...","Reklamalar ... ham yaratishi mumkin."],
+["However, I think the influence ...","Biroq, menimcha, ta'sir ..."],
+["Overall, I believe advertisements ...","Umuman olganda, menimcha, reklamalar ..."]
+]
+},
+
+{
+id:5,
+title:"What are the advantages of online shopping?",
+task:"Onlayn xarid qilishning qanday afzalliklari bor?",
+
+answer:`There are several advantages of online shopping. First of all, it is very convenient because we can shop at any time and from anywhere, even from home. Second, it usually offers a wider choice of products than physical stores, so we can easily compare different options. Third, online shopping often has lower prices and special discounts, which helps us save money. In addition, it saves time, because we don't have to go to a store, stand in queues or deal with heavy traffic. Overall, I think online shopping is a modern, fast and cost-effective way to buy the things we need.`,
+
+translation:`Onlayn xarid qilishning bir nechta afzalliklari bor. Avvalo, u juda qulay, chunki biz istalgan vaqtda va istalgan joydan, hatto uyimizdan turib xarid qilishimiz mumkin. Ikkinchidan, u odatda an'anaviy do'konlarga qaraganda kengroq mahsulot tanlovini taklif qiladi, shuning uchun biz turli variantlarni oson solishtira olamiz. Uchinchidan, onlayn xaridda ko'pincha narxlar pastroq bo'ladi va maxsus chegirmalar mavjud bo'ladi. Bu esa bizga pul tejashga yordam beradi. Bundan tashqari, u vaqtni tejaydi, chunki biz do'konga borishimiz, navbatda turishimiz yoki tirbandlik bilan shug'ullanishimiz shart emas. Umuman olganda, menimcha, onlayn xarid qilish kerakli narsalarni sotib olishning zamonaviy, tez va tejamkor usulidir.`,
+
+ideas:[
+["Convenient","qulay."],
+["Wider choice","kengroq mahsulot tanlovi."],
+["Lower prices","pastroq narxlar."],
+["Save money","pul tejash."],
+["Save time","vaqtni tejash."],
+["Cost-effective","tejamkor."]
+],
+
+phrases:[
+["There are several advantages of ...","...ning bir nechta afzalliklari bor."],
+["First of all, it is very convenient ...","Avvalo, u juda qulay ..."],
+["Second, it offers a wider choice ...","Ikkinchidan, u kengroq tanlov taklif qiladi ..."],
+["Third, online shopping often has ...","Uchinchidan, onlayn xaridda ko'pincha ..."],
+["In addition, it saves time ...","Bundan tashqari, u vaqtni tejaydi ..."],
+["Overall, I think online shopping is ...","Umuman olganda, menimcha, onlayn xarid ..."]
+]
+}
+
+];
+
+function getCompleted(){
+return JSON.parse(localStorage.getItem("part3-money-completed") || "[]");
+}
+
+function updateStats(){
+const completed=getCompleted();
+document.getElementById("completedCount").textContent=completed.length;
+document.getElementById("progressPercent").textContent=
+Math.round(completed.length/questions.length*100)+"%";
+}
+
+function section(title,icon,content,color){
+
+const backgrounds={
+pink:"bg-pink-50",
+indigo:"bg-indigo-50/60",
+amber:"bg-amber-50"
+};
+
+const textColors={
+pink:"text-pink-600",
+indigo:"text-indigo-600",
+amber:"text-amber-600"
+};
+
+return `
+<div class="mt-5">
+<button onclick="toggleSection(this)"
+class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+<span class="flex items-center gap-2 ${textColors[color]}">
+<i data-lucide="${icon}" class="w-5 h-5"></i>
+${title}
+</span>
+
+<i data-lucide="chevron-down" class="w-5 h-5"></i>
+</button>
+
+<div class="hidden mt-4 ${backgrounds[color]} rounded-xl p-4">
+${content}
+</div>
+</div>
+`;
+}
+
+function renderQuestions(data){
+
+const container=document.getElementById("questionsContainer");
+container.innerHTML="";
+
+if(!data.length){
+container.innerHTML=`
+<div class="bg-white border rounded-2xl p-10 text-center">
+<h3 class="font-bold text-lg">Savol topilmadi</h3>
+<p class="text-slate-400 text-sm mt-2">Boshqa kalit so'z bilan qidiring.</p>
+</div>`;
+lucide.createIcons();
+return;
+}
+
+const completed=getCompleted();
+
+data.forEach(q=>{
+
+const done=completed.includes(q.id);
+const card=document.createElement("div");
+
+card.className="bg-white border rounded-2xl overflow-hidden";
+
+card.innerHTML=`
+
+<div class="p-5 sm:p-6">
+
+<div class="flex items-start justify-between gap-3">
+
+<div class="flex gap-3">
+
+<div class="w-10 h-10 shrink-0 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center font-bold">
+${String(q.id).padStart(2,"0")}
+</div>
+
+<div>
+<h3 class="font-bold text-lg sm:text-xl">${q.title}</h3>
+<p class="text-sm text-slate-400 mt-2">${q.task}</p>
+</div>
+
+</div>
+
+<span class="text-green-600">
+${done?'<i data-lucide="check-circle"></i>':''}
+</span>
+
+</div>
+
+${section("Tarjimasi (Savol)","languages",`
+<p class="font-medium">${q.task}</p>
+`,"pink")}
+
+<div class="mt-6">
+
+<div class="flex items-center justify-between mb-3">
+
+<h4 class="font-bold flex items-center gap-2">
+<i data-lucide="message-square" class="text-indigo-600"></i>
+Sample Answer
+</h4>
+
+<button onclick="copyAnswer(this)"
+data-copy="${encodeURIComponent(q.answer)}"
+class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+<i data-lucide="copy" class="w-4 h-4"></i>
+Nusxalash
+</button>
+
+</div>
+
+<div class="bg-slate-50 border rounded-xl p-5">
+
+<p class="text-xs font-bold text-indigo-500 mb-3">
+≈ 25–30 SECONDS
+</p>
+
+<p class="text-sm sm:text-base leading-8">${q.answer}</p>
+
+</div>
+</div>
+
+${section("Javob tarjimasi","languages",`
+<p class="text-sm sm:text-base leading-8 text-slate-700">
+${q.translation}
+</p>
+`,"indigo")}
+
+${section("Asosiy g'oyalar (Main Ideas)","target",`
+
+<div class="space-y-3">
+
+${q.ideas.map(p=>`
+<div class="p-3 border-b border-slate-200">
+
+<p class="font-semibold text-sm mb-1">
+<span class="bg-indigo-100 text-indigo-700 px-2 py-1 rounded-lg">
+${p[0]}
+</span>
+</p>
+
+<p class="text-sm text-slate-600">→ ${p[1]}</p>
+
+</div>
+`).join("")}
+
+</div>
+`,"pink")}
+
+${section("Foydali iboralar (Useful Phrases)","message-circle",`
+
+<div class="grid sm:grid-cols-2">
+
+${q.phrases.map((p,i)=>`
+<div class="p-4 border-b ${i%2===0?'sm:border-r':''}">
+
+<p class="font-semibold text-sm mb-2">${p[0]}</p>
+<p class="text-sm text-slate-500">→ ${p[1]}</p>
+
+</div>
+`).join("")}
+
+</div>
+`,"amber")}
+
+<div class="mt-6 pt-5 border-t">
+
+<button onclick="toggleComplete(${q.id})"
+
+class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+
+${done?'bg-green-50 text-green-600':'bg-indigo-600 text-white hover:bg-indigo-700'}">
+
+<i data-lucide="${done?'check-circle':'check'}"></i>
+
+${done?"O'rganildi":"O'rganildi deb belgilash"}
+
+</button>
+
+</div>
+
+</div>
+`;
+
+container.appendChild(card);
+
+});
+
+lucide.createIcons();
+}
+
+function toggleSection(button){
+
+const content=button.nextElementSibling;
+content.classList.toggle("hidden");
+
+const icon=button.querySelector("i:last-child");
+
+icon.setAttribute(
+"data-lucide",
+content.classList.contains("hidden")?"chevron-down":"chevron-up"
+);
+
+lucide.createIcons();
+}
+
+function toggleComplete(id){
+
+let completed=getCompleted();
+
+if(completed.includes(id)){
+completed=completed.filter(x=>x!==id);
+}else{
+completed.push(id);
+}
+
+localStorage.setItem(
+"part3-money-completed",
+JSON.stringify(completed)
+);
+
+updateStats();
+renderQuestions(filterQuestions());
+}
+
+function filterQuestions(){
+
+const search=document.getElementById("searchInput").value.toLowerCase().trim();
+
+return questions.filter(q=>
+
+q.title.toLowerCase().includes(search) ||
+q.task.toLowerCase().includes(search) ||
+q.answer.toLowerCase().includes(search) ||
+q.translation.toLowerCase().includes(search) ||
+q.ideas.some(p=>p.join(" ").toLowerCase().includes(search)) ||
+q.phrases.some(p=>p.join(" ").toLowerCase().includes(search))
+
+);
+}
+
+document.getElementById("searchInput").addEventListener("input",()=>{
+renderQuestions(filterQuestions());
+});
+
+function copyAnswer(button){
+
+const text=decodeURIComponent(button.dataset.copy);
+
+navigator.clipboard.writeText(text).then(()=>{
+
+const old=button.innerHTML;
+button.innerHTML="✓ Nusxalandi";
+
+setTimeout(()=>{
+button.innerHTML=old;
+lucide.createIcons();
+},1500);
+
+});
+}
+
+updateStats();
+renderQuestions(questions);
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Plans | IELTS Speaking</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+<div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden md:flex fixed left-0 top-0 w-64 h-screen bg-white border-r flex-col p-6 z-40">
+
+        <a href="../../index.html" class="flex items-center gap-3 mb-12">
+            <div class="w-11 h-11 bg-indigo-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">I</div>
+            <div>
+                <h1 class="font-bold text-lg">IELTS Speaking</h1>
+                <p class="text-xs text-gray-400">O‘rganish platformasi</p>
+            </div>
+        </a>
+
+        <p class="text-xs font-bold text-gray-400 uppercase mb-4 px-3">Asosiy menyu</p>
+
+        <nav class="space-y-2">
+
+            <a href="../../index.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="house" class="w-5 h-5"></i>
+                Bosh sahifa
+            </a>
+
+            <a href="../../pages/part1.html" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-indigo-50 text-indigo-600 font-semibold">
+                <i data-lucide="book-open" class="w-5 h-5"></i>
+                Speaking Part 1
+            </a>
+
+            <a href="../../pages/part2.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+                Speaking Part 2
+            </a>
+
+            <a href="../../pages/part3.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="messages-square" class="w-5 h-5"></i>
+                Speaking Part 3
+            </a>
+
+        </nav>
+
+        <div class="mt-auto bg-indigo-50 rounded-2xl p-4">
+            <p class="font-bold text-sm text-indigo-900">Har kuni mashq qiling!</p>
+            <p class="text-xs text-indigo-600 mt-2">Bilim olishda davom eting.</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="flex-1 md:ml-64 min-w-0 pb-24">
+
+        <header class="bg-white border-b px-5 md:px-10 py-5 sticky top-0 z-30">
+
+            <div class="max-w-5xl mx-auto flex items-center justify-between">
+
+                <div>
+                    <p class="text-xs text-gray-400">SPEAKING PART 1</p>
+                    <h2 class="text-xl font-bold mt-1">Future Plans</h2>
+                </div>
+
+                <a href="../../pages/part1.html" class="flex items-center gap-2 text-indigo-600 text-sm font-semibold">
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Orqaga</span>
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <div class="max-w-5xl mx-auto px-5 md:px-10 py-8">
+
+            <!-- TOPIC -->
+            <section class="mb-8">
+
+                <div class="flex items-center gap-3 mb-4">
+
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="rocket" class="w-6 h-6"></i>
+                    </div>
+
+                    <div>
+                        <h1 class="text-2xl md:text-3xl font-bold">Future Plans</h1>
+                        <p class="text-sm text-gray-400">Kelajakdagi rejalar va maqsadlar</p>
+                    </div>
+
+                </div>
+
+                <p class="text-sm text-gray-500 leading-relaxed">
+                    Ushbu mavzuda kelajakdagi maqsadlaringiz,
+                    xorijda o‘qish, kasbiy rejalaringiz va
+                    orzularingiz haqida gapirishni o‘rganasiz.
+                </p>
+
+            </section>
+
+
+            <!-- PROGRESS -->
+            <section class="bg-white border rounded-2xl p-5 mb-8">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <div>
+                        <h3 class="font-bold">O‘rganish jarayoni</h3>
+                        <p class="text-xs text-gray-400 mt-1">Barcha 5 ta savolni o‘rganing.</p>
+                    </div>
+
+                    <span id="progress-text" class="font-bold text-indigo-600">0/5</span>
+
+                </div>
+
+                <div class="h-2 bg-gray-100 rounded-full overflow-hidden">
+                    <div id="progress-bar" class="h-full bg-indigo-600 rounded-full transition-all" style="width:0%"></div>
+                </div>
+
+            </section>
+
+
+            <!-- QUESTIONS -->
+            <div id="questions-container" class="space-y-8"></div>
+
+
+            <!-- NAVIGATION -->
+            <div class="flex justify-between items-center mt-10 gap-4">
+
+                <a href="daily-routine.html" class="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-indigo-600">
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    Daily Routine
+                </a>
+
+                <a href="../../pages/part1.html" class="flex items-center gap-2 bg-indigo-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-indigo-700">
+                    Mavzular
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- MOBILE NAVIGATION -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t z-50">
+
+    <div class="grid grid-cols-5 h-[70px] items-center">
+
+        <a href="../../index.html" class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="house" class="w-5 h-5"></i>
+            <span class="text-[10px]">Bosh sahifa</span>
+        </a>
+
+        <a href="../../pages/part1.html" class="flex flex-col items-center gap-1 text-indigo-600">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <span class="text-[10px] font-semibold">Part 1</span>
+        </a>
+
+        <a href="../../pages/part2.html" class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 2</span>
+        </a>
+
+        <a href="../../pages/part3.html" class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="messages-square" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 3</span>
+        </a>
+
+        <a href="../../pages/profile.html" class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="user-round" class="w-5 h-5"></i>
+            <span class="text-[10px]">Profil</span>
+        </a>
+
+    </div>
+
+</nav>
+
+
+<script>
+
+// QUESTIONS DATA
+
+const questions = [
+
+{
+    question: "What are your plans for the future?",
+    translation: "Kelajak uchun rejalaringiz nimalardan iborat?",
+
+    answer: "In the future, I plan to improve my English, get an international certificate like IELTS, and continue my studies abroad. I want to become a professional software engineer, work in a big IT company, and build my own successful projects such as BiznesOS. In the long run, I also hope to start my own business and support my family.",
+
+    uzbek: "Kelajakda men ingliz tilimni yaxshilash, IELTS kabi xalqaro sertifikat olish va xorijda o‘qishni davom ettirishni rejalashtirganman. Men professional dasturiy muhandis bo‘lib, yirik IT kompaniyada ishlash va BiznesOS kabi o‘z muvaffaqiyatli loyihalarimni yaratmoqchiman. Uzoq muddatda esa, o‘z biznesimni ochish va oilamni qo‘llab-quvvatlashga umid qilaman.",
+
+    phrases: [
+        ["In the future, I plan to ...", "Kelajakda men ... ni rejalashtirganman."],
+        ["Improve my English ...", "Ingliz tilimni yaxshilash ..."],
+        ["Get an international certificate ...", "Xalqaro sertifikat olish ..."],
+        ["Continue my studies abroad ...", "Xorijda o‘qishni davom ettirish ..."],
+        ["Become a professional ...", "Professional ... bo‘lish ..."],
+        ["Work in a big company ...", "Yirik kompaniyada ishlash ..."],
+        ["Build my own projects ...", "O‘z loyihalarimni yaratish ..."],
+        ["In the long run, ...", "Uzoq muddatda ..."],
+        ["Support my family ...", "Oilamni qo‘llab-quvvatlash ..."]
+    ]
+},
+
+{
+    question: "Would you like to study abroad?",
+    translation: "Xorijda o‘qishni xohlar edingizmi?",
+
+    answer: "Yes, I would definitely like to study abroad. I want to get a high-quality education, learn from international experience, improve my English, and meet people from different cultures. I think studying abroad will give me new knowledge, better opportunities, and help me achieve my career goals.",
+
+    uzbek: "Ha, albatta, men xorijda o‘qishni xohlayman. Men yuqori sifatli ta’lim olish, xalqaro tajribadan o‘rganish, ingliz tilimni yaxshilash va turli madaniyatdagi odamlar bilan tanishishni istayman. Menimcha, xorijda o‘qish menga yangi bilimlar, yaxshiroq imkoniyatlar beradi va kasbiy maqsadlarimga erishishimga yordam qiladi.",
+
+    phrases: [
+        ["Yes, I would definitely like ...", "Ha, albatta, men ... xohlayman."],
+        ["Get a high-quality education.", "Yuqori sifatli ta’lim olish."],
+        ["Learn from international experience.", "Xalqaro tajribadan o‘rganish."],
+        ["Improve my English.", "Ingliz tilimni yaxshilash."],
+        ["Meet people from different cultures.", "Turli madaniyatdagi odamlar bilan tanishish."],
+        ["Studying abroad will give me ...", "Xorijda o‘qish menga ... beradi."],
+        ["Better opportunities.", "Yaxshiroq imkoniyatlar."],
+        ["Achieve my career goals.", "Kasbiy maqsadlarimga erishish."]
+    ]
+},
+
+{
+    question: "What country would you like to visit?",
+    translation: "Qaysi mamlakatga sayohat qilishni xohlaysiz?",
+
+    answer: "I would like to visit South Korea. I'm interested in its modern technology, beautiful cities, and rich culture. I also want to see famous places, try Korean food, and learn more about their education system and lifestyle.",
+
+    uzbek: "Men Janubiy Koreyaga sayohat qilishni xohlayman. Men uning zamonaviy texnologiyalari, chiroyli shaharlari va boy madaniyatiga qiziqaman. Shuningdek, mashhur joylarni ko‘rishni, koreys taomlarini tatib ko‘rishni va ularning ta’lim tizimi hamda turmush tarzi haqida ko‘proq bilishni istayman.",
+
+    phrases: [
+        ["I would like to visit ...", "Men ... ga sayohat qilishni xohlayman."],
+        ["I'm interested in ...", "Men ... ga qiziqaman."],
+        ["Its modern technology.", "Uning zamonaviy texnologiyalari."],
+        ["Beautiful cities.", "Chiroyli shaharlari."],
+        ["A rich culture.", "Boy madaniyati."],
+        ["I also want to see ...", "Men ... ko‘rishni ham istayman."],
+        ["Try ... food.", "... taomlarini tatib ko‘rish."],
+        ["Learn more about ...", "... haqida ko‘proq bilish."]
+    ]
+},
+
+{
+    question: "What job would you like to have?",
+    translation: "Kelajakda qanday kasb egasi bo‘lishni xohlaysiz?",
+
+    answer: "I would like to be a software engineer. I enjoy working with technology, solving problems, and building useful projects, such as websites and applications. I want to work in a big IT company in the future and gain more international experience.",
+
+    uzbek: "Men kelajakda dasturiy ta’minot muhandisi (software engineer) bo‘lishni xohlayman. Men texnologiya bilan ishlashni, muammolarni hal qilishni va veb-saytlar hamda ilovalar kabi foydali loyihalar yaratishni yoqtiraman. Kelajakda yirik IT kompaniyada ishlash va ko‘proq xalqaro tajriba orttirishni istayman.",
+
+    phrases: [
+        ["I would like to be ...", "Men ... bo‘lishni xohlayman."],
+        ["I enjoy working with ...", "Men ... bilan ishlashni yoqtiraman."],
+        ["Solving problems.", "Muammolarni hal qilish."],
+        ["Building useful projects.", "Foydali loyihalar yaratish."],
+        ["Such as ...", "Masalan, ..."],
+        ["I want to work ...", "Men ... da ishlashni xohlayman."],
+        ["In the future ...", "Kelajakda ..."],
+        ["Gain more experience.", "Ko‘proq tajriba orttirish."]
+    ]
+},
+
+{
+    question: "Where do you see yourself in five years?",
+    translation: "O‘zingizni besh yildan keyin qayerda va qanday ko‘rasiz?",
+
+    answer: "In five years, I see myself as a professional software engineer. I hope to be working at a reputable IT company, have more experience, and lead my own projects. I also want to be financially independent and support my family.",
+
+    uzbek: "Besh yildan keyin o‘zimni professional dasturiy ta’minot muhandisi sifatida ko‘raman. Men nufuzli IT kompaniyada ishlayotgan, ko‘proq tajribaga ega bo‘lgan va o‘z loyihalarimni boshqarayotgan bo‘lishni istayman. Shuningdek, moliyaviy jihatdan mustaqil bo‘lib, oilamni qo‘llab-quvvatlamoqchiman.",
+
+    phrases: [
+        ["In five years, I see myself ...", "Besh yildan keyin o‘zimni ... ko‘raman."],
+        ["As a professional ...", "Professional ... sifatida."],
+        ["I hope to be working ...", "Men ... ishlayotgan bo‘lishni istayman."],
+        ["At a reputable company.", "Nufuzli kompaniyada."],
+        ["Have more experience.", "Ko‘proq tajribaga ega bo‘lish."],
+        ["Lead my own projects.", "O‘z loyihalarimni boshqarish."],
+        ["Be financially independent.", "Moliyaviy jihatdan mustaqil bo‘lish."],
+        ["Support my family.", "Oilamni qo‘llab-quvvatlash."]
+    ]
+}
+
+];
+
+
+// RENDER QUESTIONS
+
+const container = document.getElementById("questions-container");
+
+function renderQuestions() {
+
+    container.innerHTML = questions.map((item, index) => {
+
+        const id = `future-plans-${index + 1}`;
+
+        return `
+
+        <section class="question-card bg-white border rounded-2xl p-5 md:p-7" data-id="${id}">
+
+            <div class="flex justify-between items-start gap-3 mb-6">
+
+                <div>
+
+                    <span class="text-xs font-bold text-indigo-600">
+                        SAVOL ${String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <h2 class="text-xl md:text-2xl font-bold mt-2">
+                        ${item.question}
+                    </h2>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        ${item.translation}
+                    </p>
+
+                </div>
+
+                <button onclick="toggleFavorite('${id}')" class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+                    <i data-lucide="bookmark" class="w-5 h-5"></i>
+                </button>
+
+            </div>
+
+
+            <div class="mb-6">
+
+                <div class="flex items-center gap-2 mb-3">
+
+                    <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                        Answer
+                    </span>
+
+                    <span class="text-xs text-gray-400">
+                        Inglizcha javob
+                    </span>
+
+                </div>
+
+                <p class="text-gray-800 leading-8 text-base md:text-lg">
+                    ${item.answer}
+                </p>
+
+            </div>
+
+
+            <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                <span class="text-pink-600 text-sm font-bold">
+                    Tarjimasi
+                </span>
+
+                <p class="text-gray-700 leading-7 mt-2">
+                    ${item.uzbek}
+                </p>
+
+            </div>
+
+
+            <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                <h3 class="font-bold text-indigo-700 mb-4">
+                    Foydali iboralar
+                </h3>
+
+                <div class="space-y-3">
+
+                    ${item.phrases.map(phrase => `
+
+                        <div class="grid grid-cols-2 gap-3 text-sm">
+
+                            <span class="font-medium">${phrase[0]}</span>
+
+                            <span class="text-gray-500">${phrase[1]}</span>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <button onclick="markLearned('${id}')"
+                class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
+                O‘rganildi
+
+            </button>
+
+        </section>
+
+        `;
+
+    }).join("");
+
+    lucide.createIcons();
+
+    updateButtons();
+    updateFavorites();
+
+}
+
+
+// LOCAL STORAGE
+
+function getLearned() {
+
+    return JSON.parse(localStorage.getItem("ieltsLearned") || "[]");
+
+}
+
+function getFavorites() {
+
+    return JSON.parse(localStorage.getItem("ieltsFavorites") || "[]");
+
+}
+
+
+// MARK LEARNED
+
+function markLearned(id) {
+
+    let learned = getLearned();
+
+    if (learned.includes(id)) {
+
+        learned = learned.filter(item => item !== id);
+
+    } else {
+
+        learned.push(id);
+
+    }
+
+    localStorage.setItem("ieltsLearned", JSON.stringify(learned));
+
+    updateButtons();
+
+}
+
+
+// PROGRESS
+
+function updateProgress() {
+
+    const learned = getLearned();
+
+    const count = questions.filter((item, index) =>
+        learned.includes(`future-plans-${index + 1}`)
+    ).length;
+
+    document.getElementById("progress-text").textContent = `${count}/5`;
+
+    document.getElementById("progress-bar").style.width =
+        `${count / 5 * 100}%`;
+
+}
+
+
+// BUTTONS
+
+function updateButtons() {
+
+    const learned = getLearned();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+
+        const button = card.querySelector(".learn-btn");
+
+        const active = learned.includes(id);
+
+        button.className = active
+            ? "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition"
+            : "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition";
+
+        button.innerHTML = active
+            ? '<i data-lucide="check-check" class="w-5 h-5"></i> O‘rganildi'
+            : '<i data-lucide="check-circle" class="w-5 h-5"></i> O‘rganildi';
+
+    });
+
+    updateProgress();
+
+    lucide.createIcons();
+
+}
+
+
+// FAVORITES
+
+function toggleFavorite(id) {
+
+    let favorites = getFavorites();
+
+    if (favorites.includes(id)) {
+
+        favorites = favorites.filter(item => item !== id);
+
+    } else {
+
+        favorites.push(id);
+
+    }
+
+    localStorage.setItem("ieltsFavorites", JSON.stringify(favorites));
+
+    updateFavorites();
+
+}
+
+
+function updateFavorites() {
+
+    const favorites = getFavorites();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+
+        const button = card.querySelector(".favorite-btn");
+
+        const active = favorites.includes(id);
+
+        button.classList.toggle("text-indigo-600", active);
+
+        button.classList.toggle("text-gray-400", !active);
+
+        button.innerHTML = active
+            ? '<i data-lucide="bookmark-check" class="w-5 h-5"></i>'
+            : '<i data-lucide="bookmark" class="w-5 h-5"></i>';
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+// START
+
+renderQuestions();
+
+</script>
+
+</body>
+</html>

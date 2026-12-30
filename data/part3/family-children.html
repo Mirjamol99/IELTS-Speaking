@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family and Children | IELTS Speaking Part 3</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+<div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+<a href="../../pages/part3.html"
+class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+<i data-lucide="arrow-left"></i>
+</a>
+<div>
+<p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+<h1 class="text-xl font-bold">Family and Children</h1>
+</div>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+<div class="mb-8">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-pink-50 text-pink-600 rounded-2xl flex items-center justify-center">
+<i data-lucide="users" class="w-6 h-6"></i>
+</div>
+<div>
+<h2 class="text-2xl sm:text-3xl font-bold">Family and Children</h2>
+<p class="text-sm text-slate-400">Oila va bolalar — IELTS Speaking Part 3</p>
+</div>
+</div>
+<p class="text-slate-500 mt-3">
+Oila hayoti, ota-onalar, bolalar tarbiyasi va texnologiya haqida 5 ta savol.
+</p>
+</div>
+
+<!-- STATISTICS -->
+
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+<h3 class="text-3xl font-bold">5</h3>
+</div>
+
+<div class="bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">O'rganilgan</p>
+<h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+</div>
+
+<div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+<p class="text-sm text-slate-400 mb-3">Jarayon</p>
+<h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+</div>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="relative mb-8">
+<i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+<input id="searchInput"
+type="text"
+placeholder="Savollarni qidirish..."
+class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500">
+</div>
+
+<h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+<p class="text-sm text-slate-400 mb-5">Savolni tanlang va javobni o'rganing.</p>
+
+<div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+<footer class="bg-white border-t mt-12">
+<div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+IELTS Speaking Preparation
+</div>
+</footer>
+
+<script>
+
+// ========================================
+// QUESTIONS
+// ========================================
+
+const questions = [
+
+{
+id:1,
+title:"How has family life changed over the years?",
+task:"Yillar davomida oila hayoti qanday o'zgargan?",
+
+answer:`In my opinion, family life has changed quite a lot over the years. In the past, families were usually larger, and several generations, such as grandparents, parents and children, often lived together. People also spent more time with each other and had closer relationships. Nowadays, families are generally smaller, and many people live in nuclear families with just parents and children. Also, because of busy work and study schedules, family members have less time together. However, communication has become easier thanks to technology, which helps family members stay in touch even when they are far from each other. Overall, I think family life has become more modern and independent, but also a bit less close than before.`,
+
+translation:`Mening fikrimcha, yillar davomida oila hayoti ancha o'zgargan. Ilgari oilalar odatda kattaroq bo'lgan. Va bobo-buvilar, ota-onalar va bolalar kabi bir nechta avlodlar ko'pincha birga yashagan. Odamlar bir-birlari bilan ko'proq vaqt o'tkazgan va munosabatlar yaqinroq bo'lgan. Hozirgi kunda oilalar odatda kichikroq bo'lib, ko'pchilik ota-ona va bolalardan iborat kichik oilalarda yashaydi. Shuningdek, ish va o'qish jadvalining bandligi sababli, oila a'zolari birga kamroq vaqt o'tkazadi. Biroq, texnologiya tufayli muloqot qilish osonlashgan. Bu oila a'zolariga hatto uzoqlikda bo'lsa ham aloqada bo'lib turishga yordam beradi. Umuman olganda, oila hayoti hozirda yanada zamonaviy va mustaqil bo'lib bormoqda, lekin ilgarigiga qaraganda biroz kamroq yaqinlashgan.`,
+
+ideas:[
+["Larger families","kattaroq oilalar."],
+["Lived together","birga yashash."],
+["Closer relationships","yaqinroq munosabatlar."],
+["Smaller families","kichikroq oilalar."],
+["Busy schedules","band ish va o'qish jadvali."],
+["Easier communication","oson muloqot."],
+["More modern and independent","yanada zamonaviy va mustaqil."]
+],
+
+phrases:[
+["In my opinion, family life has ...","Mening fikrimcha, oila hayoti ..."],
+["In the past, families were usually ...","Ilgari oilalar odatda ..."],
+["People also spent more time ...","Odamlar ham ko'proq vaqt ..."],
+["Nowadays, families are generally ...","Hozirgi kunda oilalar odatda ..."],
+["Because of busy work and study ...","Ish va o'qishning bandligi sababli ..."],
+["Communication has become easier ...","Muloqot qilish osonlashdi ..."],
+["Overall, I think family life has ...","Umuman olganda, menimcha, oila hayoti ..."]
+]
+},
+
+{
+id:2,
+title:"Do parents influence their children's decisions?",
+task:"Ota-onalar o'z farzandlarining qarorlariga ta'sir qiladimi?",
+
+answer:`Yes, I think parents do have a strong influence on their children's decisions. Parents usually have more life experience, so they can give useful advice and guide their children, for example, when choosing a career, a university or even a hobby. They often want the best for their children, and their support can help children make more responsible decisions. However, I also believe that children should be allowed to make their own choices, especially when they grow older, because it helps them become independent and learn from their own experience. Therefore, I think a balance is important: parents can give advice and support, but the final decision should belong to the children.`,
+
+translation:`Ha, menimcha, ota-onalar o'z farzandlarining qarorlariga kuchli ta'sir ko'rsatadi. Ota-onalar odatda hayot tajribasiga ko'proq ega bo'lgani uchun ular farzandlariga foydali maslahatlar berishi va ularni yo'naltirishi mumkin. Masalan, kasb tanlash, universitet tanlash yoki hatto sevimli mashg'ulotni tanlashda. Ular ko'pincha farzandlari uchun eng yaxshisini xohlaydi va ularning qo'llab-quvvatlashi bolalarga yanada mas'uliyatli qarorlar qabul qilishga yordam beradi. Biroq, menimcha, bolalarga, ayniqsa, kattaroq bo'lganda, o'z qarorlarini mustaqil qabul qilish imkonini berish kerak, chunki bu ularga mustaqil bo'lishga va o'z tajribasidan saboq olishga yordam beradi. Shuning uchun menimcha, muvozanat muhim: ota-onalar maslahat va qo'llab-quvvatlash berishi mumkin, ammo yakuniy qaror farzandning o'ziga tegishli bo'lishi kerak.`,
+
+ideas:[
+["Strong influence","kuchli ta'sir."],
+["Life experience","hayot tajribasi."],
+["Useful advice","foydali maslahat."],
+["The best for children","farzandlari uchun eng yaxshisini istash."],
+["More responsible decisions","yanada mas'uliyatli qarorlar."],
+["Independent","mustaqil bo'lish."],
+["A balance","muvozanat."]
+],
+
+phrases:[
+["Yes, I think parents do have ...","Ha, menimcha, ota-onalar ..."],
+["Parents usually have more ...","Ota-onalar odatda ko'proq ..."],
+["They can give useful advice and ...","Ular foydali maslahat berishi va ..."],
+["They often want the best for ...","Ular ko'pincha ... uchun eng yaxshisini xohlashadi."],
+["However, I also believe that ...","Biroq, men ham ... deb hisoblayman."],
+["Therefore, I think a balance is ...","Shuning uchun menimcha, muvozanat ..."],
+["The final decision should ...","Yakuniy qaror ... kerak."]
+]
+},
+
+{
+id:3,
+title:"Should children help with housework?",
+task:"Bolalar uy ishlarida yordam berishi kerakmi?",
+
+answer:`Yes, I definitely think children should help with housework. It is a good way to teach them responsibility and important life skills. When children do simple tasks, such as cleaning their room, washing the dishes or taking out the trash, they learn to be independent and understand the value of work. It also helps them appreciate their parents' efforts and makes the family stronger and more cooperative. Of course, the tasks should be suitable for their age and not take too much time, so they can still focus on their studies and other activities. Overall, I believe that helping with housework is beneficial for children and the whole family.`,
+
+translation:`Ha, menimcha, bolalar uy ishlarida albatta yordam berishi kerak. Bu ularga mas'uliyatni o'rgatish va muhim hayotiy ko'nikmalarni rivojlantirishning yaxshi yo'lidir. Bolalar xonasini tozalash, idish yuvish yoki chiqindini tashlash kabi oddiy ishlarni bajarganda, ular mustaqil bo'lishni va mehnat qadrini tushunishni o'rganadilar. Bu, shuningdek, ular ota-onasining sa'y-harakatlarini qadrlashga yordam beradi va oilani yanada mustahkam hamda hamkor ruhda qiladi. Albatta, uy ishlari ularning yoshiga mos bo'lishi va juda ko'p vaqt olmasligi kerak, shunda ular hali ham o'qishga va boshqa mashg'ulotlarga e'tibor qaratishlari mumkin. Umuman olganda, menimcha, uy ishlarida yordam berish bolalar va butun oila uchun foydalidir.`,
+
+ideas:[
+["Responsibility","mas'uliyat."],
+["Life skills","hayotiy ko'nikmalar."],
+["Independent","mustaqil bo'lish."],
+["Appreciate","qadrlash."],
+["Cooperative","hamkor, birgalikda ishlash."],
+["Suitable for their age","yoshiga mos."],
+["Beneficial","foydali."]
+],
+
+phrases:[
+["Yes, I definitely think children should ...","Ha, menimcha, bolalar albatta ..."],
+["It is a good way to teach them ...","Bu ularga ... o'rgatishning yaxshi yo'li."],
+["When children do simple tasks ...","Bolalar oddiy vazifalarni bajarganda ..."],
+["It also helps them appreciate ...","Bu ularga ... qadrlashga ham yordam beradi."],
+["Of course, the tasks should be ...","Albatta, vazifalar ... bo'lishi kerak."],
+["So they can still focus on ...","Shunda ular ...ga e'tibor qarata oladi."],
+["Overall, I believe that helping with ...","Umuman olganda, menimcha, ...da yordam berish."]
+]
+},
+
+{
+id:4,
+title:"What can children learn from their parents?",
+task:"Bolalar ota-onalaridan nimalarni o'rganishlari mumkin?",
+
+answer:`Children can learn many important things from their parents. First, they learn good values, such as honesty, kindness, respect and responsibility. Parents also teach them practical life skills, like managing money, cooking and solving everyday problems. In addition, children can learn a positive attitude towards work and study by watching their parents' habits and efforts. They also learn how to communicate with other people and build good relationships. Most importantly, parents can be a role model, because children often copy their behavior. Therefore, I believe that parents play a key role in shaping their children's character and future.`,
+
+translation:`Bolalar ota-onalaridan ko'plab muhim narsalarni o'rganishlari mumkin. Avvalo, ular halollik, mehr-oqibat, hurmat va mas'uliyat kabi yaxshi qadriyatlarni o'rganadilar. Ota-onalar, shuningdek, ularga pulni boshqarish, ovqat tayyorlash va kundalik muammolarni hal qilish kabi amaliy hayotiy ko'nikmalarni ham o'rgatadilar. Bundan tashqari, bolalar ota-onalarining odatlari va mehnatiga qarab, ish va o'qishga ijobiy munosabatda bo'lishni ham o'rganadilar. Ular boshqa odamlar bilan muloqot qilishni va yaxshi munosabatlar o'rnatishni ham o'rganadilar. Eng muhimi, ota-onalar bolalar uchun namuna bo'la oladi, chunki bolalar ko'pincha ularning xatti-harakatlarini takrorlaydilar. Shuning uchun menimcha, ota-onalar bolalarning xarakteri va kelajagini shakllantirishda muhim rol o'ynaydi.`,
+
+ideas:[
+["Good values","yaxshi qadriyatlar (halollik, hurmat, mas'uliyat)."],
+["Practical life skills","amaliy hayotiy ko'nikmalar (pul boshqarish, ovqat pishirish)."],
+["Positive attitude","ish va o'qishga ijobiy munosabat."],
+["Communicate","muloqot qilish."],
+["Role model","namuna bo'lish."],
+["Key role","muhim rol."]
+],
+
+phrases:[
+["Children can learn many important ...","Bolalar ko'plab muhim ... o'rganishi mumkin."],
+["First, they learn good values, such as ...","Birinchidan, ular ... kabi yaxshi qadriyatlarni o'rganadilar."],
+["Parents also teach them ...","Ota-onalar ularga ... ham o'rgatadi."],
+["In addition, children can learn ...","Bundan tashqari, bolalar ... o'rganishi mumkin."],
+["They also learn how to communicate ...","Ular qanday muloqot qilishni ham o'rganadilar."],
+["Most importantly, parents can be a ...","Eng muhimi, ota-onalar ... bo'lishi mumkin."],
+["Therefore, I believe that parents ...","Shuning uchun menimcha, ota-onalar ..."]
+]
+},
+
+{
+id:5,
+title:"Should parents control how children use technology?",
+task:"Ota-onalar bolalarning texnologiyadan qanday foydalanishini nazorat qilishlari kerakmi?",
+
+answer:`Yes, I think parents should control how their children use technology, but not be too strict. Technology is very useful for learning, communication and creativity, but it can also have some negative effects, such as addiction, less physical activity and exposure to inappropriate content. Parents can set clear rules, such as limiting screen time, choosing safe and educational content, and checking what their children do online. At the same time, it is also important to teach children how to use technology responsibly and wisely. Overall, I believe that reasonable control and guidance from parents can help children get the benefits of technology while avoiding its risks.`,
+
+translation:`Ha, menimcha, ota-onalar bolalarning texnologiyadan qanday foydalanishini nazorat qilishlari kerak, lekin haddan tashqari qattiqqo'l bo'lmasliklari lozim. Texnologiya o'qish, muloqot va ijodkorlik uchun juda foydali, ammo u qaramlik, jismoniy faollikning kamayishi va nomaqbul kontentga duchor bo'lish kabi salbiy ta'sirlarni ham keltirib chiqarishi mumkin. Ota-onalar aniq qoidalar belgilashlari mumkin, masalan, ekran vaqtini cheklash, xavfsiz va ta'limiy kontentni tanlash hamda bolalarning onlayn faoliyatini tekshirib turish. Shu bilan birga, bolalarga texnologiyadan mas'uliyatli va oqilona foydalanishni o'rgatish ham muhim. Umuman olganda, ota-onalarning oqilona nazorati va yo'l-yo'rig'i bolalarga texnologiyaning imkoniyatlaridan samarali foydalanishga va uning xavflaridan saqlanishga yordam beradi.`,
+
+ideas:[
+["Useful for learning","o'qish, muloqot va ijodkorlik uchun foydali."],
+["Negative effects","qaramlik, kam harakat va nomaqbul kontent."],
+["Set clear rules","aniq qoidalar belgilash (ekran vaqti, xavfsiz kontent)."],
+["Use responsibly","mas'uliyatli va oqilona foydalanish."],
+["Reasonable control","oqilona nazorat va yo'l-yo'riq."]
+],
+
+phrases:[
+["Yes, I think parents should ...","Ha, menimcha, ota-onalar ..."],
+["Technology is very useful for ...","Texnologiya ... uchun juda foydali."],
+["It can also have some negative ...","U ba'zi salbiy ... ham keltirib chiqarishi mumkin."],
+["Parents can set clear rules, such as ...","Ota-onalar ... kabi aniq qoidalar belgilashi mumkin."],
+["At the same time, it is also important ...","Shu bilan birga, ... ham muhim."],
+["Overall, I believe that reasonable ...","Umuman olganda, menimcha, oqilona ..."]
+]
+}
+
+];
+
+
+// ========================================
+// STORAGE
+// ========================================
+
+function getCompleted(){
+return JSON.parse(
+localStorage.getItem("part3-family-completed") || "[]"
+);
+}
+
+
+// ========================================
+// STATISTICS
+// ========================================
+
+function updateStats(){
+
+const completed=getCompleted();
+
+document.getElementById("completedCount").textContent=completed.length;
+
+document.getElementById("progressPercent").textContent=
+Math.round(completed.length/questions.length*100)+"%";
+
+}
+
+
+// ========================================
+// SECTION
+// ========================================
+
+function section(title,icon,content,color){
+
+const backgrounds={
+pink:"bg-pink-50",
+indigo:"bg-indigo-50/60",
+amber:"bg-amber-50"
+};
+
+const textColors={
+pink:"text-pink-600",
+indigo:"text-indigo-600",
+amber:"text-amber-600"
+};
+
+return `
+<div class="mt-5">
+
+<button onclick="toggleSection(this)"
+class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+<span class="flex items-center gap-2 ${textColors[color]}">
+<i data-lucide="${icon}" class="w-5 h-5"></i>
+${title}
+</span>
+
+<i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+</button>
+
+<div class="hidden mt-4 ${backgrounds[color]} rounded-xl p-4">
+${content}
+</div>
+
+</div>
+`;
+
+}
+
+
+// ========================================
+// RENDER QUESTIONS
+// ========================================
+
+const container=document.getElementById("questionsContainer");
+
+function renderQuestions(data){
+
+container.innerHTML="";
+
+if(!data.length){
+
+container.innerHTML=`
+<div class="bg-white border rounded-2xl p-10 text-center">
+<i data-lucide="search-x" class="w-12 h-12 mx-auto text-slate-300 mb-3"></i>
+<h3 class="font-bold text-lg">Savol topilmadi</h3>
+<p class="text-slate-400 text-sm mt-2">Boshqa kalit so'z bilan qidiring.</p>
+</div>`;
+
+lucide.createIcons();
+return;
+
+}
+
+const completed=getCompleted();
+
+data.forEach(q=>{
+
+const done=completed.includes(q.id);
+
+const card=document.createElement("div");
+
+card.className="bg-white border rounded-2xl overflow-hidden";
+
+card.innerHTML=`
+
+<div class="p-5 sm:p-6">
+
+<div class="flex items-start justify-between gap-3">
+
+<div class="flex gap-3">
+
+<div class="w-10 h-10 shrink-0 rounded-xl bg-pink-50 text-pink-600 flex items-center justify-center font-bold">
+${String(q.id).padStart(2,"0")}
+</div>
+
+<div>
+<h3 class="font-bold text-lg sm:text-xl">${q.title}</h3>
+<p class="text-sm text-slate-400 mt-2">${q.task}</p>
+</div>
+
+</div>
+
+<span class="text-green-600">
+${done?'<i data-lucide="check-circle"></i>':''}
+</span>
+
+</div>
+
+${section("Tarjimasi (Savol)","languages",`
+<p class="font-medium mb-3">${q.task}</p>
+`,"pink")}
+
+<div class="mt-6">
+
+<div class="flex items-center justify-between mb-3">
+
+<h4 class="font-bold flex items-center gap-2">
+<i data-lucide="message-square" class="text-indigo-600"></i>
+Sample Answer
+</h4>
+
+<button onclick="copyAnswer(this)"
+data-copy="${encodeURIComponent(q.answer)}"
+class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+<i data-lucide="copy" class="w-4 h-4"></i>
+Nusxalash
+</button>
+
+</div>
+
+<div class="bg-slate-50 border rounded-xl p-5">
+
+<p class="text-xs font-bold text-indigo-500 mb-3">
+≈ 25–30 SECONDS
+</p>
+
+<p class="text-sm sm:text-base leading-8">${q.answer}</p>
+
+</div>
+
+</div>
+
+${section("Javob tarjimasi","languages",`
+<p class="text-sm sm:text-base leading-8 text-slate-700">
+${q.translation}
+</p>
+`,"indigo")}
+
+${section("Asosiy g'oyalar (Main Ideas)","target",`
+
+<div class="space-y-3">
+
+${q.ideas.map(p=>`
+
+<div class="p-3 border-b border-slate-200">
+
+<p class="font-semibold text-sm mb-1">
+<span class="bg-indigo-100 text-indigo-700 px-2 py-1 rounded-lg">
+${p[0]}
+</span>
+</p>
+
+<p class="text-sm text-slate-600">
+→ ${p[1]}
+</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"pink")}
+
+${section("Foydali iboralar (Useful Phrases)","message-circle",`
+
+<div class="grid sm:grid-cols-2">
+
+${q.phrases.map((p,i)=>`
+
+<div class="p-4 border-b ${i%2===0?'sm:border-r':''}">
+
+<p class="font-semibold text-sm mb-2">
+${p[0]}
+</p>
+
+<p class="text-sm text-slate-500">
+→ ${p[1]}
+</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"amber")}
+
+<div class="mt-6 pt-5 border-t">
+
+<button onclick="toggleComplete(${q.id})"
+
+class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+
+${done?'bg-green-50 text-green-600':'bg-indigo-600 text-white hover:bg-indigo-700'}">
+
+<i data-lucide="${done?'check-circle':'check'}"></i>
+
+${done?"O'rganildi":"O'rganildi deb belgilash"}
+
+</button>
+
+</div>
+
+</div>
+`;
+
+container.appendChild(card);
+
+});
+
+lucide.createIcons();
+
+}
+
+
+// ========================================
+// TOGGLE SECTION
+// ========================================
+
+function toggleSection(button){
+
+const content=button.nextElementSibling;
+
+content.classList.toggle("hidden");
+
+const icon=button.querySelector("i:last-child");
+
+icon.setAttribute(
+"data-lucide",
+content.classList.contains("hidden")?"chevron-down":"chevron-up"
+);
+
+lucide.createIcons();
+
+}
+
+
+// ========================================
+// COMPLETE
+// ========================================
+
+function toggleComplete(id){
+
+let completed=getCompleted();
+
+if(completed.includes(id)){
+completed=completed.filter(x=>x!==id);
+}else{
+completed.push(id);
+}
+
+localStorage.setItem(
+"part3-family-completed",
+JSON.stringify(completed)
+);
+
+updateStats();
+
+renderQuestions(filterQuestions());
+
+}
+
+
+// ========================================
+// SEARCH
+// ========================================
+
+function filterQuestions(){
+
+const search=document.getElementById("searchInput").value.toLowerCase().trim();
+
+return questions.filter(q=>
+
+q.title.toLowerCase().includes(search) ||
+q.task.toLowerCase().includes(search) ||
+q.answer.toLowerCase().includes(search) ||
+q.translation.toLowerCase().includes(search) ||
+q.ideas.some(p=>p.join(" ").toLowerCase().includes(search)) ||
+q.phrases.some(p=>p.join(" ").toLowerCase().includes(search))
+
+);
+
+}
+
+document.getElementById("searchInput").addEventListener("input",()=>{
+renderQuestions(filterQuestions());
+});
+
+
+// ========================================
+// COPY
+// ========================================
+
+function copyAnswer(button){
+
+const text=decodeURIComponent(button.dataset.copy);
+
+navigator.clipboard.writeText(text).then(()=>{
+
+const old=button.innerHTML;
+
+button.innerHTML="✓ Nusxalandi";
+
+setTimeout(()=>{
+button.innerHTML=old;
+lucide.createIcons();
+},1500);
+
+});
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

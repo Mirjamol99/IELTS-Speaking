@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Culture and Tradition | IELTS Speaking Part 3</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+
+  <div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+
+    <a href="../../pages/part3.html"
+       class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+
+      <i data-lucide="arrow-left"></i>
+
+    </a>
+
+    <div>
+
+      <p class="text-xs text-slate-400 font-semibold">
+        IELTS SPEAKING
+      </p>
+
+      <h1 class="text-xl font-bold">
+        Culture and Tradition
+      </h1>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+
+  <!-- TITLE -->
+
+  <div class="mb-8">
+
+    <div class="flex items-center gap-3">
+
+      <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center">
+
+        <i data-lucide="landmark" class="w-6 h-6"></i>
+
+      </div>
+
+      <div>
+
+        <h2 class="text-2xl sm:text-3xl font-bold">
+          Culture and Tradition
+        </h2>
+
+        <p class="text-sm text-slate-400">
+          Madaniyat va an’analar — IELTS Speaking Part 3
+        </p>
+
+      </div>
+
+    </div>
+
+    <p class="text-slate-500 mt-3">
+      Milliy qadriyatlar, an’analar, globallashuv va texnologiyaning
+      madaniyatga ta’siri haqida 5 ta savol.
+    </p>
+
+  </div>
+
+
+  <!-- STATISTICS -->
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+    <div class="bg-white border rounded-2xl p-5">
+
+      <p class="text-sm text-slate-400 mb-3">
+        Jami savollar
+      </p>
+
+      <h3 class="text-3xl font-bold">
+        5
+      </h3>
+
+    </div>
+
+
+    <div class="bg-white border rounded-2xl p-5">
+
+      <p class="text-sm text-slate-400 mb-3">
+        O‘rganilgan
+      </p>
+
+      <h3 id="completedCount"
+          class="text-3xl font-bold text-green-600">
+        0
+      </h3>
+
+    </div>
+
+
+    <div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+
+      <p class="text-sm text-slate-400 mb-3">
+        Jarayon
+      </p>
+
+      <h3 id="progressPercent"
+          class="text-3xl font-bold text-indigo-600">
+        0%
+      </h3>
+
+    </div>
+
+  </div>
+
+
+  <!-- PROGRESS BAR -->
+
+  <div class="bg-white border rounded-2xl p-5 mb-8">
+
+    <div class="flex justify-between mb-3">
+
+      <span class="font-semibold text-sm">
+        O‘rganish jarayoni
+      </span>
+
+      <span id="progressText"
+            class="text-sm text-indigo-600 font-bold">
+        0 / 5
+      </span>
+
+    </div>
+
+    <div class="h-2.5 bg-slate-100 rounded-full overflow-hidden">
+
+      <div id="progressBar"
+           class="h-full bg-indigo-600 rounded-full transition-all"
+           style="width:0%">
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- SEARCH -->
+
+  <div class="relative mb-8">
+
+    <i data-lucide="search"
+       class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5">
+    </i>
+
+    <input
+      id="searchInput"
+      type="text"
+      placeholder="Savollarni qidirish..."
+      class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500"
+    >
+
+  </div>
+
+
+  <h3 class="text-xl font-bold mb-2">
+    Barcha savollar
+  </h3>
+
+  <p class="text-sm text-slate-400 mb-5">
+    Savolni tanlang va javobni o‘rganing.
+  </p>
+
+
+  <!-- QUESTIONS -->
+
+  <div id="questionsContainer" class="space-y-5"></div>
+
+
+</main>
+
+
+<footer class="bg-white border-t mt-12">
+
+  <div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+
+    IELTS Speaking Preparation
+
+  </div>
+
+</footer>
+
+
+
+<script>
+
+// ======================================
+// QUESTIONS DATA
+// ======================================
+
+const questions = [
+
+{
+id:1,
+
+title:"Why are traditions important?",
+
+task:"Nega an’analar muhim?",
+
+answer:`I think traditions are important for several reasons. First, they keep a country's history and culture alive, so people can remember their roots. Second, traditions bring people together, for example, during festivals, holidays or family events. They also teach important values, such as respect, kindness and unity. In addition, traditions make a society unique and interesting. So, I believe traditions are very important in our lives.`,
+
+translation:`Menimcha, an’analar bir necha sababga ko‘ra muhim. Birinchidan, ular mamlakatning tarixi va madaniyatini saqlab qoladi, shuning uchun odamlar o‘z ildizlarini esda tutishi mumkin. Ikkinchidan, an’analar odamlarni birlashtiradi, masalan, festivallar, bayramlar yoki oilaviy tadbirlar paytida. Ular, shuningdek, hurmat, mehr-oqibat va birlik kabi muhim qadriyatlarni o‘rgatadi. Bundan tashqari, an’analar jamiyatni o‘ziga xos va qiziqarli qiladi. Shuning uchun, men an’analar hayotimizda juda muhim deb o‘ylayman.`,
+
+ideas:[
+
+["Keep history and culture alive","tarix va madaniyatni saqlab qoladi."],
+
+["Bring people together","odamlarni birlashtiradi."],
+
+["Teach important values","muhim qadriyatlarni o‘rgatadi."],
+
+["Make society unique","jamiyatni o‘ziga xos qiladi."]
+
+],
+
+phrases:[
+
+"I think traditions are important ...",
+
+"They help to keep ...",
+
+"Traditions bring people ...",
+
+"They teach values such as ...",
+
+"In addition, they make ...",
+
+"So, I believe ..."
+
+]
+
+},
+
+
+{
+id:2,
+
+title:"Should young people preserve traditional customs?",
+
+task:"Yoshlar an’anaviy odatlarni saqlab qolishlari kerakmi?",
+
+answer:`Yes, I think young people should preserve traditional customs. These customs are an important part of a nation's identity, and they help people remember their history and values. They also bring families and communities closer, for example, through traditional festivals and ceremonies. At the same time, I think young people can keep good traditions while also accepting modern ideas. In this way, they can respect their culture and be open to positive changes.`,
+
+translation:`Ha, menimcha, yoshlar an’anaviy odatlarni saqlab qolishlari kerak. Bu odatlar millatning muhim qismi bo‘lib, odamlarga o‘z tarixi va qadriyatlarini eslab qolishga yordam beradi. Ular, shuningdek, oilalar va jamiyatni yanada yaqinlashtiradi, masalan, an’anaviy bayramlar va marosimlar orqali. Shu bilan birga, menimcha, yoshlar yaxshi an’analarni saqlab qolgan holda, zamonaviy g‘oyalarni ham qabul qilishlari mumkin. Bu tarzda ular o‘z madaniyatiga hurmat bilan qarab, ijobiy o‘zgarishlarga ham ochiq bo‘lishadi.`,
+
+ideas:[
+
+["Part of national identity","milliy kimlikning muhim qismi."],
+
+["Brings people closer","odamlarni yanada yaqinlashtiradi."],
+
+["Through festivals and ceremonies","bayramlar va marosimlar orqali."],
+
+["Keep good traditions","yaxshi an’analarni saqlash."],
+
+["Be open to positive changes","ijobiy o‘zgarishlarga ochiq bo‘lish."]
+
+],
+
+phrases:[
+
+"Yes, I think young people should ...",
+
+"These customs are ...",
+
+"They also bring ...",
+
+"For example, through ...",
+
+"At the same time, ...",
+
+"In this way, ..."
+
+]
+
+},
+
+
+{
+id:3,
+
+title:"How has globalization affected culture?",
+
+task:"Globallashuv madaniyatga qanday ta’sir ko‘rsatgan?",
+
+answer:`Globalization has affected culture in both positive and negative ways. On the positive side, it has helped people learn about different cultures, traditions and lifestyles, which makes the world more open and tolerant. For example, we can now watch foreign films, try international food and communicate with people from other countries. However, it can also lead to the loss of local traditions, because some people, especially young people, may prefer global trends instead of their own culture. So, I think globalization has made culture more diverse, but it is also important to keep and protect local traditions.`,
+
+translation:`Globallashuv madaniyatga ham ijobiy, ham salbiy ta’sir ko‘rsatgan. Ijobiy tomondan, u odamlarga turli madaniyatlar, an’analar va turmush tarzlari haqida bilish imkonini berdi, bu esa dunyoni yanada ochiq va bag‘rikeng qildi. Masalan, hozir biz chet el filmlarini tomosha qilishimiz, xalqaro taomlarni tatib ko‘rishimiz va boshqa mamlakatlardagi odamlar bilan muloqot qilishimiz mumkin. Biroq, bu mahalliy an’analarning yo‘qolishiga ham olib kelishi mumkin, chunki ba’zi odamlar, ayniqsa yoshlar, o‘z madaniyatidan ko‘ra global trendlarga ko‘proq qiziqadi. Shuning uchun, menimcha, globallashuv madaniyatni yanada xilma-xil qilgan, lekin mahalliy an’analarni saqlab qolish va himoya qilish ham muhim.`,
+
+ideas:[
+
+["Positive and negative effects","ijobiy va salbiy ta’sirlar."],
+
+["Learn about different cultures","turli madaniyatlar haqida bilish."],
+
+["More open and tolerant","yanada ochiq va bag‘rikeng bo‘lish."],
+
+["Loss of local traditions","mahalliy an’analarning yo‘qolishi."],
+
+["More diverse culture","madaniyatning yanada xilma-xil bo‘lishi."]
+
+],
+
+phrases:[
+
+"Globalization has affected culture ...",
+
+"On the positive side, it has ...",
+
+"For example, we can now ...",
+
+"However, it can also lead to ...",
+
+"Because some people ...",
+
+"So, I think globalization has ..."
+
+]
+
+},
+
+
+{
+id:4,
+
+title:"Why do people celebrate national holidays?",
+
+task:"Nega odamlar milliy bayramlarni nishonlaydi?",
+
+answer:`People celebrate national holidays for several reasons. First, these holidays help people remember important events in their country's history, such as independence or other significant achievements. Second, they bring people together and create a sense of unity and pride in their nation. It is also a good opportunity for families and friends to spend time together and enjoy special activities, like festivals, concerts and public events. Overall, national holidays are important because they help people value their country, history and culture.`,
+
+translation:`Odamlar milliy bayramlarni bir nechta sababga ko‘ra nishonlaydi. Birinchidan, bu bayramlar odamlarga o‘z mamlakatlari tarixidagi muhim voqealarni, masalan, mustaqillik yoki boshqa katta yutuqlarni eslab qolishga yordam beradi. Ikkinchidan, ular odamlarni birlashtiradi va millatga nisbatan birlik va faxr tuyg‘usini yaratadi. Shuningdek, bu oilalar va do‘stlar bilan birga vaqt o‘tkazish va festival, konsert va ommaviy tadbirlar kabi maxsus faoliyatlardan bahramand bo‘lish uchun yaxshi imkoniyatdir. Umuman olganda, milliy bayramlar muhim, chunki ular odamlarga o‘z mamlakati, tarixi va madaniyatini qadrlashga yordam beradi.`,
+
+ideas:[
+
+["Remember important events","muhim tarixiy voqealarni eslash."],
+
+["Bring people together","odamlarni birlashtirish."],
+
+["Create a sense of unity and pride","birlik va faxr tuyg‘usini yaratish."],
+
+["Spend time with family and friends","oila va do‘stlar bilan vaqt o‘tkazish."],
+
+["Value their country, history and culture","mamlakat, tarix va madaniyatni qadrlash."]
+
+],
+
+phrases:[
+
+"People celebrate national holidays ...",
+
+"First, these holidays help people ...",
+
+"Second, they bring people ...",
+
+"It is also a good opportunity ...",
+
+"Overall, national holidays are ...",
+
+"Because they help people ..."
+
+]
+
+},
+
+
+{
+id:5,
+
+title:"Can technology help preserve traditional culture?",
+
+task:"Texnologiya an’anaviy madaniyatni saqlab qolishga yordam bera oladimi?",
+
+answer:`Yes, I believe technology can help preserve traditional culture. First, we can use the internet and social media to share information about our traditions, such as customs, festivals and traditional crafts, with people around the world. Second, digital tools, like videos, online museums and virtual exhibitions, can keep our cultural heritage for future generations. They also make it easier for young people to learn about their history and traditions. So, I think technology is a powerful tool to protect and promote traditional culture.`,
+
+translation:`Ha, menimcha, texnologiya an’anaviy madaniyatni saqlab qolishga yordam bera oladi. Birinchidan, biz internet va ijtimoiy tarmoqlar orqali urf-odatlar, bayramlar va an’anaviy hunarmandchilik kabi madaniyatimiz haqidagi ma’lumotlarni butun dunyo odamlari bilan bo‘lishishimiz mumkin. Ikkinchidan, video, onlayn muzeylar va virtual ko‘rgazmalar kabi raqamli vositalar madaniy merosimizni kelajak avlodlar uchun saqlab qolishi mumkin. Ular, shuningdek, yoshlar uchun o‘z tarixi va an’analarini o‘rganishni osonlashtiradi. Shuning uchun, men texnologiya an’anaviy madaniyatni himoya qilish va targ‘ib etish uchun kuchli vosita deb o‘ylayman.`,
+
+ideas:[
+
+["Share information online","internet va ijtimoiy tarmoqlar orqali tarqatish."],
+
+["Use digital tools","video, onlayn muzey, virtual ko‘rgazmalar."],
+
+["Keep cultural heritage","madaniy merosni saqlash."],
+
+["Help young people learn","yoshlar uchun o‘rganishni osonlashtirish."],
+
+["Protect and promote culture","madaniyatni himoya qilish va targ‘ib etish."]
+
+],
+
+phrases:[
+
+"Yes, I believe technology can ...",
+
+"First, we can use ...",
+
+"Second, digital tools, like ...",
+
+"They can keep our cultural ...",
+
+"It also makes it easier for ...",
+
+"So, I think technology is ..."
+
+]
+
+}
+
+];
+
+
+// ======================================
+// LOCAL STORAGE
+// ======================================
+
+const STORAGE_KEY = "ielts-part3-culture-completed";
+
+function getCompleted() {
+
+  return JSON.parse(
+    localStorage.getItem(STORAGE_KEY) || "[]"
+  );
+
+}
+
+
+// ======================================
+// STATISTICS
+// ======================================
+
+function updateStats() {
+
+  const completed = getCompleted();
+
+  const count = completed.length;
+
+  const percent = Math.round(
+    count / questions.length * 100
+  );
+
+  document.getElementById("completedCount").textContent = count;
+
+  document.getElementById("progressPercent").textContent =
+    percent + "%";
+
+  document.getElementById("progressText").textContent =
+    `${count} / ${questions.length}`;
+
+  document.getElementById("progressBar").style.width =
+    percent + "%";
+
+}
+
+
+// ======================================
+// SECTION COMPONENT
+// ======================================
+
+function section(title, icon, content, color) {
+
+  const backgrounds = {
+
+    pink: "bg-pink-50",
+
+    indigo: "bg-indigo-50",
+
+    amber: "bg-amber-50"
+
+  };
+
+  const colors = {
+
+    pink: "text-pink-600",
+
+    indigo: "text-indigo-600",
+
+    amber: "text-amber-600"
+
+  };
+
+  return `
+
+    <div class="mt-5">
+
+      <button
+        onclick="toggleSection(this)"
+        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+        <span class="flex items-center gap-2 ${colors[color]}">
+
+          <i data-lucide="${icon}" class="w-5 h-5"></i>
+
+          ${title}
+
+        </span>
+
+        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+      </button>
+
+      <div class="hidden mt-4 ${backgrounds[color]} rounded-xl p-4">
+
+        ${content}
+
+      </div>
+
+    </div>
+
+  `;
+
+}
+
+
+// ======================================
+// RENDER QUESTIONS
+// ======================================
+
+function renderQuestions(data) {
+
+  const container =
+    document.getElementById("questionsContainer");
+
+  container.innerHTML = "";
+
+  if (!data.length) {
+
+    container.innerHTML = `
+
+      <div class="bg-white border rounded-2xl p-10 text-center">
+
+        <i data-lucide="search-x"
+           class="w-10 h-10 mx-auto text-slate-300 mb-3"></i>
+
+        <h3 class="font-bold text-lg">
+          Savol topilmadi
+        </h3>
+
+        <p class="text-slate-400 text-sm mt-2">
+          Boshqa kalit so‘z bilan qidiring.
+        </p>
+
+      </div>
+
+    `;
+
+    lucide.createIcons();
+
+    return;
+
+  }
+
+
+  const completed = getCompleted();
+
+
+  data.forEach(q => {
+
+    const done = completed.includes(q.id);
+
+    const card = document.createElement("div");
+
+    card.className =
+      "bg-white border rounded-2xl overflow-hidden";
+
+
+    card.innerHTML = `
+
+      <div class="p-5 sm:p-6">
+
+
+        <!-- QUESTION -->
+
+        <div class="flex items-start justify-between gap-3">
+
+          <div class="flex gap-3">
+
+            <div class="w-10 h-10 shrink-0 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center font-bold">
+
+              ${String(q.id).padStart(2,"0")}
+
+            </div>
+
+            <div>
+
+              <h3 class="font-bold text-lg sm:text-xl">
+
+                ${q.title}
+
+              </h3>
+
+              <p class="text-sm text-slate-400 mt-2">
+
+                ${q.task}
+
+              </p>
+
+            </div>
+
+          </div>
+
+          ${done
+            ? '<i data-lucide="check-circle" class="text-green-500 shrink-0"></i>'
+            : ''
+          }
+
+        </div>
+
+
+        <!-- QUESTION TRANSLATION -->
+
+        ${section(
+
+          "Tarjimasi (Savol)",
+
+          "languages",
+
+          `<p class="font-medium">${q.task}</p>`,
+
+          "pink"
+
+        )}
+
+
+        <!-- SAMPLE ANSWER -->
+
+        <div class="mt-6">
+
+          <div class="flex items-center justify-between mb-3">
+
+            <h4 class="font-bold flex items-center gap-2">
+
+              <i data-lucide="message-square"
+                 class="text-indigo-600"></i>
+
+              Sample Answer
+
+            </h4>
+
+            <button
+              onclick="copyAnswer(this)"
+              data-copy="${encodeURIComponent(q.answer)}"
+              class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+
+              <i data-lucide="copy" class="w-4 h-4"></i>
+
+              Nusxalash
+
+            </button>
+
+          </div>
+
+
+          <div class="bg-slate-50 border rounded-xl p-5">
+
+            <p class="text-xs font-bold text-indigo-500 mb-3">
+
+              ≈ 25–30 SECONDS
+
+            </p>
+
+            <p class="text-sm sm:text-base leading-8">
+
+              ${q.answer}
+
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- ANSWER TRANSLATION -->
+
+        ${section(
+
+          "Javob tarjimasi",
+
+          "languages",
+
+          `<p class="text-sm sm:text-base leading-8">${q.translation}</p>`,
+
+          "indigo"
+
+        )}
+
+
+        <!-- MAIN IDEAS -->
+
+        ${section(
+
+          "Asosiy g‘oyalar (Main Ideas)",
+
+          "target",
+
+          `
+
+            <div class="space-y-3">
+
+              ${q.ideas.map(item => `
+
+                <div class="p-3 border-b border-slate-200">
+
+                  <p class="font-semibold text-sm mb-2">
+
+                    <span class="bg-pink-100 text-pink-700 px-2 py-1 rounded-lg">
+
+                      ${item[0]}
+
+                    </span>
+
+                  </p>
+
+                  <p class="text-sm text-slate-600">
+
+                    → ${item[1]}
+
+                  </p>
+
+                </div>
+
+              `).join("")}
+
+            </div>
+
+          `,
+
+          "pink"
+
+        )}
+
+
+        <!-- USEFUL PHRASES -->
+
+        ${section(
+
+          "Foydali iboralar (Useful Phrases)",
+
+          "message-circle",
+
+          `
+
+            <div class="space-y-3">
+
+              ${q.phrases.map(p => `
+
+                <div class="flex items-start gap-3 p-2 border-b border-slate-200">
+
+                  <span class="w-2 h-2 mt-2 rounded-full bg-purple-600 shrink-0"></span>
+
+                  <p class="text-sm sm:text-base font-semibold">
+
+                    ${p}
+
+                  </p>
+
+                </div>
+
+              `).join("")}
+
+            </div>
+
+          `,
+
+          "amber"
+
+        )}
+
+
+        <!-- COMPLETE BUTTON -->
+
+        <div class="mt-6 pt-5 border-t">
+
+          <button
+            onclick="toggleComplete(${q.id})"
+
+            class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+
+            ${done
+              ? "bg-green-50 text-green-600"
+              : "bg-indigo-600 text-white hover:bg-indigo-700"
+            }">
+
+            <i data-lucide="${done ? "check-circle" : "check"}"></i>
+
+            ${done
+              ? "O‘rganildi"
+              : "O‘rganildi deb belgilash"
+            }
+
+          </button>
+
+        </div>
+
+
+      </div>
+
+    `;
+
+
+    container.appendChild(card);
+
+  });
+
+
+  lucide.createIcons();
+
+}
+
+
+// ======================================
+// TOGGLE SECTION
+// ======================================
+
+function toggleSection(button) {
+
+  const content = button.nextElementSibling;
+
+  content.classList.toggle("hidden");
+
+  const icon = button.querySelector("i:last-child");
+
+  icon.setAttribute(
+
+    "data-lucide",
+
+    content.classList.contains("hidden")
+      ? "chevron-down"
+      : "chevron-up"
+
+  );
+
+  lucide.createIcons();
+
+}
+
+
+// ======================================
+// COMPLETE QUESTION
+// ======================================
+
+function toggleComplete(id) {
+
+  let completed = getCompleted();
+
+  if (completed.includes(id)) {
+
+    completed = completed.filter(x => x !== id);
+
+  } else {
+
+    completed.push(id);
+
+  }
+
+  localStorage.setItem(
+    STORAGE_KEY,
+    JSON.stringify(completed)
+  );
+
+  updateStats();
+
+  renderQuestions(filterQuestions());
+
+}
+
+
+// ======================================
+// SEARCH
+// ======================================
+
+function filterQuestions() {
+
+  const search = document
+    .getElementById("searchInput")
+    .value
+    .toLowerCase()
+    .trim();
+
+
+  return questions.filter(q => {
+
+    const text = [
+
+      q.title,
+
+      q.task,
+
+      q.answer,
+
+      q.translation,
+
+      ...q.ideas.flat(),
+
+      ...q.phrases
+
+    ].join(" ").toLowerCase();
+
+
+    return text.includes(search);
+
+  });
+
+}
+
+
+document.getElementById("searchInput").addEventListener(
+
+  "input",
+
+  () => renderQuestions(filterQuestions())
+
+);
+
+
+// ======================================
+// COPY ANSWER
+// ======================================
+
+function copyAnswer(button) {
+
+  const answer = decodeURIComponent(
+    button.dataset.copy
+  );
+
+  navigator.clipboard.writeText(answer)
+
+    .then(() => {
+
+      const old = button.innerHTML;
+
+      button.innerHTML = "✓ Nusxalandi";
+
+      setTimeout(() => {
+
+        button.innerHTML = old;
+
+        lucide.createIcons();
+
+      }, 1500);
+
+    })
+
+    .catch(() => {
+
+      alert("Nusxalash amalga oshmadi.");
+
+    });
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

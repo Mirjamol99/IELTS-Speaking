@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home and Accommodation | IELTS Speaking</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+<div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden md:flex fixed left-0 top-0 w-64 h-screen bg-white border-r flex-col p-6 z-40">
+
+        <a href="../../index.html" class="flex items-center gap-3 mb-12">
+
+            <div class="w-11 h-11 bg-indigo-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">
+                I
+            </div>
+
+            <div>
+                <h1 class="font-bold text-lg">IELTS Speaking</h1>
+                <p class="text-xs text-gray-400">O‘rganish platformasi</p>
+            </div>
+
+        </a>
+
+        <p class="text-xs font-bold text-gray-400 uppercase mb-4 px-3">
+            Asosiy menyu
+        </p>
+
+        <nav class="space-y-2">
+
+            <a href="../../index.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="house" class="w-5 h-5"></i>
+                Bosh sahifa
+            </a>
+
+            <a href="../../pages/part1.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl bg-indigo-50 text-indigo-600 font-semibold">
+                <i data-lucide="book-open" class="w-5 h-5"></i>
+                Speaking Part 1
+            </a>
+
+            <a href="../../pages/part2.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+                Speaking Part 2
+            </a>
+
+            <a href="../../pages/part3.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="messages-square" class="w-5 h-5"></i>
+                Speaking Part 3
+            </a>
+
+        </nav>
+
+        <div class="mt-auto bg-indigo-50 rounded-2xl p-4">
+            <p class="font-bold text-sm text-indigo-900">
+                Har kuni mashq qiling!
+            </p>
+            <p class="text-xs text-indigo-600 mt-2">
+                Bilim olishda davom eting.
+            </p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="flex-1 md:ml-64 min-w-0 pb-24">
+
+        <!-- HEADER -->
+        <header class="bg-white border-b px-5 md:px-10 py-5 sticky top-0 z-30">
+
+            <div class="max-w-5xl mx-auto flex items-center justify-between">
+
+                <div>
+                    <p class="text-xs text-gray-400">SPEAKING PART 1</p>
+                    <h2 class="text-xl font-bold mt-1">Home and Accommodation</h2>
+                </div>
+
+                <a href="../../pages/part1.html"
+                   class="flex items-center gap-2 text-indigo-600 text-sm font-semibold">
+
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+
+                    <span class="hidden sm:inline">Orqaga</span>
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <div class="max-w-5xl mx-auto px-5 md:px-10 py-8">
+
+            <!-- TOPIC -->
+            <section class="mb-8">
+
+                <div class="flex items-center gap-3 mb-4">
+
+                    <div class="w-12 h-12 bg-orange-50 text-orange-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="house" class="w-6 h-6"></i>
+                    </div>
+
+                    <div>
+                        <h1 class="text-2xl md:text-3xl font-bold">
+                            Home and Accommodation
+                        </h1>
+
+                        <p class="text-sm text-gray-400">
+                            Uy va yashash sharoiti
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="text-sm text-gray-500 leading-relaxed">
+                    Ushbu mavzuda uyingiz, oilangiz, sevimli xonangiz
+                    va yashash sharoitingiz haqida gapirishni o‘rganasiz.
+                </p>
+
+            </section>
+
+
+            <!-- PROGRESS -->
+            <section class="bg-white border rounded-2xl p-5 mb-8">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <div>
+                        <h3 class="font-bold">O‘rganish jarayoni</h3>
+                        <p class="text-xs text-gray-400 mt-1">
+                            Barcha 5 ta savolni o‘rganing.
+                        </p>
+                    </div>
+
+                    <span id="progress-text"
+                          class="font-bold text-indigo-600">
+                        0/5
+                    </span>
+
+                </div>
+
+                <div class="h-2 bg-gray-100 rounded-full overflow-hidden">
+
+                    <div id="progress-bar"
+                         class="h-full bg-indigo-600 rounded-full transition-all"
+                         style="width: 0%">
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUESTIONS -->
+            <div id="questions-container" class="space-y-8"></div>
+
+
+            <!-- NEXT TOPIC -->
+            <div class="flex justify-between items-center mt-10 gap-4">
+
+                <a href="hometown.html"
+                   class="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-indigo-600">
+
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    Hometown
+
+                </a>
+
+                <a href="technology.html"
+                   class="flex items-center gap-2 bg-indigo-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-indigo-700">
+
+                    Keyingi mavzu
+
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- MOBILE BOTTOM NAVIGATION -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t z-50">
+
+    <div class="grid grid-cols-5 h-[70px] items-center">
+
+        <a href="../../index.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="house" class="w-5 h-5"></i>
+            <span class="text-[10px]">Bosh sahifa</span>
+        </a>
+
+        <a href="../../pages/part1.html"
+           class="flex flex-col items-center gap-1 text-indigo-600">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <span class="text-[10px] font-semibold">Part 1</span>
+        </a>
+
+        <a href="../../pages/part2.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 2</span>
+        </a>
+
+        <a href="../../pages/part3.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="messages-square" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 3</span>
+        </a>
+
+        <a href="../../pages/profile.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="user-round" class="w-5 h-5"></i>
+            <span class="text-[10px]">Profil</span>
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+const questions = [
+
+    {
+        question: "Do you live in a house or an apartment?",
+        translation: "Siz uyda yashaysizmi yoki kvartirada?",
+
+        answer: "I live in a house. It is a comfortable and spacious house. There is a small garden, and it is a great place to relax after a busy day.",
+
+        uzbek: "Men uyda yashayman. Bu qulay va keng uy. Uning kichik bog‘i ham bor va u band kunimdan keyin dam olish uchun ajoyib joy.",
+
+        phrases: [
+            ["I live in a house.", "Men uyda yashayman."],
+            ["I live in an apartment.", "Men kvartirada yashayman."],
+            ["It is a comfortable house.", "Bu qulay uy."],
+            ["A spacious house", "Keng uy"],
+            ["A small garden", "Kichik bog‘"],
+            ["A great place to relax", "Dam olish uchun ajoyib joy."],
+            ["After a busy day", "Band kunimdan keyin"]
+        ]
+    },
+
+    {
+        question: "Who do you live with?",
+        translation: "Siz kim bilan yashaysiz?",
+
+        answer: "I live with my family. I live with my parents and my younger brother. We get along well and spend a lot of time together.",
+
+        uzbek: "Men oilam bilan yashayman. Men ota-onam va kichik ukam bilan yashayman. Biz bir-birimiz bilan yaxshi chiqishamiz va ko‘p vaqtni birga o‘tkazamiz.",
+
+        phrases: [
+            ["I live with my family.", "Men oilam bilan yashayman."],
+            ["I live with my parents.", "Men ota-onam bilan yashayman."],
+            ["I live with my brother/sister.", "Men ukam/opam bilan yashayman."],
+            ["We get along well.", "Biz bir-birimiz bilan yaxshi chiqishamiz."],
+            ["We spend a lot of time together.", "Biz ko‘p vaqtni birga o‘tkazamiz."]
+        ]
+    },
+
+    {
+        question: "What is your favorite room?",
+        translation: "Sizning sevimli xonangiz qaysi?",
+
+        answer: "My favorite room is my bedroom. It is a quiet and comfortable place where I can relax, study, and spend my free time. I also keep my books and laptop there.",
+
+        uzbek: "Mening sevimli xonam — bu mening yotoqxonam. U tinch va qulay joy bo‘lib, men u yerda dam olaman, o‘qiyman va bo‘sh vaqtimni o‘tkazaman. Shuningdek, u yerda kitoblarim va noutbukimni saqlayman.",
+
+        phrases: [
+            ["My favorite room is ...", "Mening sevimli xonam — ..."],
+            ["It is a quiet place.", "U tinch joy."],
+            ["It is a comfortable place.", "U qulay joy."],
+            ["I can relax there.", "Men u yerda dam olaman."],
+            ["I can study there.", "Men u yerda o‘qiyman."],
+            ["I keep my books and laptop there.", "Men u yerda kitoblarim va noutbukimni saqlayman."]
+        ]
+    },
+
+    {
+        question: "What would you like to change about your home?",
+        translation: "Uyingizda nimani o‘zgartirishni istardingiz?",
+
+        answer: "I would like to make my home bigger and more modern. I want to have a separate study room with a comfortable desk and a good internet connection.",
+
+        uzbek: "Men uyimni kattaroq va zamonaviyroq qilishni istardim. Men alohida o‘qish xonasiga ega bo‘lishni xohlayman, u yerda qulay stol va yaxshi internet ulanishi bo‘ladi.",
+
+        phrases: [
+            ["I would like to ...", "Men ... ni istardim."],
+            ["Make my home bigger.", "Uyimni kattaroq qilish."],
+            ["Make it more modern.", "Uni zamonaviyroq qilish."],
+            ["Have a separate room.", "Alohida xonaga ega bo‘lish."],
+            ["A study room.", "O‘qish xonasi."],
+            ["A comfortable desk.", "Qulay stol."],
+            ["A good internet connection.", "Yaxshi internet ulanishi."]
+        ]
+    },
+
+    {
+        question: "How many rooms are there in your home?",
+        translation: "Uyingizda nechta xona bor?",
+
+        answer: "There are four rooms in my home. They are a living room, two bedrooms, a kitchen, and a bathroom.",
+
+        uzbek: "Mening uyimda to‘rtta xona bor. Ular mehmonxona, ikki yotoqxona, oshxona va hammom.",
+
+        phrases: [
+            ["There are ... rooms in ...", "... da ... ta xona bor."],
+            ["A living room", "Mehmonxona"],
+            ["A bedroom", "Yotoqxona"],
+            ["A kitchen", "Oshxona"],
+            ["A bathroom", "Hammom"],
+            ["A dining room", "Ovqatlanish xonasi"],
+            ["A study room", "O‘qish xonasi"]
+        ]
+    }
+
+];
+
+
+// SAVOLLARNI CHIQARISH
+
+const container = document.getElementById("questions-container");
+
+function renderQuestions() {
+
+    container.innerHTML = questions.map((item, index) => {
+
+        const id = `home-${index + 1}`;
+
+        return `
+
+        <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                 data-id="${id}">
+
+            <!-- QUESTION -->
+
+            <div class="flex justify-between items-start gap-3 mb-6">
+
+                <div>
+
+                    <span class="text-xs font-bold text-indigo-600">
+                        SAVOL ${String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <h2 class="text-xl md:text-2xl font-bold mt-2">
+                        ${item.question}
+                    </h2>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        ${item.translation}
+                    </p>
+
+                </div>
+
+                <button onclick="toggleFavorite('${id}')"
+                        class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+
+                    <i data-lucide="bookmark" class="w-5 h-5"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- ANSWER -->
+
+            <div class="mb-6">
+
+                <div class="flex items-center gap-2 mb-3">
+
+                    <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                        Answer
+                    </span>
+
+                    <span class="text-xs text-gray-400">
+                        Inglizcha javob
+                    </span>
+
+                </div>
+
+                <p class="text-gray-800 leading-8 text-base md:text-lg">
+                    ${item.answer}
+                </p>
+
+            </div>
+
+
+            <!-- TRANSLATION -->
+
+            <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                <span class="text-pink-600 text-sm font-bold">
+                    Tarjimasi
+                </span>
+
+                <p class="text-gray-700 leading-7 mt-2">
+                    ${item.uzbek}
+                </p>
+
+            </div>
+
+
+            <!-- PHRASES -->
+
+            <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                <h3 class="font-bold text-indigo-700 mb-4">
+                    Foydali iboralar
+                </h3>
+
+                <div class="space-y-3">
+
+                    ${item.phrases.map(phrase => `
+
+                        <div class="grid grid-cols-2 gap-3 text-sm">
+
+                            <span class="font-medium">
+                                ${phrase[0]}
+                            </span>
+
+                            <span class="text-gray-500">
+                                ${phrase[1]}
+                            </span>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- LEARNED BUTTON -->
+
+            <button onclick="markLearned('${id}')"
+                    class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
+
+                O‘rganildi
+
+            </button>
+
+        </section>
+
+        `;
+
+    }).join("");
+
+    lucide.createIcons();
+
+    updateButtons();
+    updateFavorites();
+
+}
+
+
+// LOCAL STORAGE
+
+function getLearned() {
+
+    return JSON.parse(
+        localStorage.getItem("ieltsLearned") || "[]"
+    );
+
+}
+
+function getFavorites() {
+
+    return JSON.parse(
+        localStorage.getItem("ieltsFavorites") || "[]"
+    );
+
+}
+
+
+// O‘RGANILDI
+
+function markLearned(id) {
+
+    let learned = getLearned();
+
+    if (learned.includes(id)) {
+
+        learned = learned.filter(item => item !== id);
+
+    } else {
+
+        learned.push(id);
+
+    }
+
+    localStorage.setItem(
+        "ieltsLearned",
+        JSON.stringify(learned)
+    );
+
+    updateButtons();
+
+}
+
+
+// PROGRESS
+
+function updateProgress() {
+
+    const learned = getLearned();
+
+    const count = questions.filter((item, index) =>
+        learned.includes(`home-${index + 1}`)
+    ).length;
+
+    document.getElementById("progress-text").textContent =
+        `${count}/5`;
+
+    document.getElementById("progress-bar").style.width =
+        `${count / 5 * 100}%`;
+
+}
+
+
+// BUTTONS
+
+function updateButtons() {
+
+    const learned = getLearned();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+
+        const button = card.querySelector(".learn-btn");
+
+        const active = learned.includes(id);
+
+        button.className = active
+            ? "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition"
+            : "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition";
+
+        button.innerHTML = active
+            ? '<i data-lucide="check-check" class="w-5 h-5"></i> O‘rganildi'
+            : '<i data-lucide="check-circle" class="w-5 h-5"></i> O‘rganildi';
+
+    });
+
+    updateProgress();
+
+    lucide.createIcons();
+
+}
+
+
+// FAVORITES
+
+function toggleFavorite(id) {
+
+    let favorites = getFavorites();
+
+    if (favorites.includes(id)) {
+
+        favorites = favorites.filter(item => item !== id);
+
+    } else {
+
+        favorites.push(id);
+
+    }
+
+    localStorage.setItem(
+        "ieltsFavorites",
+        JSON.stringify(favorites)
+    );
+
+    updateFavorites();
+
+}
+
+
+function updateFavorites() {
+
+    const favorites = getFavorites();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+
+        const button = card.querySelector(".favorite-btn");
+
+        const active = favorites.includes(id);
+
+        button.classList.toggle("text-indigo-600", active);
+
+        button.classList.toggle("text-gray-400", !active);
+
+        button.innerHTML = active
+            ? '<i data-lucide="bookmark-check" class="w-5 h-5"></i>'
+            : '<i data-lucide="bookmark" class="w-5 h-5"></i>';
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+// START
+
+renderQuestions();
+
+</script>
+
+</body>
+</html>

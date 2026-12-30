@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel and Tourism | IELTS Part 3</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+  <div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+
+    <a href="../../pages/part3.html"
+       class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+      <i data-lucide="arrow-left"></i>
+    </a>
+
+    <div>
+      <p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+      <h1 class="text-xl font-bold">Travel and Tourism</h1>
+    </div>
+
+  </div>
+</header>
+
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+  <!-- TITLE -->
+
+  <div class="mb-8">
+
+    <div class="flex items-center gap-3">
+
+      <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center">
+        <i data-lucide="plane" class="w-6 h-6"></i>
+      </div>
+
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold">
+          Travel and Tourism
+        </h2>
+
+        <p class="text-sm text-slate-400">
+          Sayohat va turizm — IELTS Speaking Part 3
+        </p>
+      </div>
+
+    </div>
+
+    <p class="text-slate-500 mt-3">
+      Sayohatning afzalliklari, turizmning jamiyatga ta'siri
+      va kelajakdagi sayohatlar haqida 5 ta savol.
+    </p>
+
+  </div>
+
+
+  <!-- STATISTICS -->
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+    <div class="bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+      <h3 class="text-3xl font-bold">5</h3>
+    </div>
+
+    <div class="bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">O‘rganilgan</p>
+      <h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+    </div>
+
+    <div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">Jarayon</p>
+      <h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+    </div>
+
+  </div>
+
+
+  <!-- SEARCH -->
+
+  <div class="relative mb-8">
+
+    <i data-lucide="search"
+       class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+
+    <input
+      id="searchInput"
+      type="text"
+      placeholder="Savollarni qidirish..."
+      class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500"
+    >
+
+  </div>
+
+
+  <h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+
+  <p class="text-sm text-slate-400 mb-5">
+    Savolni tanlang va javobni o‘rganing.
+  </p>
+
+
+  <!-- QUESTIONS -->
+
+  <div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+
+<footer class="bg-white border-t mt-12">
+
+  <div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+    IELTS Speaking Preparation
+  </div>
+
+</footer>
+
+
+<script>
+
+// =====================================
+// QUESTIONS DATA
+// =====================================
+
+const questions = [
+
+{
+id:1,
+
+title:"Why do people enjoy travelling?",
+
+task:"Nega odamlar sayohat qilishdan zavq olishadi?",
+
+answer:`People enjoy travelling for several reasons. First, it gives them a chance to relax and take a break from their daily routine. Second, they can explore new places, learn about different cultures and meet new people, which makes life more interesting. Travelling also helps people gain new experiences and become more open-minded. In addition, it can improve their language skills and make them more independent and confident. Overall, I think people enjoy travelling because it brings happiness, knowledge and valuable life experience.`,
+
+translation:`Odamlar sayohat qilishdan bir nechta sabablarga ko‘ra zavq olishadi. Birinchidan, u ularga dam olish va kundalik hayot rutinasidan biroz tanaffus qilish imkonini beradi. Ikkinchidan, ular yangi joylarni kashf etishi, turli madaniyatlar haqida bilishi va yangi odamlar bilan tanishishi mumkin, bu esa hayotni yanada qiziqarli qiladi. Sayohat, shuningdek, odamlarning yangi tajribalar orttirishiga va dunyoqarashini kengaytirishga yordam beradi. Bundan tashqari, ularning til ko‘nikmalarini yaxshilashi, mustaqilroq va o‘ziga ishonchliroq bo‘lishiga yordam beradi. Umuman olganda, menimcha, odamlar sayohat qilishdan zavq olishadi, chunki u ularga baxt, bilim va qimmatli hayot tajribasini taqdim etadi.`,
+
+ideas:[
+["Relax and take a break","dam olish, tanaffus qilish."],
+["Explore new places","yangi joylarni kashf etish."],
+["Meet new people","yangi odamlar bilan tanishish."],
+["Learn about different cultures","turli madaniyatlar haqida o‘rganish."],
+["Gain new experiences","yangi tajriba orttirish."],
+["Improve skills","ko‘nikmalarni yaxshilash."]
+],
+
+phrases:[
+"People enjoy travelling for several reasons ...",
+"First, it gives them a chance to ...",
+"Second, they can explore new ...",
+"Travelling also helps people ...",
+"In addition, it can improve ...",
+"Overall, I think people enjoy ...",
+"Because it brings ..."
+]
+
+},
+
+{
+id:2,
+
+title:"What are the benefits of travelling abroad?",
+
+task:"Chet elga sayohat qilishning qanday afzalliklari bor?",
+
+answer:`I think travelling abroad has many benefits. First, it helps people learn about new cultures and traditions, which makes them more open-minded and tolerant. Second, it is a great opportunity to improve language skills, especially if we communicate with local people. Third, it gives people a chance to see famous places and learn history in real life. In addition, travelling abroad can also build confidence and independence, because we have to solve different problems by ourselves. Overall, I believe it is a very valuable experience.`,
+
+translation:`Menimcha, chet elga sayohat qilishning ko‘plab afzalliklari bor. Birinchidan, u odamlarga yangi madaniyatlar va an’analar haqida o‘rganishga yordam beradi, bu ularni yanada ochiq fikrli va bag‘rikeng qiladi. Ikkinchidan, u, ayniqsa, mahalliy odamlar bilan muloqot qilganda, til ko‘nikmalarini yaxshilash uchun ajoyib imkoniyatdir. Uchinchidan, u mashhur joylarni ko‘rish va tarixni amalda o‘rganish imkonini beradi. Bundan tashqari, chet elga sayohat qilish ishonch va mustaqillikni ham oshiradi, chunki biz turli muammolarni o‘zimiz hal qilishimiz kerak bo‘ladi. Umuman olganda, menimcha, bu juda qimmatli tajriba.`,
+
+ideas:[
+["Learn about new cultures","yangi madaniyatlarni o‘rganish."],
+["Improve language skills","til ko‘nikmalarini yaxshilash."],
+["See famous places","mashhur joylarni ko‘rish."],
+["Build confidence","ishonchni oshirish."],
+["Gain independence","mustaqillikni rivojlantirish."],
+["A valuable experience","qimmatli tajriba."]
+],
+
+phrases:[
+"Travelling abroad has many benefits ...",
+"First, it helps people ...",
+"Second, it is a great opportunity ...",
+"Third, it gives people a chance to ...",
+"In addition, it can also ...",
+"Overall, I believe it is a very ..."
+]
+
+},
+
+{
+id:3,
+
+title:"How does tourism affect local communities?",
+
+task:"Turizm mahalliy jamoalarga qanday ta'sir qiladi?",
+
+answer:`Tourism can affect local communities in both positive and negative ways. On the positive side, it brings more jobs for local people, increases business opportunities, and helps to improve infrastructure, such as roads, hotels and public services. It can also promote local culture and traditions to a wider audience. However, there are some negative effects as well. For example, it can lead to higher prices, more traffic and environmental problems, such as air pollution. Therefore, I think tourism is beneficial, but it should be well-managed to reduce its problems.`,
+
+translation:`Turizm mahalliy jamoalarga ham ijobiy, ham salbiy tarzda ta'sir qilishi mumkin. Ijobiy tomondan, u mahalliy aholiga ko‘proq ish o‘rinlari yaratadi, biznes imkoniyatlarini oshiradi va yo‘llar, mehmonxonalar va jamoat xizmatlari kabi infratuzilmani yaxshilashga yordam beradi. Shuningdek, u mahalliy madaniyat va an'analarni kengroq ommaga tanitadi. Biroq, ba'zi salbiy ta'sirlari ham bor. Masalan, u narxlarning oshishiga, tirbandlikning ko‘payishiga va atrof-muhit muammolariga, jumladan, ifloslanishga olib kelishi mumkin. Shuning uchun, menimcha, turizm foydali, ammo uning muammolarini kamaytirish uchun u to‘g‘ri boshqarilishi kerak.`,
+
+ideas:[
+["More jobs","ko‘proq ish o‘rinlari."],
+["Business opportunities","biznes imkoniyatlari."],
+["Better infrastructure","yaxshiroq infratuzilma."],
+["Promote local culture","mahalliy madaniyatni targ‘ib qilish."],
+["Higher prices","narxlarning oshishi."],
+["Environmental problems","atrof-muhit muammolari."],
+["Well-managed tourism","to‘g‘ri boshqarilgan turizm."]
+],
+
+phrases:[
+"Tourism can affect local communities ...",
+"In both positive and negative ways ...",
+"On the positive side, it brings ...",
+"It can also promote ...",
+"However, there are some negative ...",
+"For example, it can lead to ...",
+"Therefore, I think tourism is ..."
+]
+
+},
+
+{
+id:4,
+
+title:"Why is tourism important for a country?",
+
+task:"Nega turizm bir mamlakat uchun muhim?",
+
+answer:`I think tourism is very important for a country for several reasons. First of all, it brings a lot of money to the national economy, which can create more jobs and support local businesses. Secondly, it helps to promote the country's culture, history and natural beauty around the world. It can also encourage the development of infrastructure, such as airports, roads and hotels, which is useful not only for tourists but also for local people. Overall, tourism can make a country more developed, well-known and attractive.`,
+
+translation:`Menimcha, turizm bir mamlakat uchun bir necha sabablarga ko‘ra juda muhim. Birinchidan, u milliy iqtisodiyotga katta miqdorda daromad keltiradi, bu esa ko‘proq ish o‘rinlari yaratishga va mahalliy bizneslarni qo‘llab-quvvatlashga yordam beradi. Ikkinchidan, u mamlakatning madaniyati, tarixi va tabiiy go‘zalligini butun dunyoga tanitadi. Shuningdek, u aeroportlar, yo‘llar va mehmonxonalar kabi infratuzilmani rivojlantirishni rag‘batlantiradi, bu nafaqat turistlar, balki mahalliy aholi uchun ham foydalidir. Umuman olganda, turizm mamlakatni yanada rivojlangan, taniqli va jozibador qiladi.`,
+
+ideas:[
+["Brings money","daromad keltiradi."],
+["Creates jobs","ish o‘rinlari yaratadi."],
+["Supports local businesses","mahalliy bizneslarni qo‘llab-quvvatlaydi."],
+["Promotes culture and history","madaniyat va tarixni targ‘ib qiladi."],
+["Develops infrastructure","infratuzilmani rivojlantiradi."],
+["Makes the country more attractive","mamlakatni yanada jozibador qiladi."]
+],
+
+phrases:[
+"I think tourism is very important ...",
+"First of all, it brings a lot of ...",
+"It can create more jobs and ...",
+"Secondly, it helps to promote ...",
+"It can also encourage the development ...",
+"Overall, tourism can make a country ..."
+]
+
+},
+
+{
+id:5,
+
+title:"Will people travel more in the future?",
+
+task:"Kelajakda odamlar yanada ko‘proq sayohat qilishadimi?",
+
+answer:`Yes, I think people will travel more in the future. There are several reasons for this. First, people's incomes are likely to increase, so more people will be able to afford trips abroad. Second, transportation is becoming faster and more convenient, with more direct flights and lower prices. In addition, people are now more interested in exploring new cultures and having unique experiences. However, it also depends on factors such as the global economy and health situations. Overall, I believe that international travel will continue to grow in the future.`,
+
+translation:`Ha, menimcha, kelajakda odamlar yanada ko‘proq sayohat qilishadi. Buning bir necha sabablari bor. Birinchidan, odamlarning daromadlari oshishi ehtimoli bor, shuning uchun ko‘proq odamlar chet elga sayohat qilishni o‘zlari uchun qila oladi. Ikkinchidan, transport yanada tez va qulay bo‘lib bormoqda, ko‘proq to‘g‘ridan-to‘g‘ri reyslar ochilmoqda va narxlar ham arzonlashmoqda. Bundan tashqari, odamlar yangi madaniyatlarni kashf etishga va o‘ziga xos tajribalar orttirishga qiziqishmoqda. Biroq, bu global iqtisodiyot va sog‘liq bilan bog‘liq vaziyatlar kabi omillarga ham bog‘liq. Umuman olganda, men kelajakda xalqaro sayohatlar yanada ko‘payadi, deb o‘ylayman.`,
+
+ideas:[
+["Higher incomes","daromadlar oshishi."],
+["Better transportation","yanada tez va qulay transport."],
+["Lower prices","arzonroq narxlar."],
+["Explore new cultures","yangi madaniyatlarni kashf etish."],
+["Unique experiences","o‘ziga xos tajribalar."],
+["Travel will grow","sayohatlar yanada ko‘payadi."]
+],
+
+phrases:[
+"Yes, I think people will travel more ...",
+"There are several reasons for this ...",
+"First, people's incomes are likely to ...",
+"Second, transportation is becoming ...",
+"In addition, people are now more ...",
+"However, it also depends on ...",
+"Overall, I believe that international ..."
+]
+
+}
+
+];
+
+
+// =====================================
+// LOCAL STORAGE
+// =====================================
+
+const STORAGE_KEY = "part3-travel-completed";
+
+function getCompleted() {
+  return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+}
+
+
+// =====================================
+// STATISTICS
+// =====================================
+
+function updateStats() {
+
+  const done = getCompleted();
+
+  document.getElementById("completedCount").textContent = done.length;
+
+  document.getElementById("progressPercent").textContent =
+    Math.round(done.length / questions.length * 100) + "%";
+
+}
+
+
+// =====================================
+// SECTION COMPONENT
+// =====================================
+
+function section(title, icon, content, color) {
+
+  const bg = {
+    pink: "bg-pink-50",
+    indigo: "bg-indigo-50/60",
+    amber: "bg-amber-50"
+  };
+
+  const tc = {
+    pink: "text-pink-600",
+    indigo: "text-indigo-600",
+    amber: "text-amber-600"
+  };
+
+  return `
+
+    <div class="mt-5">
+
+      <button onclick="toggleSection(this)"
+        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+        <span class="flex items-center gap-2 ${tc[color]}">
+
+          <i data-lucide="${icon}" class="w-5 h-5"></i>
+
+          ${title}
+
+        </span>
+
+        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+      </button>
+
+      <div class="hidden mt-4 ${bg[color]} rounded-xl p-4">
+
+        ${content}
+
+      </div>
+
+    </div>
+
+  `;
+
+}
+
+
+// =====================================
+// RENDER QUESTIONS
+// =====================================
+
+function renderQuestions(data) {
+
+  const container = document.getElementById("questionsContainer");
+
+  container.innerHTML = "";
+
+  if (!data.length) {
+
+    container.innerHTML = `
+
+      <div class="bg-white border rounded-2xl p-10 text-center">
+
+        <h3 class="font-bold text-lg">Savol topilmadi</h3>
+
+        <p class="text-slate-400 text-sm mt-2">
+          Boshqa kalit so‘z bilan qidiring.
+        </p>
+
+      </div>
+
+    `;
+
+    lucide.createIcons();
+
+    return;
+
+  }
+
+  const completed = getCompleted();
+
+  data.forEach(q => {
+
+    const done = completed.includes(q.id);
+
+    const card = document.createElement("div");
+
+    card.className = "bg-white border rounded-2xl overflow-hidden";
+
+    card.innerHTML = `
+
+      <div class="p-5 sm:p-6">
+
+        <!-- QUESTION -->
+
+        <div class="flex items-start justify-between gap-3">
+
+          <div class="flex gap-3">
+
+            <div class="w-10 h-10 shrink-0 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center font-bold">
+
+              ${String(q.id).padStart(2, "0")}
+
+            </div>
+
+            <div>
+
+              <h3 class="font-bold text-lg sm:text-xl">
+
+                ${q.title}
+
+              </h3>
+
+              <p class="text-sm text-slate-400 mt-2">
+
+                ${q.task}
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <span class="text-green-600">
+
+            ${done ? '<i data-lucide="check-circle"></i>' : ""}
+
+          </span>
+
+        </div>
+
+
+        <!-- QUESTION TRANSLATION -->
+
+        ${section(
+          "Tarjimasi (Savol)",
+          "languages",
+          `<p class="font-medium">${q.task}</p>`,
+          "pink"
+        )}
+
+
+        <!-- SAMPLE ANSWER -->
+
+        <div class="mt-6">
+
+          <div class="flex items-center justify-between mb-3">
+
+            <h4 class="font-bold flex items-center gap-2">
+
+              <i data-lucide="message-square" class="text-indigo-600"></i>
+
+              Sample Answer
+
+            </h4>
+
+            <button
+              onclick="copyAnswer(this)"
+              data-copy="${encodeURIComponent(q.answer)}"
+              class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+
+              <i data-lucide="copy" class="w-4 h-4"></i>
+
+              Nusxalash
+
+            </button>
+
+          </div>
+
+          <div class="bg-slate-50 border rounded-xl p-5">
+
+            <p class="text-xs font-bold text-indigo-500 mb-3">
+              ≈ 25–30 SECONDS
+            </p>
+
+            <p class="text-sm sm:text-base leading-8">
+
+              ${q.answer}
+
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- ANSWER TRANSLATION -->
+
+        ${section(
+          "Javob tarjimasi",
+          "languages",
+          `<p class="text-sm sm:text-base leading-8 text-slate-700">${q.translation}</p>`,
+          "indigo"
+        )}
+
+
+        <!-- MAIN IDEAS -->
+
+        ${section(
+          "Asosiy g‘oyalar (Main Ideas)",
+          "target",
+
+          `
+
+            <div class="space-y-3">
+
+              ${q.ideas.map(p => `
+
+                <div class="p-3 border-b border-slate-200">
+
+                  <p class="font-semibold text-sm mb-1">
+
+                    <span class="bg-pink-100 text-pink-700 px-2 py-1 rounded-lg">
+
+                      ${p[0]}
+
+                    </span>
+
+                  </p>
+
+                  <p class="text-sm text-slate-600">
+
+                    → ${p[1]}
+
+                  </p>
+
+                </div>
+
+              `).join("")}
+
+            </div>
+
+          `,
+
+          "pink"
+        )}
+
+
+        <!-- USEFUL PHRASES -->
+
+        ${section(
+          "Foydali iboralar (Useful Phrases)",
+          "message-circle",
+
+          `
+
+            <div class="space-y-3">
+
+              ${q.phrases.map((p, i) => `
+
+                <div class="flex items-start gap-3 p-2 border-b border-slate-200">
+
+                  <span class="w-2 h-2 mt-2 rounded-full bg-purple-600 shrink-0"></span>
+
+                  <p class="text-sm sm:text-base font-semibold">
+
+                    ${p}
+
+                  </p>
+
+                </div>
+
+              `).join("")}
+
+            </div>
+
+          `,
+
+          "amber"
+        )}
+
+
+        <!-- COMPLETE BUTTON -->
+
+        <div class="mt-6 pt-5 border-t">
+
+          <button
+            onclick="toggleComplete(${q.id})"
+
+            class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+            ${done
+              ? "bg-green-50 text-green-600"
+              : "bg-indigo-600 text-white hover:bg-indigo-700"}">
+
+            <i data-lucide="${done ? "check-circle" : "check"}"></i>
+
+            ${done ? "O‘rganildi" : "O‘rganildi deb belgilash"}
+
+          </button>
+
+        </div>
+
+      </div>
+
+    `;
+
+    container.appendChild(card);
+
+  });
+
+  lucide.createIcons();
+
+}
+
+
+// =====================================
+// TOGGLE SECTION
+// =====================================
+
+function toggleSection(button) {
+
+  const content = button.nextElementSibling;
+
+  content.classList.toggle("hidden");
+
+  const icon = button.querySelector("i:last-child");
+
+  icon.setAttribute(
+    "data-lucide",
+    content.classList.contains("hidden")
+      ? "chevron-down"
+      : "chevron-up"
+  );
+
+  lucide.createIcons();
+
+}
+
+
+// =====================================
+// COMPLETE QUESTION
+// =====================================
+
+function toggleComplete(id) {
+
+  let done = getCompleted();
+
+  done = done.includes(id)
+    ? done.filter(x => x !== id)
+    : [...done, id];
+
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(done));
+
+  updateStats();
+
+  renderQuestions(filterQuestions());
+
+}
+
+
+// =====================================
+// SEARCH
+// =====================================
+
+function filterQuestions() {
+
+  const s = document.getElementById("searchInput")
+    .value.toLowerCase().trim();
+
+  return questions.filter(q =>
+
+    [
+
+      q.title,
+      q.task,
+      q.answer,
+      q.translation,
+      ...q.ideas.flat(),
+      ...q.phrases
+
+    ].join(" ").toLowerCase().includes(s)
+
+  );
+
+}
+
+document.getElementById("searchInput").addEventListener(
+  "input",
+  () => renderQuestions(filterQuestions())
+);
+
+
+// =====================================
+// COPY ANSWER
+// =====================================
+
+function copyAnswer(button) {
+
+  navigator.clipboard.writeText(
+    decodeURIComponent(button.dataset.copy)
+
+  ).then(() => {
+
+    const old = button.innerHTML;
+
+    button.innerHTML = "✓ Nusxalandi";
+
+    setTimeout(() => {
+
+      button.innerHTML = old;
+
+      lucide.createIcons();
+
+    }, 1500);
+
+  }).catch(() => {
+
+    alert("Nusxalash amalga oshmadi.");
+
+  });
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

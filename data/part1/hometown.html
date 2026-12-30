@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hometown | IELTS Speaking</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+<div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden md:flex fixed left-0 top-0 w-64 h-screen bg-white border-r flex-col p-6 z-40">
+
+        <a href="../../index.html" class="flex items-center gap-3 mb-12">
+
+            <div class="w-11 h-11 bg-indigo-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">
+                I
+            </div>
+
+            <div>
+                <h1 class="font-bold text-lg">IELTS Speaking</h1>
+                <p class="text-xs text-gray-400">O‘rganish platformasi</p>
+            </div>
+
+        </a>
+
+        <p class="text-xs font-bold text-gray-400 uppercase mb-4 px-3">
+            Asosiy menyu
+        </p>
+
+        <nav class="space-y-2">
+
+            <a href="../../index.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="house" class="w-5 h-5"></i>
+                Bosh sahifa
+            </a>
+
+            <a href="../../pages/part1.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl bg-indigo-50 text-indigo-600 font-semibold">
+                <i data-lucide="book-open" class="w-5 h-5"></i>
+                Speaking Part 1
+            </a>
+
+            <a href="../../pages/part2.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+                Speaking Part 2
+            </a>
+
+            <a href="../../pages/part3.html"
+               class="flex items-center gap-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-gray-100">
+                <i data-lucide="messages-square" class="w-5 h-5"></i>
+                Speaking Part 3
+            </a>
+
+        </nav>
+
+        <div class="mt-auto bg-indigo-50 rounded-2xl p-4">
+            <p class="font-bold text-sm text-indigo-900">
+                Har kuni mashq qiling!
+            </p>
+            <p class="text-xs text-indigo-600 mt-2">
+                Bilim olishda davom eting.
+            </p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="flex-1 md:ml-64 min-w-0 pb-24 md:pb-10">
+
+        <!-- HEADER -->
+        <header class="bg-white border-b px-5 md:px-10 py-5 sticky top-0 z-30">
+
+            <div class="max-w-5xl mx-auto flex items-center justify-between">
+
+                <div>
+                    <p class="text-xs text-gray-400">SPEAKING PART 1</p>
+                    <h2 class="text-xl font-bold mt-1">Hometown</h2>
+                </div>
+
+                <a href="../../pages/part1.html"
+                   class="flex items-center gap-2 text-indigo-600 text-sm font-semibold">
+
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Mavzularga qaytish</span>
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <div class="max-w-5xl mx-auto px-5 md:px-10 py-8">
+
+            <!-- TOPIC INFO -->
+            <section class="mb-8">
+
+                <div class="flex items-center gap-3 mb-4">
+
+                    <div class="w-12 h-12 bg-green-50 text-green-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+
+                    <div>
+                        <h1 class="text-2xl md:text-3xl font-bold">
+                            Hometown
+                        </h1>
+
+                        <p class="text-sm text-gray-400">
+                            Tug‘ilib o‘sgan shahringiz
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="text-sm text-gray-500 leading-relaxed">
+                    Ushbu mavzuda tug‘ilgan shahringiz, uning tabiati,
+                    odamlari, mashhur joylari va kelajakdagi yashash
+                    rejalaringiz haqida gapirishni o‘rganasiz.
+                </p>
+
+            </section>
+
+
+            <!-- PROGRESS -->
+            <section class="bg-white border rounded-2xl p-5 mb-8">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <div>
+                        <h3 class="font-bold">O‘rganish jarayoni</h3>
+                        <p class="text-xs text-gray-400 mt-1">
+                            Barcha savollarni o‘rganib chiqing.
+                        </p>
+                    </div>
+
+                    <span id="progress-text"
+                          class="font-bold text-indigo-600">
+                        0/5
+                    </span>
+
+                </div>
+
+                <div class="h-2 bg-gray-100 rounded-full overflow-hidden">
+
+                    <div id="progress-bar"
+                         class="h-full bg-indigo-600 rounded-full transition-all"
+                         style="width: 0%">
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUESTIONS -->
+            <div id="questions-container" class="space-y-8"></div>
+
+
+            <!-- NAVIGATION -->
+            <div class="flex justify-between items-center mt-10 gap-4">
+
+                <a href="work-study.html"
+                   class="flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-indigo-600">
+
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    Oldingi mavzu
+
+                </a>
+
+                <a href="home.html"
+                   class="flex items-center gap-2 bg-indigo-600 text-white px-5 py-3 rounded-xl text-sm font-semibold hover:bg-indigo-700">
+
+                    Keyingi mavzu
+
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- MOBILE NAVIGATION -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t z-50">
+
+    <div class="grid grid-cols-5 h-[70px] items-center">
+
+        <a href="../../index.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="house" class="w-5 h-5"></i>
+            <span class="text-[10px]">Bosh sahifa</span>
+        </a>
+
+        <a href="../../pages/part1.html"
+           class="flex flex-col items-center gap-1 text-indigo-600">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <span class="text-[10px] font-semibold">Part 1</span>
+        </a>
+
+        <a href="../../pages/part2.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="notebook-pen" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 2</span>
+        </a>
+
+        <a href="../../pages/part3.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="messages-square" class="w-5 h-5"></i>
+            <span class="text-[10px]">Part 3</span>
+        </a>
+
+        <a href="../../pages/profile.html"
+           class="flex flex-col items-center gap-1 text-gray-400">
+            <i data-lucide="user-round" class="w-5 h-5"></i>
+            <span class="text-[10px]">Profil</span>
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+const questions = [
+
+    {
+        question: "Where is your hometown?",
+        translation: "Sizning tug‘ilgan shahringiz qayerda?",
+
+        answer: "My hometown is in Andijan, Uzbekistan. It is a beautiful and peaceful city, with friendly people and a rich history.",
+
+        uzbek: "Mening tug‘ilgan shahrim O‘zbekistonning Andijon shahrida. U go‘zal va osoyishta shahar, mehmondo‘st odamlari va boy tarixiga ega.",
+
+        phrases: [
+            ["My hometown is in ...", "Mening tug‘ilgan shahrim ... da."],
+            ["It is a ... city.", "U ... shahar."],
+            ["Beautiful", "Go‘zal"],
+            ["Peaceful", "Osoyishta, tinch"],
+            ["Friendly people", "Mehmondo‘st odamlar"],
+            ["A rich history", "Boy tarix"]
+        ]
+    },
+
+    {
+        question: "Do you like your hometown?",
+        translation: "Siz o‘z tug‘ilgan shahringizni yoqtirasizmi?",
+
+        answer: "Yes, I really like my hometown. It is a comfortable and safe place to live. The people are kind, and the environment is clean and pleasant.",
+
+        uzbek: "Ha, men o‘z tug‘ilgan shahrimni juda yoqtiraman. U yashash uchun qulay va xavfsiz joy. Odamlari mehribon, atrof-muhiti esa toza va yoqimli.",
+
+        phrases: [
+            ["Yes, I really like ...", "Ha, men ... ni juda yoqtiraman."],
+            ["A comfortable place", "Qulay joy"],
+            ["A safe place", "Xavfsiz joy"],
+            ["To live", "Yashash uchun"],
+            ["The people are kind", "Odamlari mehribon"],
+            ["The environment is ...", "Atrof-muhiti ..."]
+        ]
+    },
+
+    {
+        question: "What is your hometown famous for?",
+        translation: "Sizning tug‘ilgan shahringiz nima bilan mashhur?",
+
+        answer: "My hometown is famous for its beautiful nature, tasty fruits, and historical places. Many people visit it to see its mountains and enjoy the fresh air.",
+
+        uzbek: "Mening tug‘ilgan shahrim o‘zining go‘zal tabiati, mazali mevalari va tarixiy joylari bilan mashhur. Ko‘plab odamlar uning tog‘larini ko‘rish va toza havodan bahramand bo‘lish uchun tashrif buyurishadi.",
+
+        phrases: [
+            ["My hometown is famous for ...", "Mening shahrim ... bilan mashhur."],
+            ["Beautiful nature", "Go‘zal tabiat"],
+            ["Tasty fruits", "Mazali mevalar"],
+            ["Historical places", "Tarixiy joylar"],
+            ["Many people visit it ...", "Ko‘plab odamlar unga tashrif buyurishadi."],
+            ["To see its mountains", "Uning tog‘larini ko‘rish uchun"],
+            ["To enjoy the fresh air", "Toza havodan bahramand bo‘lish uchun"]
+        ]
+    },
+
+    {
+        question: "Has your hometown changed?",
+        translation: "Sizning tug‘ilgan shahringiz o‘zgarganmi?",
+
+        answer: "Yes, it has changed a lot in recent years. There are now more modern buildings, better roads, and new parks. It has become more developed and comfortable to live in.",
+
+        uzbek: "Ha, u so‘nggi yillarda ancha o‘zgardi. Hozirda ko‘proq zamonaviy binolar, yaxshiroq yo‘llar va yangi bog‘lar bor. U yanada rivojlangan va yashash uchun qulayroq joyga aylandi.",
+
+        phrases: [
+            ["Yes, it has changed ...", "Ha, u ... ancha o‘zgardi."],
+            ["In recent years", "So‘nggi yillarda"],
+            ["More modern buildings", "Ko‘proq zamonaviy binolar"],
+            ["Better roads", "Yaxshiroq yo‘llar"],
+            ["New parks", "Yangi bog‘lar"],
+            ["It has become ...", "U ... ga aylandi."],
+            ["More developed", "Yanada rivojlangan"],
+            ["Comfortable to live in", "Yashash uchun qulayroq"]
+        ]
+    },
+
+    {
+        question: "Would you like to live there in the future?",
+        translation: "Kelajakda u yerda yashashni xohlaysizmi?",
+
+        answer: "Yes, I would like to live there in the future. It is my hometown, and I feel comfortable and happy there. It has a peaceful environment, good people, and it is close to my family.",
+
+        uzbek: "Ha, men kelajakda u yerda yashashni xohlayman. Chunki bu mening tug‘ilgan shahrim va u yerda o‘zimni qulay va baxtli his qilaman. U tinch muhitga, yaxshi odamlarga ega va oilamga yaqin.",
+
+        phrases: [
+            ["Yes, I would like to ...", "Ha, men ... ni xohlayman."],
+            ["In the future", "Kelajakda"],
+            ["It is my hometown", "Bu mening tug‘ilgan shahrim."],
+            ["I feel comfortable ...", "O‘zimni qulay ... his qilaman."],
+            ["A peaceful environment", "Tinch muhit"],
+            ["Good people", "Yaxshi odamlar"],
+            ["Close to my family", "Oilamga yaqin"]
+        ]
+    }
+
+];
+
+
+// SAVOLLARNI CHIQARISH
+
+const container = document.getElementById("questions-container");
+
+function renderQuestions() {
+
+    container.innerHTML = questions.map((item, index) => {
+
+        const id = `hometown-${index + 1}`;
+
+        return `
+
+        <section class="question-card bg-white border rounded-2xl p-5 md:p-7"
+                 data-id="${id}">
+
+            <!-- QUESTION -->
+            <div class="flex justify-between items-start gap-3 mb-6">
+
+                <div>
+
+                    <span class="text-xs font-bold text-indigo-600">
+                        SAVOL ${String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <h2 class="text-xl md:text-2xl font-bold mt-2">
+                        ${item.question}
+                    </h2>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        ${item.translation}
+                    </p>
+
+                </div>
+
+                <button onclick="toggleFavorite('${id}')"
+                        class="favorite-btn p-2 rounded-xl hover:bg-gray-100 text-gray-400">
+
+                    <i data-lucide="bookmark" class="w-5 h-5"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- ANSWER -->
+            <div class="mb-6">
+
+                <div class="flex items-center gap-2 mb-3">
+
+                    <span class="bg-indigo-100 text-indigo-700 text-sm font-bold px-3 py-1.5 rounded-lg">
+                        Answer
+                    </span>
+
+                    <span class="text-xs text-gray-400">
+                        Inglizcha javob
+                    </span>
+
+                </div>
+
+                <p class="text-gray-800 leading-8 text-base md:text-lg">
+                    ${item.answer}
+                </p>
+
+            </div>
+
+
+            <!-- TRANSLATION -->
+            <div class="bg-pink-50 rounded-xl p-4 mb-6">
+
+                <span class="text-pink-600 text-sm font-bold">
+                    Tarjimasi
+                </span>
+
+                <p class="text-gray-700 leading-7 mt-2">
+                    ${item.uzbek}
+                </p>
+
+            </div>
+
+
+            <!-- USEFUL PHRASES -->
+            <div class="border border-indigo-100 rounded-xl p-4 md:p-5">
+
+                <h3 class="font-bold text-indigo-700 mb-4">
+                    Foydali iboralar
+                </h3>
+
+                <div class="space-y-3">
+
+                    ${item.phrases.map(phrase => `
+
+                        <div class="grid grid-cols-2 gap-3 text-sm">
+
+                            <span class="font-medium">
+                                ${phrase[0]}
+                            </span>
+
+                            <span class="text-gray-500">
+                                ${phrase[1]}
+                            </span>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- LEARNED -->
+            <button onclick="markLearned('${id}')"
+                    class="learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
+
+                O‘rganildi
+
+            </button>
+
+        </section>
+
+        `;
+
+    }).join("");
+
+    lucide.createIcons();
+
+    updateButtons();
+    updateFavorites();
+
+}
+
+
+// LOCAL STORAGE
+
+function getLearned() {
+
+    return JSON.parse(
+        localStorage.getItem("ieltsLearned") || "[]"
+    );
+
+}
+
+function getFavorites() {
+
+    return JSON.parse(
+        localStorage.getItem("ieltsFavorites") || "[]"
+    );
+
+}
+
+
+// O‘RGANILDI
+
+function markLearned(id) {
+
+    let learned = getLearned();
+
+    if (learned.includes(id)) {
+
+        learned = learned.filter(item => item !== id);
+
+    } else {
+
+        learned.push(id);
+
+    }
+
+    localStorage.setItem(
+        "ieltsLearned",
+        JSON.stringify(learned)
+    );
+
+    updateButtons();
+
+}
+
+
+// PROGRESS
+
+function updateProgress() {
+
+    const learned = getLearned();
+
+    const count = questions.filter((item, index) =>
+        learned.includes(`hometown-${index + 1}`)
+    ).length;
+
+    document.getElementById("progress-text").textContent =
+        `${count}/5`;
+
+    document.getElementById("progress-bar").style.width =
+        `${count / 5 * 100}%`;
+
+}
+
+
+// BUTTONS
+
+function updateButtons() {
+
+    const learned = getLearned();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+
+        const button = card.querySelector(".learn-btn");
+
+        const active = learned.includes(id);
+
+        button.className = active
+            ? "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700 transition"
+            : "learn-btn mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition";
+
+        button.innerHTML = active
+            ? '<i data-lucide="check-check" class="w-5 h-5"></i> O‘rganildi'
+            : '<i data-lucide="check-circle" class="w-5 h-5"></i> O‘rganildi';
+
+    });
+
+    updateProgress();
+
+    lucide.createIcons();
+
+}
+
+
+// FAVORITES
+
+function toggleFavorite(id) {
+
+    let favorites = getFavorites();
+
+    if (favorites.includes(id)) {
+
+        favorites = favorites.filter(item => item !== id);
+
+    } else {
+
+        favorites.push(id);
+
+    }
+
+    localStorage.setItem(
+        "ieltsFavorites",
+        JSON.stringify(favorites)
+    );
+
+    updateFavorites();
+
+}
+
+
+function updateFavorites() {
+
+    const favorites = getFavorites();
+
+    document.querySelectorAll(".question-card").forEach(card => {
+
+        const id = card.dataset.id;
+
+        const button = card.querySelector(".favorite-btn");
+
+        const active = favorites.includes(id);
+
+        button.classList.toggle("text-indigo-600", active);
+
+        button.classList.toggle("text-gray-400", !active);
+
+        button.innerHTML = active
+            ? '<i data-lucide="bookmark-check" class="w-5 h-5"></i>'
+            : '<i data-lucide="bookmark" class="w-5 h-5"></i>';
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+// START
+
+renderQuestions();
+
+</script>
+
+</body>
+</html>

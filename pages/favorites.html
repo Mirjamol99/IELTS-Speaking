@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Favorites | IELTS Platform</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- HEADER -->
+    <header class="bg-white border-b sticky top-0 z-50">
+
+        <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+
+            <a href="../index.html" class="flex items-center gap-3">
+
+                <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+
+                <div>
+                    <h1 class="font-bold text-lg">IELTS Platform</h1>
+                    <p class="text-xs text-slate-400">My Learning Space</p>
+                </div>
+
+            </a>
+
+            <a href="profile.html"
+               class="flex items-center gap-2 text-sm font-semibold text-slate-500 hover:text-indigo-600">
+
+                <i data-lucide="user-round" class="w-4 h-4"></i>
+                My Profile
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+        <!-- TITLE -->
+
+        <div class="mb-8">
+
+            <div class="flex items-center gap-2 text-indigo-600 mb-3">
+
+                <i data-lucide="heart" class="w-5 h-5"></i>
+
+                <span class="font-semibold text-sm">MY COLLECTION</span>
+
+            </div>
+
+            <h2 class="text-3xl font-bold">My Favorites</h2>
+
+            <p class="text-slate-400 mt-2">
+                Saqlangan IELTS savollaringiz va javoblaringiz.
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+            <div class="bg-white border rounded-2xl p-5">
+
+                <div class="w-10 h-10 rounded-xl bg-red-50 text-red-500 flex items-center justify-center mb-4">
+                    <i data-lucide="heart"></i>
+                </div>
+
+                <p class="text-sm text-slate-400">Total Favorites</p>
+
+                <h3 id="totalFavorites" class="text-2xl font-bold mt-1">0</h3>
+
+            </div>
+
+
+            <div class="bg-white border rounded-2xl p-5">
+
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
+                    <i data-lucide="book-open"></i>
+                </div>
+
+                <p class="text-sm text-slate-400">Part 1</p>
+
+                <h3 id="part1Count" class="text-2xl font-bold mt-1">0</h3>
+
+            </div>
+
+
+            <div class="bg-white border rounded-2xl p-5 col-span-2 sm:col-span-1">
+
+                <div class="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mb-4">
+                    <i data-lucide="mic"></i>
+                </div>
+
+                <p class="text-sm text-slate-400">Part 2 & Part 3</p>
+
+                <h3 id="otherCount" class="text-2xl font-bold mt-1">0</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="bg-white border rounded-2xl p-5 mb-6">
+
+            <div class="relative">
+
+                <i data-lucide="search"
+                   class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Savollarni qidirish..."
+                    class="w-full bg-slate-50 border border-slate-200 rounded-xl pl-12 pr-4 py-3 outline-none focus:border-indigo-500"
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="flex flex-wrap gap-3 mb-6">
+
+            <button data-filter="all"
+                class="filter-btn bg-indigo-600 text-white px-5 py-2.5 rounded-xl text-sm font-semibold">
+
+                All Questions
+
+            </button>
+
+            <button data-filter="part1"
+                class="filter-btn bg-white border px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-indigo-50">
+
+                Part 1
+
+            </button>
+
+            <button data-filter="part2"
+                class="filter-btn bg-white border px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-indigo-50">
+
+                Part 2
+
+            </button>
+
+            <button data-filter="part3"
+                class="filter-btn bg-white border px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-indigo-50">
+
+                Part 3
+
+            </button>
+
+        </div>
+
+
+        <!-- FAVORITES LIST -->
+
+        <div id="favoritesList" class="grid md:grid-cols-2 gap-5">
+
+        </div>
+
+
+        <!-- EMPTY STATE -->
+
+        <div id="emptyState"
+             class="hidden bg-white border rounded-2xl py-16 px-5 text-center">
+
+            <div class="w-16 h-16 rounded-2xl bg-red-50 text-red-400 flex items-center justify-center mx-auto mb-5">
+
+                <i data-lucide="heart-off" class="w-8 h-8"></i>
+
+            </div>
+
+            <h3 class="text-xl font-bold mb-2">
+                No Favorites Yet
+            </h3>
+
+            <p class="text-slate-400 text-sm mb-6">
+                Hozircha sevimli savollaringiz yo'q.
+                IELTS darslariga o'tib, savollarni saqlang.
+            </p>
+
+            <a href="part1.html"
+               class="inline-flex items-center gap-2 bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-indigo-700">
+
+                Explore Questions
+
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+            </a>
+
+        </div>
+
+
+        <!-- NO SEARCH RESULTS -->
+
+        <div id="noResults"
+             class="hidden text-center py-12">
+
+            <i data-lucide="search-x"
+               class="w-12 h-12 text-slate-300 mx-auto mb-4"></i>
+
+            <h3 class="font-bold text-lg">No results found</h3>
+
+            <p class="text-slate-400 text-sm mt-2">
+                Boshqa kalit so'z bilan qidirib ko'ring.
+            </p>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="border-t bg-white mt-12">
+
+        <div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+
+            IELTS Platform — Keep Learning, Keep Growing.
+
+        </div>
+
+    </footer>
+
+
+    <script>
+
+        // =====================================
+        // FAVORITES STORAGE
+        // =====================================
+
+        const STORAGE_KEY = "ielts_favorites";
+
+        let currentFilter = "all";
+
+
+        function getFavorites() {
+
+            try {
+
+                const data = JSON.parse(
+                    localStorage.getItem(STORAGE_KEY) || "[]"
+                );
+
+                return Array.isArray(data) ? data : [];
+
+            } catch {
+
+                return [];
+
+            }
+
+        }
+
+
+        function saveFavorites(data) {
+
+            localStorage.setItem(
+                STORAGE_KEY,
+                JSON.stringify(data)
+            );
+
+        }
+
+
+        // =====================================
+        // STATISTICS
+        // =====================================
+
+        function updateStatistics() {
+
+            const favorites = getFavorites();
+
+            document.getElementById("totalFavorites").textContent =
+                favorites.length;
+
+            document.getElementById("part1Count").textContent =
+                favorites.filter(q => q.part === "part1").length;
+
+            document.getElementById("otherCount").textContent =
+                favorites.filter(q =>
+                    q.part === "part2" || q.part === "part3"
+                ).length;
+
+        }
+
+
+        // =====================================
+        // RENDER FAVORITES
+        // =====================================
+
+        function renderFavorites() {
+
+            const favorites = getFavorites();
+
+            const list = document.getElementById("favoritesList");
+
+            const emptyState = document.getElementById("emptyState");
+
+            const noResults = document.getElementById("noResults");
+
+            const search =
+                document.getElementById("searchInput")
+                .value
+                .toLowerCase()
+                .trim();
+
+
+            list.innerHTML = "";
+
+            updateStatistics();
+
+
+            if (favorites.length === 0) {
+
+                emptyState.classList.remove("hidden");
+
+                noResults.classList.add("hidden");
+
+                list.classList.add("hidden");
+
+                return;
+
+            }
+
+
+            emptyState.classList.add("hidden");
+
+            list.classList.remove("hidden");
+
+
+            const filtered = favorites.filter(item => {
+
+                const matchesFilter =
+                    currentFilter === "all" ||
+                    item.part === currentFilter;
+
+                const matchesSearch =
+                    (item.question || "").toLowerCase().includes(search) ||
+                    (item.answer || "").toLowerCase().includes(search) ||
+                    (item.topic || "").toLowerCase().includes(search);
+
+                return matchesFilter && matchesSearch;
+
+            });
+
+
+            if (filtered.length === 0) {
+
+                list.classList.add("hidden");
+
+                noResults.classList.remove("hidden");
+
+                return;
+
+            }
+
+
+            noResults.classList.add("hidden");
+
+
+            filtered.forEach(item => {
+
+                const card = document.createElement("div");
+
+                card.className =
+                    "bg-white border rounded-2xl p-5 hover:shadow-md transition";
+
+
+                const partName = {
+
+                    part1: "Speaking Part 1",
+
+                    part2: "Speaking Part 2",
+
+                    part3: "Speaking Part 3"
+
+                }[item.part] || "IELTS Speaking";
+
+
+                const question = item.question || "No question";
+
+                const answer = item.answer || "No answer available";
+
+                const topic = item.topic || "General";
+
+
+                card.innerHTML = `
+
+                    <div class="flex justify-between items-center mb-4">
+
+                        <span class="text-xs font-bold px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-600">
+
+                            ${escapeHTML(partName)}
+
+                        </span>
+
+                        <button
+                            class="remove-btn text-red-400 hover:text-red-600 p-2"
+                            title="Remove favorite"
+                        >
+
+                            <i data-lucide="heart" class="w-5 h-5 fill-current"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <p class="text-xs font-semibold text-purple-600 mb-2">
+
+                        ${escapeHTML(topic)}
+
+                    </p>
+
+
+                    <h3 class="font-bold text-lg leading-relaxed mb-4">
+
+                        ${escapeHTML(question)}
+
+                    </h3>
+
+
+                    <div class="bg-slate-50 rounded-xl p-4 mb-4">
+
+                        <p class="text-xs font-bold text-slate-400 mb-2">
+
+                            SAMPLE ANSWER
+
+                        </p>
+
+                        <p class="text-sm text-slate-600 leading-relaxed">
+
+                            ${escapeHTML(answer)}
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between">
+
+                        <span class="text-xs text-slate-400">
+
+                            Saved Question
+
+                        </span>
+
+                        <button class="remove-btn text-sm text-red-500 font-semibold hover:text-red-700">
+
+                            Remove
+
+                        </button>
+
+                    </div>
+
+                `;
+
+
+                card.querySelectorAll(".remove-btn").forEach(button => {
+
+                    button.addEventListener("click", () => {
+
+                        removeFavorite(item.id);
+
+                    });
+
+                });
+
+
+                list.appendChild(card);
+
+            });
+
+
+            lucide.createIcons();
+
+        }
+
+
+        // =====================================
+        // REMOVE FAVORITE
+        // =====================================
+
+        function removeFavorite(id) {
+
+            const favorites = getFavorites();
+
+            const updated = favorites.filter(item =>
+                String(item.id) !== String(id)
+            );
+
+            saveFavorites(updated);
+
+            renderFavorites();
+
+        }
+
+
+        // =====================================
+        // SEARCH
+        // =====================================
+
+        document.getElementById("searchInput")
+            .addEventListener("input", renderFavorites);
+
+
+        // =====================================
+        // FILTER
+        // =====================================
+
+        document.querySelectorAll(".filter-btn")
+            .forEach(button => {
+
+                button.addEventListener("click", () => {
+
+                    currentFilter = button.dataset.filter;
+
+
+                    document.querySelectorAll(".filter-btn")
+                        .forEach(btn => {
+
+                            btn.classList.remove(
+                                "bg-indigo-600",
+                                "text-white"
+                            );
+
+                            btn.classList.add("bg-white");
+
+                        });
+
+
+                    button.classList.remove("bg-white");
+
+                    button.classList.add(
+                        "bg-indigo-600",
+                        "text-white"
+                    );
+
+
+                    renderFavorites();
+
+                });
+
+            });
+
+
+        // =====================================
+        // HTML SECURITY
+        // =====================================
+
+        function escapeHTML(value) {
+
+            return String(value).replace(/[&<>"']/g, char => ({
+
+                "&": "&amp;",
+
+                "<": "&lt;",
+
+                ">": "&gt;",
+
+                '"': "&quot;",
+
+                "'": "&#039;"
+
+            })[char]);
+
+        }
+
+
+        // =====================================
+        // INITIALIZE
+        // =====================================
+
+        renderFavorites();
+
+    </script>
+
+</body>
+
+</html>

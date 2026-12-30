@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cities and Countryside | IELTS Part 3</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-white border-b sticky top-0 z-40">
+  <div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+
+    <a href="../../pages/part3.html"
+       class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+      <i data-lucide="arrow-left"></i>
+    </a>
+
+    <div>
+      <p class="text-xs text-slate-400 font-semibold">IELTS SPEAKING</p>
+      <h1 class="text-xl font-bold">Cities and Countryside</h1>
+    </div>
+
+  </div>
+</header>
+
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+  <!-- TITLE -->
+
+  <div class="mb-8">
+
+    <div class="flex items-center gap-3">
+
+      <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center">
+        <i data-lucide="building-2" class="w-6 h-6"></i>
+      </div>
+
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold">
+          Cities and Countryside
+        </h2>
+
+        <p class="text-sm text-slate-400">
+          Shahar va qishloq — IELTS Speaking Part 3
+        </p>
+      </div>
+
+    </div>
+
+    <p class="text-slate-500 mt-3">
+      Shahar hayoti, qishloq hayoti, ularning afzalliklari
+      va muammolari haqida 5 ta savol.
+    </p>
+
+  </div>
+
+
+  <!-- STATISTICS -->
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+    <div class="bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">Jami savollar</p>
+      <h3 class="text-3xl font-bold">5</h3>
+    </div>
+
+    <div class="bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">O‘rganilgan</p>
+      <h3 id="completedCount" class="text-3xl font-bold text-green-600">0</h3>
+    </div>
+
+    <div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+      <p class="text-sm text-slate-400 mb-3">Jarayon</p>
+      <h3 id="progressPercent" class="text-3xl font-bold text-indigo-600">0%</h3>
+    </div>
+
+  </div>
+
+
+  <!-- SEARCH -->
+
+  <div class="relative mb-8">
+
+    <i data-lucide="search"
+       class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+
+    <input
+      id="searchInput"
+      type="text"
+      placeholder="Savollarni qidirish..."
+      class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500"
+    >
+
+  </div>
+
+
+  <h3 class="text-xl font-bold mb-2">Barcha savollar</h3>
+
+  <p class="text-sm text-slate-400 mb-5">
+    Savolni tanlang va javobni o‘rganing.
+  </p>
+
+
+  <!-- QUESTIONS -->
+
+  <div id="questionsContainer" class="space-y-5"></div>
+
+</main>
+
+
+<footer class="bg-white border-t mt-12">
+  <div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+    IELTS Speaking Preparation
+  </div>
+</footer>
+
+
+<script>
+
+// =====================================
+// QUESTIONS DATA
+// =====================================
+
+const questions = [
+
+{
+id:1,
+
+title:"Why do people move to big cities?",
+
+task:"Nega odamlar yirik shaharlarga ko‘chib o‘tishadi?",
+
+answer:`People move to big cities for several reasons. First, cities offer more job opportunities, so it is easier to find a good job and build a career. Second, they usually have better education and healthcare, such as well-equipped schools and modern hospitals. In addition, big cities provide a more convenient lifestyle, with good transportation, shopping centers and various entertainment options. Many people also move to meet new people and experience a more dynamic and modern life. However, big cities can also be crowded and expensive.`,
+
+translation:`Odamlar yirik shaharlarga bir nechta sabablarga ko‘ra ko‘chib o‘tishadi. Birinchidan, shaharlarda ko‘proq ish imkoniyatlari mavjud, shuning uchun yaxshi ish topish va karyera qurish osonroq. Ikkinchidan, u yerda odatda ta'lim va sog‘liqni saqlash imkoniyatlari yaxshiroq bo‘ladi, masalan, yaxshi jihozlangan maktablar va zamonaviy shifoxonalar. Bundan tashqari, yirik shaharlar qulayroq turmush tarzini ta'minlaydi, ya'ni yaxshi transport, savdo markazlari va turli o‘yin-kulgi imkoniyatlari mavjud. Ko‘plab odamlar yangi odamlar bilan tanishish va yanada jonli, zamonaviy hayotni his qilish uchun ham ko‘chib o‘tishadi. Biroq, yirik shaharlarda tirbandlik va hayot narxi yuqori bo‘lishi mumkin.`,
+
+ideas:[
+["Job opportunities","ko‘proq ish imkoniyatlari."],
+["Better education","yaxshiroq ta'lim."],
+["Better healthcare","yaxshi tibbiy xizmat."],
+["Convenient lifestyle","qulay turmush tarzi."],
+["Meet new people","yangi odamlar bilan tanishish."],
+["Disadvantages","kamchiliklar (tirbandlik, qimmat hayot)."]
+],
+
+phrases:[
+"People move to big cities for ...",
+"First, cities offer more ...",
+"Second, they usually have better ...",
+"In addition, big cities provide ...",
+"Many people also move to ...",
+"However, big cities can also be ..."
+]
+
+},
+
+{
+id:2,
+
+title:"What are the advantages of living in a city?",
+
+task:"Shaharda yashashning qanday afzalliklari bor?",
+
+answer:`I think there are several advantages of living in a city. First, cities offer more job opportunities, so people can earn a better income and develop their careers. Second, there are better education and healthcare services, such as good schools, universities and modern hospitals. In addition, city life is more convenient because of well-developed transportation, shopping centers and various entertainment options, like cinemas, parks and sports facilities. Cities also give people a chance to meet new people and experience a more diverse and dynamic lifestyle overall.`,
+
+translation:`Menimcha, shaharda yashashning bir nechta afzalliklari bor. Birinchidan, shaharlarda ko‘proq ish imkoniyatlari mavjud, shuning uchun odamlar yaxshiroq daromad topishi va karyerasini rivojlantirishi mumkin. Ikkinchidan, ta'lim va sog‘liqni saqlash xizmatlari yaxshiroq bo‘ladi, masalan, yaxshi maktablar, universitetlar va zamonaviy shifoxonalar. Bundan tashqari, shahar hayoti yanada qulay, chunki transport tizimi rivojlangan, savdo markazlari va kino, parklar hamda sport inshootlari kabi turli o‘yin-kulgi imkoniyatlari mavjud. Shaharlar, shuningdek, yangi odamlar bilan tanishish va yanada xilma-xil hamda jonli turmush tarzini his qilish imkonini beradi.`,
+
+ideas:[
+["More job opportunities","ko‘proq ish imkoniyatlari."],
+["Better education","yaxshiroq ta'lim (maktablar, universitetlar)."],
+["Better healthcare","yaxshi tibbiy xizmat (zamonaviy shifoxonalar)."],
+["Convenient transportation","qulay transport tizimi."],
+["Entertainment options","o‘yin-kulgi imkoniyatlari (kino, park, sport)."],
+["Diverse lifestyle","xilma-xil va jonli turmush tarzi."]
+],
+
+phrases:[
+"There are several advantages of ...",
+"First, cities offer more ...",
+"Second, there are better ...",
+"In addition, city life is more ...",
+"Cities also give people a chance to ...",
+"Overall, I think living in a city ..."
+]
+
+},
+
+{
+id:3,
+
+title:"Is living in the countryside better than living in a city?",
+
+task:"Qishloqda yashash shaharda yashashdan yaxshiroqmi?",
+
+answer:`I think it depends on a person's lifestyle and preferences. Living in the countryside has some clear advantages, such as a cleaner environment, less noise, and a more peaceful and healthy life. People can also enjoy closer contact with nature and a slower pace of life, which can reduce stress. However, city life also has important benefits, like more job opportunities, better education and healthcare, and more entertainment options. So, I wouldn't say the countryside is always better. It is a good choice for people who value peace and nature, while cities are better for those who prefer a more active and convenient lifestyle.`,
+
+translation:`Menimcha, bu odamning turmush tarzi va afzalliklariga bog‘liq. Qishloqda yashashning aniq afzalliklari bor, masalan, toza muhit, kamroq shovqin va yanada tinch hamda sog‘lom hayot. Odamlar, shuningdek, tabiat bilan yaqin bo‘lishi va hayotning sekinroq sur'atidan zavqlanishi mumkin, bu esa stressni kamaytiradi. Biroq, shaharlarda yashash ham muhim imkoniyatlarga ega, masalan, ko‘proq ish o‘rinlari, yaxshiroq ta'lim va sog‘liqni saqlash xizmatlari hamda turli o‘yin-kulgi imkoniyatlari. Shuning uchun, men qishloqda yashash har doim ham yaxshiroq, deb aytmagan bo‘lardim. U tinchlik va tabiatni qadrlaydigan odamlar uchun yaxshi tanlov, shahar esa yanada faol va qulay turmush tarzini afzal ko‘radiganlar uchun mosroq.`,
+
+ideas:[
+["It depends on lifestyle","turmush tarzi va afzalliklarga bog‘liq."],
+["Cleaner environment","toza muhit."],
+["Less noise","kamroq shovqin."],
+["Peaceful and healthy life","tinch va sog‘lom hayot."],
+["More job opportunities","ko‘proq ish imkoniyatlari."],
+["Better education and healthcare","yaxshiroq ta'lim va tibbiy xizmat."],
+["A good choice for different people","har xil odamlar uchun mos tanlov."]
+],
+
+phrases:[
+"I think it depends on ...",
+"Living in the countryside has ...",
+"People can also enjoy ...",
+"However, city life also has ...",
+"So, I wouldn't say ...",
+"It is a good choice for ...",
+"While cities are better for ..."
+]
+
+},
+
+{
+id:4,
+
+title:"What problems do large cities face?",
+
+task:"Yirik shaharlar qanday muammolarga duch keladi?",
+
+answer:`Large cities face several problems. First, traffic congestion is a major issue, which wastes time and causes stress. Second, air pollution can be serious because of the high number of vehicles and factories. Third, the cost of living is often very high, including housing, food and other daily expenses. In addition, cities can be overcrowded, which makes life less comfortable. There can also be problems like noise, crime and lack of green spaces. Overall, these challenges can affect people's health and quality of life.`,
+
+translation:`Yirik shaharlar bir nechta muammolarga duch keladi. Birinchidan, tirbandlik katta muammo hisoblanadi, bu vaqtni behuda sarflashga va stressga sabab bo‘ladi. Ikkinchidan, havo ifloslanishi jiddiy bo‘lishi mumkin, chunki transport vositalari va zavodlar soni juda ko‘p. Uchinchidan, yashash narxi ko‘pincha juda yuqori bo‘ladi, jumladan uy-joy, oziq-ovqat va boshqa kundalik xarajatlar. Bundan tashqari, shaharlar haddan tashqari gavjum bo‘lishi mumkin, bu esa hayotni kamroq qulay qiladi. Shovqin, jinoyatchilik va yashil hududlarning yetishmasligi kabi muammolar ham mavjud. Umuman olganda, bu muammolar odamlarning sog‘lig‘i va hayot sifatiga ta'sir qilishi mumkin.`,
+
+ideas:[
+["Traffic congestion","tirbandlik."],
+["Air pollution","havo ifloslanishi."],
+["High cost of living","yashash narxining yuqoriligi."],
+["Overcrowded cities","haddan tashqari gavjumlik."],
+["Noise","shovqin."],
+["Crime","jinoyatchilik."],
+["Lack of green spaces","yashil hududlarning yetishmasligi."]
+],
+
+phrases:[
+"Large cities face several problems ...",
+"First, traffic congestion is ...",
+"Second, air pollution can be ...",
+"Third, the cost of living is ...",
+"In addition, cities can be ...",
+"There can also be problems like ...",
+"Overall, these challenges can ..."
+]
+
+},
+
+{
+id:5,
+
+title:"How can cities become better places to live?",
+
+task:"Shaharlar qanday qilib yaxshiroq yashash joyiga aylanishi mumkin?",
+
+answer:`I think cities can become better places to live in many ways. First, cities should have better public transport, such as metro, buses and bike lanes. This helps people travel easily and reduces traffic. Second, governments can improve environmental conditions by planting more trees, reducing pollution and creating more green spaces. Third, affordable housing is important, because high rent is a big problem in many cities. Finally, cities should provide more job opportunities, education and good healthcare. If these things are done, cities will be healthier, safer and happier places.`,
+
+translation:`Menimcha, shaharlar bir necha yo‘l bilan yaxshiroq yashash joyiga aylanishi mumkin. Birinchidan, shaharlarda metro, avtobus va velosiped yo‘laklari kabi yaxshiroq jamoat transporti bo‘lishi kerak. Bu odamlarning oson harakatlanishiga yordam beradi va tirbandlikni kamaytiradi. Ikkinchidan, hukumatlar atrof-muhitni yaxshilashi kerak: ko‘proq daraxt ekish, ifloslanishni kamaytirish va yashil hududlar yaratish. Uchinchidan, uy-joy narxi arzon bo‘lishi muhim, chunki shaharlarda ijara narxining qimmatligi katta muammo hisoblanadi. Nihoyat, shaharlar ko‘proq ish o‘rinlari, ta'lim va sifatli sog‘liqni saqlash xizmatlarini ta'minlashi kerak. Agar bular amalga oshirilsa, shaharlar sog‘lom, xavfsiz va baxtli joylarga aylanadi.`,
+
+ideas:[
+["Better transport","yaxshiroq transport tizimi."],
+["More green spaces","ko‘proq yashil hududlar."],
+["Affordable housing","arzon uy-joy."],
+["More jobs","ko‘proq ish o‘rinlari."],
+["Good healthcare","sifatli sog‘liqni saqlash."],
+["Safer streets","xavfsiz ko‘chalar."]
+],
+
+phrases:[
+"I think cities can be better ...",
+"First of all, ...",
+"Another important thing is ...",
+"In addition, ...",
+"Moreover, ...",
+"To sum up, ...",
+"Overall, I believe ..."
+]
+
+}
+
+];
+
+
+// =====================================
+// LOCAL STORAGE
+// =====================================
+
+const STORAGE_KEY = "part3-cities-completed";
+
+function getCompleted() {
+  return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+}
+
+
+// =====================================
+// STATISTICS
+// =====================================
+
+function updateStats() {
+
+  const done = getCompleted();
+
+  document.getElementById("completedCount").textContent = done.length;
+
+  document.getElementById("progressPercent").textContent =
+    Math.round(done.length / questions.length * 100) + "%";
+
+}
+
+
+// =====================================
+// SECTION COMPONENT
+// =====================================
+
+function section(title, icon, content, color) {
+
+  const bg = {
+    pink: "bg-pink-50",
+    indigo: "bg-indigo-50/60",
+    amber: "bg-amber-50"
+  };
+
+  const tc = {
+    pink: "text-pink-600",
+    indigo: "text-indigo-600",
+    amber: "text-amber-600"
+  };
+
+  return `
+
+    <div class="mt-5">
+
+      <button onclick="toggleSection(this)"
+        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+        <span class="flex items-center gap-2 ${tc[color]}">
+
+          <i data-lucide="${icon}" class="w-5 h-5"></i>
+
+          ${title}
+
+        </span>
+
+        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+      </button>
+
+      <div class="hidden mt-4 ${bg[color]} rounded-xl p-4">
+
+        ${content}
+
+      </div>
+
+    </div>
+
+  `;
+
+}
+
+
+// =====================================
+// RENDER QUESTIONS
+// =====================================
+
+function renderQuestions(data) {
+
+  const container = document.getElementById("questionsContainer");
+
+  container.innerHTML = "";
+
+  if (!data.length) {
+
+    container.innerHTML = `
+
+      <div class="bg-white border rounded-2xl p-10 text-center">
+
+        <h3 class="font-bold text-lg">Savol topilmadi</h3>
+
+        <p class="text-slate-400 text-sm mt-2">
+          Boshqa kalit so‘z bilan qidiring.
+        </p>
+
+      </div>
+
+    `;
+
+    lucide.createIcons();
+    return;
+
+  }
+
+  const completed = getCompleted();
+
+  data.forEach(q => {
+
+    const done = completed.includes(q.id);
+
+    const card = document.createElement("div");
+
+    card.className = "bg-white border rounded-2xl overflow-hidden";
+
+    card.innerHTML = `
+
+      <div class="p-5 sm:p-6">
+
+        <!-- QUESTION -->
+
+        <div class="flex items-start justify-between gap-3">
+
+          <div class="flex gap-3">
+
+            <div class="w-10 h-10 shrink-0 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center font-bold">
+
+              ${String(q.id).padStart(2, "0")}
+
+            </div>
+
+            <div>
+
+              <h3 class="font-bold text-lg sm:text-xl">
+
+                ${q.title}
+
+              </h3>
+
+              <p class="text-sm text-slate-400 mt-2">
+
+                ${q.task}
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <span class="text-green-600">
+
+            ${done ? '<i data-lucide="check-circle"></i>' : ""}
+
+          </span>
+
+        </div>
+
+
+        <!-- QUESTION TRANSLATION -->
+
+        ${section(
+          "Tarjimasi (Savol)",
+          "languages",
+          `<p class="font-medium">${q.task}</p>`,
+          "pink"
+        )}
+
+
+        <!-- SAMPLE ANSWER -->
+
+        <div class="mt-6">
+
+          <div class="flex items-center justify-between mb-3">
+
+            <h4 class="font-bold flex items-center gap-2">
+
+              <i data-lucide="message-square" class="text-indigo-600"></i>
+
+              Sample Answer
+
+            </h4>
+
+            <button
+              onclick="copyAnswer(this)"
+              data-copy="${encodeURIComponent(q.answer)}"
+              class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+
+              <i data-lucide="copy" class="w-4 h-4"></i>
+
+              Nusxalash
+
+            </button>
+
+          </div>
+
+          <div class="bg-slate-50 border rounded-xl p-5">
+
+            <p class="text-xs font-bold text-indigo-500 mb-3">
+              ≈ 25–30 SECONDS
+            </p>
+
+            <p class="text-sm sm:text-base leading-8">
+
+              ${q.answer}
+
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- ANSWER TRANSLATION -->
+
+        ${section(
+          "Javob tarjimasi",
+          "languages",
+          `<p class="text-sm sm:text-base leading-8 text-slate-700">${q.translation}</p>`,
+          "indigo"
+        )}
+
+
+        <!-- MAIN IDEAS -->
+
+        ${section(
+          "Asosiy g‘oyalar (Main Ideas)",
+          "target",
+
+          `
+
+            <div class="space-y-3">
+
+              ${q.ideas.map(p => `
+
+                <div class="p-3 border-b border-slate-200">
+
+                  <p class="font-semibold text-sm mb-1">
+
+                    <span class="bg-pink-100 text-pink-700 px-2 py-1 rounded-lg">
+
+                      ${p[0]}
+
+                    </span>
+
+                  </p>
+
+                  <p class="text-sm text-slate-600">
+
+                    → ${p[1]}
+
+                  </p>
+
+                </div>
+
+              `).join("")}
+
+            </div>
+
+          `,
+
+          "pink"
+        )}
+
+
+        <!-- USEFUL PHRASES -->
+
+        ${section(
+          "Foydali iboralar (Useful Phrases)",
+          "message-circle",
+
+          `
+
+            <div class="space-y-3">
+
+              ${q.phrases.map(p => `
+
+                <div class="flex items-start gap-3 p-2 border-b border-slate-200">
+
+                  <span class="w-2 h-2 mt-2 rounded-full bg-purple-600 shrink-0"></span>
+
+                  <p class="text-sm sm:text-base font-semibold">
+
+                    ${p}
+
+                  </p>
+
+                </div>
+
+              `).join("")}
+
+            </div>
+
+          `,
+
+          "amber"
+        )}
+
+
+        <!-- COMPLETE BUTTON -->
+
+        <div class="mt-6 pt-5 border-t">
+
+          <button
+            onclick="toggleComplete(${q.id})"
+
+            class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+            ${done
+              ? "bg-green-50 text-green-600"
+              : "bg-indigo-600 text-white hover:bg-indigo-700"}">
+
+            <i data-lucide="${done ? "check-circle" : "check"}"></i>
+
+            ${done ? "O‘rganildi" : "O‘rganildi deb belgilash"}
+
+          </button>
+
+        </div>
+
+      </div>
+
+    `;
+
+    container.appendChild(card);
+
+  });
+
+  lucide.createIcons();
+
+}
+
+
+// =====================================
+// TOGGLE SECTION
+// =====================================
+
+function toggleSection(button) {
+
+  const content = button.nextElementSibling;
+
+  content.classList.toggle("hidden");
+
+  const icon = button.querySelector("i:last-child");
+
+  icon.setAttribute(
+    "data-lucide",
+    content.classList.contains("hidden")
+      ? "chevron-down"
+      : "chevron-up"
+  );
+
+  lucide.createIcons();
+
+}
+
+
+// =====================================
+// COMPLETE QUESTION
+// =====================================
+
+function toggleComplete(id) {
+
+  let done = getCompleted();
+
+  done = done.includes(id)
+    ? done.filter(x => x !== id)
+    : [...done, id];
+
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(done));
+
+  updateStats();
+
+  renderQuestions(filterQuestions());
+
+}
+
+
+// =====================================
+// SEARCH
+// =====================================
+
+function filterQuestions() {
+
+  const s = document.getElementById("searchInput")
+    .value.toLowerCase().trim();
+
+  return questions.filter(q =>
+
+    [
+
+      q.title,
+      q.task,
+      q.answer,
+      q.translation,
+      ...q.ideas.flat(),
+      ...q.phrases
+
+    ].join(" ").toLowerCase().includes(s)
+
+  );
+
+}
+
+document.getElementById("searchInput").addEventListener(
+  "input",
+  () => renderQuestions(filterQuestions())
+);
+
+
+// =====================================
+// COPY ANSWER
+// =====================================
+
+function copyAnswer(button) {
+
+  navigator.clipboard.writeText(
+    decodeURIComponent(button.dataset.copy)
+
+  ).then(() => {
+
+    const old = button.innerHTML;
+
+    button.innerHTML = "✓ Nusxalandi";
+
+    setTimeout(() => {
+
+      button.innerHTML = old;
+
+      lucide.createIcons();
+
+    }, 1500);
+
+  }).catch(() => {
+
+    alert("Nusxalash amalga oshmadi.");
+
+  });
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

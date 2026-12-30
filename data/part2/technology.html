@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Technology | IELTS Speaking Part 2</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5145CD',
+                        background: '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background text-slate-800">
+
+<div class="min-h-screen">
+
+    <!-- HEADER -->
+
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+
+        <div class="max-w-7xl mx-auto px-5 py-5 flex items-center justify-between">
+
+            <div class="flex items-center gap-3">
+
+                <a href="../../pages/part2.html"
+                   class="w-10 h-10 rounded-xl bg-indigo-50 text-primary flex items-center justify-center">
+
+                    <i data-lucide="arrow-left"></i>
+
+                </a>
+
+                <div>
+                    <p class="text-xs text-slate-400 font-semibold">
+                        IELTS SPEAKING
+                    </p>
+
+                    <h1 class="text-xl font-bold">
+                        Technology
+                    </h1>
+                </div>
+
+            </div>
+
+            <div class="hidden sm:flex items-center gap-2 text-sm text-slate-500">
+
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+
+                Speaking Part 2
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+        <!-- TITLE -->
+
+        <div class="mb-8">
+
+            <div class="flex items-center gap-3 mb-3">
+
+                <div class="w-12 h-12 bg-indigo-50 text-primary rounded-2xl flex items-center justify-center">
+
+                    <i data-lucide="cpu" class="w-6 h-6"></i>
+
+                </div>
+
+                <div>
+
+                    <h2 class="text-2xl sm:text-3xl font-bold">
+                        Technology — Texnologiya
+                    </h2>
+
+                    <p class="text-sm text-slate-400">
+                        IELTS Speaking Part 2
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="text-slate-500 max-w-2xl leading-7">
+
+                Texnologiya, internet, ilovalar va zamonaviy qurilmalar
+                haqida IELTS Speaking Part 2 savollari va namunaviy javoblar.
+
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <span class="text-sm text-slate-400">
+                        Jami savollar
+                    </span>
+
+                    <i data-lucide="layers" class="text-indigo-500"></i>
+
+                </div>
+
+                <h3 class="text-3xl font-bold">5</h3>
+
+            </div>
+
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <span class="text-sm text-slate-400">
+                        O'rganilgan
+                    </span>
+
+                    <i data-lucide="check-circle" class="text-green-500"></i>
+
+                </div>
+
+                <h3 id="completedCount" class="text-3xl font-bold text-primary">
+                    0
+                </h3>
+
+            </div>
+
+
+            <div class="col-span-2 sm:col-span-1 bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+
+                    <span class="text-sm text-slate-400">
+                        Jarayon
+                    </span>
+
+                    <i data-lucide="chart-no-axes-column-increasing"
+                       class="text-purple-500"></i>
+
+                </div>
+
+                <h3 id="progressPercent" class="text-3xl font-bold">
+                    0%
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="relative mb-8">
+
+            <i data-lucide="search"
+               class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5">
+            </i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Savollarni qidirish..."
+                class="w-full bg-white border border-slate-200 rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-primary transition"
+            >
+
+        </div>
+
+
+        <!-- QUESTIONS -->
+
+        <div class="mb-5">
+
+            <h3 class="text-xl font-bold">
+                Barcha savollar
+            </h3>
+
+            <p class="text-sm text-slate-400 mt-1">
+                O'rganmoqchi bo'lgan savolingizni tanlang.
+            </p>
+
+        </div>
+
+
+        <div id="questionsContainer" class="space-y-5"></div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="border-t border-slate-200 bg-white mt-12">
+
+        <div class="max-w-7xl mx-auto px-5 py-6 text-center">
+
+            <p class="text-sm text-slate-400">
+                IELTS Speaking Preparation
+            </p>
+
+        </div>
+
+    </footer>
+
+</div>
+
+
+<script>
+
+// ======================================
+// QUESTIONS DATA
+// ======================================
+
+const questions = [
+
+{
+    id: 1,
+
+    title: "Describe a useful website.",
+
+    task: "Sizga foydali bo'lgan bir veb-sayt haqida gapirib bering.",
+
+    points: [
+        "what the website is,",
+        "how often you use it,",
+        "what you use it for,",
+        "and explain why it is useful."
+    ],
+
+    pointsUz: [
+        "Veb-sayt nima ekanini.",
+        "Uni qanchalik tez-tez ishlatishingizni.",
+        "Undan nima uchun foydalanishingizni.",
+        "Nima uchun u siz uchun foydali ekanini."
+    ],
+
+    answer: `I would like to talk about a useful website, and that is YouTube. I use YouTube almost every day. I use it to learn new things, especially programming, English, and technology. There are many high-quality tutorials, explanations, and practical lessons on it. I also watch educational videos and documentaries to improve my general knowledge. I think YouTube is useful because it is free, easy to use, and offers a huge amount of information on almost any topic.`,
+
+    translation: `Men uchun foydali bo'lgan veb-sayt haqida gapirmoqchiman, u — YouTube. Men YouTube'ni deyarli har kuni ishlataman. Men undan yangi narsalarni o'rganish uchun, ayniqsa dasturlash, ingliz tili va texnologiya sohasida foydalanaman. Bu saytda yuqori sifatli darsliklar, tushuntirishlar va amaliy mashg'ulotlar juda ko'p. Shuningdek, men umumiy bilimimni oshirish uchun ta'limiy videolar va hujjatli filmlarni ham ko'raman. Menimcha, YouTube juda foydali, chunki u bepul, foydalanish oson va deyarli har qanday mavzu bo'yicha katta hajmda ma'lumot beradi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is a ... website.", "U ... veb-sayt."],
+        ["I use it ...", "Men undan ... foydalanaman."],
+        ["I use it to ...", "Men undan ... uchun foydalanaman."],
+        ["There are many ... on it.", "Unda ko'plab ... mavjud."],
+        ["I think it is useful because ...", "Menimcha, u foydali, chunki ..."],
+        ["It is ... and ...", "U ... va ... (masalan, bepul va qulay)."]
+    ]
+
+},
+
+{
+    id: 2,
+
+    title: "Describe an application you often use.",
+
+    task: "Siz tez-tez ishlatadigan bir ilova haqida gapirib bering.",
+
+    points: [
+        "what the application is,",
+        "how often you use it,",
+        "what you use it for,",
+        "and explain why it is useful."
+    ],
+
+    pointsUz: [
+        "Ilova nima ekanini.",
+        "Uni qanchalik tez-tez ishlatishingizni.",
+        "Undan nima uchun foydalanishingizni.",
+        "Nima uchun u siz uchun foydali ekanini."
+    ],
+
+    answer: `I would like to talk about an application I often use, and that is Telegram. I use Telegram every day, several times a day. I use it to communicate with my friends, join study groups, follow useful channels about programming and English, and share files such as documents, photos, and videos. I think Telegram is very useful because it is fast, safe, and easy to use, and it has many helpful features, such as channels, groups, and large file sharing.`,
+
+    translation: `Men tez-tez ishlatadigan ilova haqida gapirmoqchiman, u — Telegram. Men Telegram'ni har kuni, kuniga bir necha marta ishlataman. Men undan do'stlarim bilan muloqot qilish, o'quv guruhlariga qo'shilish, dasturlash va ingliz tili haqidagi foydali kanallarni kuzatish, shuningdek, hujjatlar, rasmlar va videolarni ulashish uchun foydalanaman. Menimcha, Telegram juda foydali, chunki u tezkor, xavfsiz va foydalanish oson. Shuningdek, kanallar, guruhlar va katta hajmdagi fayllarni yuborish kabi ko'plab qulay imkoniyatlarga ega.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is an application called ...", "U ... nomli ilova."],
+        ["I use it ...", "Men undan ... foydalanaman."],
+        ["I use it to ...", "Men undan ... uchun foydalanaman."],
+        ["I can ... with it.", "Men uning yordamida ... qila olaman."],
+        ["I think it is useful because ...", "Menimcha, u foydali, chunki ..."],
+        ["It is ..., ..., and ...", "U ..., ... va ... (masalan, tezkor, xavfsiz, qulay)."]
+    ]
+
+},
+
+{
+    id: 3,
+
+    title: "Describe a piece of technology you use every day.",
+
+    task: "Siz har kuni foydalanadigan bir texnologiya (qurilma) haqida gapirib bering.",
+
+    points: [
+        "what it is,",
+        "how often you use it,",
+        "what you use it for,",
+        "and explain why it is important to you."
+    ],
+
+    pointsUz: [
+        "U nima ekanini.",
+        "Uni qanchalik tez-tez ishlatishingizni.",
+        "Undan nima uchun foydalanishingizni.",
+        "Nima uchun u siz uchun muhim ekanini."
+    ],
+
+    answer: `I would like to talk about a piece of technology I use every day, and that is my laptop. I use my laptop every day, for several hours. I use it for studying, programming, working on my projects, watching educational videos, and sometimes for entertainment, such as movies or music. It is very important to me because it helps me learn new skills, be more productive, and achieve my goals. Without my laptop, it would be much harder to study and work effectively.`,
+
+    translation: `Men har kuni foydalanadigan texnologiya haqida gapirmoqchiman, u — mening noutbukim. Men noutbukimdan har kuni, bir necha soat davomida foydalanaman. Men undan o'qish, dasturlash, loyihalarim ustida ishlash, ta'limiy videolarni ko'rish va ba'zan ko'ngilochar maqsadlarda, masalan, filmlar yoki musiqa tinglash uchun foydalanaman. U men uchun juda muhim, chunki u menga yangi ko'nikmalarni o'rganishga, yanada samarali bo'lishga va maqsadlarimga erishishga yordam beradi. Noutbukim bo'lmasa, o'qish va ishlash ancha qiyin bo'lardi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is a piece of technology ...", "U ... texnologiya (qurilma)."],
+        ["I use it ...", "Men undan ... foydalanaman."],
+        ["I use it for ...", "Men undan ... uchun foydalanaman."],
+        ["It is important to me because ...", "U men uchun muhim, chunki ..."],
+        ["It helps me ...", "U menga ... yordam beradi."],
+        ["Without it, it would be ...", "U bo'lmasa, ... bo'lardi."]
+    ]
+
+},
+
+{
+    id: 4,
+
+    title: "Describe a technology you would like to learn.",
+
+    task: "Siz o'rganishni xohlagan bir texnologiya haqida gapirib bering.",
+
+    points: [
+        "what it is,",
+        "why you want to learn it,",
+        "how it will be useful for you,",
+        "and how you plan to learn it."
+    ],
+
+    pointsUz: [
+        "U nima ekanini.",
+        "Nega uni o'rganishni xohlayotganingizni.",
+        "U sizga qanday foyda berishini.",
+        "Uni qanday o'rganishni rejalashtirayotganingizni."
+    ],
+
+    answer: `I would like to talk about a technology I would like to learn, and that is artificial intelligence, especially how to use it in real projects. I want to learn it because AI is becoming very popular and it is changing many areas, such as education, business, and software development. It will be useful for me because it can help me build smarter applications, save time, and solve problems more effectively. I plan to learn it by taking online courses, practicing small projects, and working on my own ideas.`,
+
+    translation: `Men o'rganishni xohlagan texnologiya haqida gapirmoqchiman, u — sun'iy intellekt, ayniqsa uni real loyihalarda qo'llash. Men uni o'rganishni xohlayman, chunki sun'iy intellekt juda ommalashib bormoqda va u ta'lim, biznes hamda dasturiy ta'minot ishlab chiqish kabi ko'plab sohalarni o'zgartirmoqda. U men uchun foydali bo'ladi, chunki u menga yanada aqlli ilovalar yaratishga, vaqtni tejashga va muammolarni samaraliroq hal qilishga yordam beradi. Men uni onlayn kurslar orqali o'rganishni, kichik loyihalar ustida mashq qilishni va o'z g'oyalarim ustida ishlashni rejalashtirmoqdaman.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is a technology called ...", "U ... deb ataladigan texnologiya."],
+        ["I want to learn it because ...", "Men uni o'rganishni xohlayman, chunki ..."],
+        ["It will be useful for me ...", "U men uchun ... foydali bo'ladi."],
+        ["I plan to learn it by ...", "Men uni ... orqali o'rganishni rejalashtiraman."],
+        ["I am really interested in ...", "Men ... ga juda qiziqaman."],
+        ["In the future, I hope to ...", "Kelajakda men ... umid qilaman."]
+    ]
+
+},
+
+{
+    id: 5,
+
+    title: "Describe a useful invention.",
+
+    task: "Siz uchun foydali bo'lgan bir ixtiro (kashfiyot) haqida gapirib bering.",
+
+    points: [
+        "what it is,",
+        "who invented it (or when),",
+        "how it is useful,",
+        "and why you think it is important."
+    ],
+
+    pointsUz: [
+        "U nima ekanini.",
+        "Uni kim ixtiro qilganini (yoki taxminan qachon).",
+        "U qanday foydali ekanini.",
+        "Nima uchun uni muhim deb hisoblashingizni."
+    ],
+
+    answer: `I would like to talk about a useful invention, and that is the smartphone. The smartphone is a modern device that combines a phone, a computer, and a camera in one. It was developed in the early 2000s, and companies like Apple and Samsung made it popular all over the world. It is very useful because it helps us communicate with people, search for information, study online, work on projects, take photos and videos, and even manage our daily life, such as calendars and payments. I think it is an important invention because it makes our life easier, saves a lot of time, and connects us with the whole world.`,
+
+    translation: `Men foydali bir ixtiro haqida gapirmoqchiman, u — smartfon. Smartfon — telefon, kompyuter va kamera funksiyalarini birlashtirgan zamonaviy qurilma. U 2000-yillarning boshlarida ishlab chiqilgan va Apple hamda Samsung kabi kompaniyalar uni butun dunyoda ommalashtirgan. U juda foydali, chunki u bizga odamlar bilan muloqot qilish, ma'lumot izlash, onlayn o'qish, loyihalar ustida ishlash, fotosurat va videolar olish, shuningdek, taqvim va to'lovlar kabi kundalik ishlarimizni boshqarishga yordam beradi. Men uni muhim ixtiro deb hisoblayman, chunki u hayotimizni yengillashtiradi, ko'p vaqtni tejaydi va bizni butun dunyo bilan bog'laydi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It is a ...", "U ... (qurilma / ixtiro)."],
+        ["It was invented / developed ...", "U ... ixtiro qilingan / ishlab chiqilgan."],
+        ["It is useful because ...", "U foydali, chunki ..."],
+        ["It helps us ...", "U bizga ... ga yordam beradi."],
+        ["I think it is important because ...", "Menimcha, u muhim, chunki ..."],
+        ["It makes our life ...", "U bizning hayotimizni ... qiladi."]
+    ]
+
+}
+
+];
+
+
+// ======================================
+// LOCAL STORAGE
+// ======================================
+
+function getCompleted() {
+
+    return JSON.parse(
+        localStorage.getItem("part2-technology-completed") || "[]"
+    );
+
+}
+
+
+// ======================================
+// STATISTICS
+// ======================================
+
+function updateStats() {
+
+    const completed = getCompleted();
+
+    document.getElementById("completedCount").textContent =
+        completed.length;
+
+    const percent = Math.round(
+        (completed.length / questions.length) * 100
+    );
+
+    document.getElementById("progressPercent").textContent =
+        percent + "%";
+
+}
+
+
+// ======================================
+// RENDER QUESTIONS
+// ======================================
+
+const container = document.getElementById("questionsContainer");
+
+function renderQuestions(data) {
+
+    container.innerHTML = "";
+
+    if (data.length === 0) {
+
+        container.innerHTML = `
+
+            <div class="bg-white rounded-2xl p-10 text-center border border-slate-200">
+
+                <i data-lucide="search-x"
+                   class="w-12 h-12 mx-auto text-slate-300 mb-3">
+                </i>
+
+                <h3 class="font-bold text-lg">
+                    Savol topilmadi
+                </h3>
+
+                <p class="text-slate-400 text-sm mt-2">
+                    Boshqa kalit so'z bilan qidirib ko'ring.
+                </p>
+
+            </div>
+
+        `;
+
+        lucide.createIcons();
+
+        return;
+    }
+
+    const completed = getCompleted();
+
+    data.forEach(q => {
+
+        const isCompleted = completed.includes(q.id);
+
+        const card = document.createElement("div");
+
+        card.className =
+            "bg-white border border-slate-200 rounded-2xl overflow-hidden";
+
+        card.innerHTML = `
+
+            <div class="p-5 sm:p-6">
+
+                <!-- QUESTION HEADER -->
+
+                <div class="flex items-start justify-between gap-4">
+
+                    <div class="flex gap-3">
+
+                        <div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-primary flex items-center justify-center font-bold">
+
+                            ${String(q.id).padStart(2, "0")}
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-bold text-lg sm:text-xl leading-snug">
+                                ${q.title}
+                            </h3>
+
+                            <p class="text-sm text-slate-400 mt-2">
+                                ${q.task}
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <button
+                        onclick="toggleComplete(${q.id})"
+                        class="shrink-0 w-10 h-10 rounded-xl flex items-center justify-center
+                        ${isCompleted ? 'bg-green-50 text-green-600' : 'bg-slate-50 text-slate-400'}">
+
+                        <i data-lucide="${isCompleted ? 'check-circle' : 'circle'}"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- CUE CARD -->
+
+                <div class="mt-6 bg-indigo-50/60 rounded-xl p-5">
+
+                    <div class="flex items-center gap-2 text-primary font-bold mb-4">
+
+                        <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+
+                        Cue Card
+
+                    </div>
+
+                    <h4 class="font-semibold text-slate-800 mb-4">
+                        ${q.title}
+                    </h4>
+
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
+                        You should say:
+                    </p>
+
+                    <div class="space-y-3">
+
+                        ${q.points.map((point, i) => `
+
+                            <div class="flex gap-3 items-start">
+
+                                <i data-lucide="${['monitor','calendar','star','check-circle'][i]}"
+                                   class="w-5 h-5 text-primary shrink-0 mt-0.5">
+                                </i>
+
+                                <span class="text-sm sm:text-base text-slate-700">
+                                    ${point}
+                                </span>
+
+                            </div>
+
+                        `).join("")}
+
+                    </div>
+
+                </div>
+
+
+                <!-- TASK TRANSLATION -->
+
+                <div class="mt-5">
+
+                    <button
+                        onclick="toggleSection(this)"
+                        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                        <span class="flex items-center gap-2 text-pink-600">
+
+                            <i data-lucide="languages" class="w-5 h-5"></i>
+
+                            Vazifa tarjimasi
+
+                        </span>
+
+                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                    </button>
+
+                    <div class="hidden mt-4 bg-pink-50 rounded-xl p-4">
+
+                        <p class="font-medium mb-3">
+                            ${q.task}
+                        </p>
+
+                        <p class="text-xs font-bold text-slate-500 mb-2">
+                            Quyidagilarni aytishingiz kerak:
+                        </p>
+
+                        <ul class="space-y-2">
+
+                            ${q.pointsUz.map(point => `
+
+                                <li class="flex gap-2 text-sm text-slate-600">
+
+                                    <i data-lucide="check"
+                                       class="w-4 h-4 text-pink-500 shrink-0 mt-0.5">
+                                    </i>
+
+                                    ${point}
+
+                                </li>
+
+                            `).join("")}
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SAMPLE ANSWER -->
+
+                <div class="mt-6">
+
+                    <div class="flex items-center justify-between mb-3">
+
+                        <h4 class="flex items-center gap-2 font-bold text-slate-800">
+
+                            <i data-lucide="message-square"
+                               class="w-5 h-5 text-primary">
+                            </i>
+
+                            Sample Answer
+
+                        </h4>
+
+                        <button
+                            onclick="copyText(this)"
+                            data-copy="${encodeURIComponent(q.answer)}"
+                            class="text-xs flex items-center gap-1 text-primary font-semibold">
+
+                            <i data-lucide="copy" class="w-4 h-4"></i>
+
+                            Nusxalash
+
+                        </button>
+
+                    </div>
+
+                    <div class="bg-slate-50 border border-slate-100 rounded-xl p-5">
+
+                        <p class="text-sm sm:text-base leading-8 text-slate-700">
+                            ${q.answer}
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ANSWER TRANSLATION -->
+
+                <div class="mt-5">
+
+                    <button
+                        onclick="toggleSection(this)"
+                        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                        <span class="flex items-center gap-2 text-primary">
+
+                            <i data-lucide="languages" class="w-5 h-5"></i>
+
+                            Javob tarjimasi
+
+                        </span>
+
+                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                    </button>
+
+                    <div class="hidden mt-4 bg-indigo-50/60 rounded-xl p-5">
+
+                        <p class="text-sm sm:text-base leading-8 text-slate-700">
+                            ${q.translation}
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- USEFUL PHRASES -->
+
+                <div class="mt-5">
+
+                    <button
+                        onclick="toggleSection(this)"
+                        class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                        <span class="flex items-center gap-2 text-amber-600">
+
+                            <i data-lucide="book-marked" class="w-5 h-5"></i>
+
+                            Foydali iboralar
+
+                        </span>
+
+                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                    </button>
+
+                    <div class="hidden mt-4 border border-slate-100 rounded-xl overflow-hidden">
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2">
+
+                            ${q.phrases.map((phrase, index) => `
+
+                                <div class="p-4 border-b border-slate-100
+                                    ${index % 2 === 0 ? 'sm:border-r' : ''}">
+
+                                    <p class="font-semibold text-sm text-slate-800 mb-2">
+                                        ${phrase[0]}
+                                    </p>
+
+                                    <div class="flex items-start gap-2">
+
+                                        <i data-lucide="arrow-right"
+                                           class="w-4 h-4 text-primary shrink-0 mt-0.5">
+                                        </i>
+
+                                        <p class="text-sm text-slate-500">
+                                            ${phrase[1]}
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            `).join("")}
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COMPLETE BUTTON -->
+
+                <div class="mt-6 pt-5 border-t border-slate-100">
+
+                    <button
+                        onclick="toggleComplete(${q.id})"
+                        class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 transition
+                        ${isCompleted
+                            ? 'bg-green-50 text-green-600'
+                            : 'bg-primary text-white hover:bg-indigo-700'}">
+
+                        <i data-lucide="${isCompleted ? 'check-circle' : 'check'}"
+                           class="w-5 h-5">
+                        </i>
+
+                        ${isCompleted ? "O'rganildi" : "O'rganildi deb belgilash"}
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        `;
+
+        container.appendChild(card);
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+// ======================================
+// TOGGLE SECTION
+// ======================================
+
+function toggleSection(button) {
+
+    const content = button.nextElementSibling;
+
+    content.classList.toggle("hidden");
+
+    const icon = button.querySelector("i");
+
+    icon.setAttribute(
+        "data-lucide",
+        content.classList.contains("hidden")
+            ? "chevron-down"
+            : "chevron-up"
+    );
+
+    lucide.createIcons();
+
+}
+
+
+// ======================================
+// COMPLETE QUESTION
+// ======================================
+
+function toggleComplete(id) {
+
+    let completed = getCompleted();
+
+    if (completed.includes(id)) {
+
+        completed = completed.filter(item => item !== id);
+
+    } else {
+
+        completed.push(id);
+
+    }
+
+    localStorage.setItem(
+        "part2-technology-completed",
+        JSON.stringify(completed)
+    );
+
+    updateStats();
+
+    renderQuestions(filterQuestions());
+
+}
+
+
+// ======================================
+// SEARCH
+// ======================================
+
+function filterQuestions() {
+
+    const search = document
+        .getElementById("searchInput")
+        .value
+        .toLowerCase()
+        .trim();
+
+    return questions.filter(q => {
+
+        return (
+            q.title.toLowerCase().includes(search) ||
+            q.task.toLowerCase().includes(search) ||
+            q.answer.toLowerCase().includes(search)
+        );
+
+    });
+
+}
+
+
+document
+    .getElementById("searchInput")
+    .addEventListener("input", () => {
+
+        renderQuestions(filterQuestions());
+
+    });
+
+
+// ======================================
+// COPY ANSWER
+// ======================================
+
+function copyText(button) {
+
+    const text = decodeURIComponent(button.dataset.copy);
+
+    navigator.clipboard.writeText(text).then(() => {
+
+        const oldText = button.innerHTML;
+
+        button.innerHTML = `
+            <i data-lucide="check" class="w-4 h-4"></i>
+            Nusxalandi
+        `;
+
+        lucide.createIcons();
+
+        setTimeout(() => {
+
+            button.innerHTML = oldText;
+
+            lucide.createIcons();
+
+        }, 1500);
+
+    });
+
+}
+
+
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

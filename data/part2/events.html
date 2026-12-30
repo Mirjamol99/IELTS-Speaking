@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | IELTS Speaking Part 2</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5145CD',
+                        background: '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background text-slate-800">
+
+<div class="min-h-screen">
+
+    <!-- HEADER -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-5 py-5 flex items-center justify-between">
+
+            <div class="flex items-center gap-3">
+
+                <a href="../../pages/part2.html"
+                   class="w-10 h-10 rounded-xl bg-indigo-50 text-primary flex items-center justify-center">
+                    <i data-lucide="arrow-left"></i>
+                </a>
+
+                <div>
+                    <p class="text-xs text-slate-400 font-semibold">
+                        IELTS SPEAKING
+                    </p>
+
+                    <h1 class="text-xl font-bold">
+                        Events
+                    </h1>
+                </div>
+
+            </div>
+
+            <div class="hidden sm:flex items-center gap-2 text-sm text-slate-500">
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+                Speaking Part 2
+            </div>
+
+        </div>
+    </header>
+
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+        <!-- PAGE TITLE -->
+
+        <div class="mb-8">
+
+            <div class="flex items-center gap-3 mb-3">
+
+                <div class="w-12 h-12 bg-indigo-50 text-primary rounded-2xl flex items-center justify-center">
+                    <i data-lucide="calendar-days" class="w-6 h-6"></i>
+                </div>
+
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold">
+                        Events — Voqealar
+                    </h2>
+
+                    <p class="text-sm text-slate-400">
+                        IELTS Speaking Part 2
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="text-slate-500 max-w-2xl leading-7">
+                Ushbu bo'limda voqealar haqida IELTS Speaking Part 2
+                savollarini, namunaviy javoblarni, o'zbekcha tarjimalarni
+                va foydali iboralarni o'rganishingiz mumkin.
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-slate-400">Jami savollar</span>
+                    <i data-lucide="layers" class="text-indigo-500"></i>
+                </div>
+
+                <h3 id="totalCount" class="text-3xl font-bold">5</h3>
+
+            </div>
+
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-slate-400">O'rganilgan</span>
+                    <i data-lucide="check-circle" class="text-green-500"></i>
+                </div>
+
+                <h3 id="completedCount" class="text-3xl font-bold text-primary">
+                    0
+                </h3>
+
+            </div>
+
+
+            <div class="col-span-2 sm:col-span-1 bg-white border border-slate-200 rounded-2xl p-5">
+
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-sm text-slate-400">Jarayon</span>
+                    <i data-lucide="chart-no-axes-column-increasing" class="text-purple-500"></i>
+                </div>
+
+                <h3 id="progressPercent" class="text-3xl font-bold">
+                    0%
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="relative mb-8">
+
+            <i data-lucide="search"
+               class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5">
+            </i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Savollarni qidirish..."
+                class="w-full bg-white border border-slate-200 rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-primary transition"
+            >
+
+        </div>
+
+
+        <!-- QUESTIONS -->
+
+        <div class="flex items-center justify-between mb-5">
+
+            <div>
+                <h3 class="text-xl font-bold">Barcha savollar</h3>
+
+                <p class="text-sm text-slate-400 mt-1">
+                    O'rganmoqchi bo'lgan savolingizni tanlang.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div id="questionsContainer" class="space-y-5"></div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="border-t border-slate-200 bg-white mt-12">
+
+        <div class="max-w-7xl mx-auto px-5 py-6 text-center">
+
+            <p class="text-sm text-slate-400">
+                IELTS Speaking Preparation
+            </p>
+
+        </div>
+
+    </footer>
+
+</div>
+
+
+<script>
+
+// ======================================
+// QUESTIONS DATA
+// ======================================
+
+const questions = [
+
+{
+    id: 1,
+
+    title: "Describe a memorable birthday.",
+
+    task: "Siz uchun esda qolarli bo'lgan tug'ilgan kuningiz haqida gapirib bering.",
+
+    points: [
+        "when it was,",
+        "who you were with,",
+        "what you did,",
+        "and why it was memorable for you."
+    ],
+
+    pointsUz: [
+        "U qachon bo'lganini.",
+        "U bilan birga kimlar bo'lganini.",
+        "Nimalar qilganingizni.",
+        "Nima uchun bu kun siz uchun esda qolarli bo'lganini."
+    ],
+
+    answer: `I would like to talk about a memorable birthday. It was my birthday last year. I celebrated it at home with my family and a few close friends. They surprised me with a small cake and some thoughtful gifts. We ate delicious food, talked, played games, and took some photos together. It was memorable because I spent quality time with the people who are important to me. I felt very happy and appreciated their kindness.`,
+
+    translation: `Men esda qolarli bo'lgan tug'ilgan kunim haqida gapirmoqchiman. Bu o'tgan yili nishonlagan tug'ilgan kunim edi. Men uni uyda oilam va bir nechta yaqin do'stlarim bilan nishonladim. Ular meni kichik tort va yoqimli sovg'alar bilan hayratda qoldirishdi. Biz mazali taomlar yedik, suhbatlashdik, o'yinlar o'ynadik va birga suratga tushdik. Bu kun men uchun esda qolarli bo'ldi, chunki men uchun muhim bo'lgan insonlar bilan vaqt o'tkazdim. Men juda xursand bo'ldim va ularning mehribonligini qadrladim.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It was my birthday ...", "Bu mening tug'ilgan kunim edi ..."],
+        ["I celebrated it with ...", "Men uni ... bilan nishonladim."],
+        ["They surprised me with ...", "Ular meni ... bilan hayratda qoldirishdi."],
+        ["We spent time together.", "Biz birga vaqt o'tkazdik."],
+        ["It was memorable because ...", "Bu esda qolarli bo'ldi, chunki ..."]
+    ]
+},
+
+{
+    id: 2,
+
+    title: "Describe a special day in your life.",
+
+    task: "Hayotingizdagi alohida (maxsus) kun haqida gapirib bering.",
+
+    points: [
+        "when it was,",
+        "who was with you,",
+        "what happened,",
+        "and why it was special for you."
+    ],
+
+    pointsUz: [
+        "U qachon bo'lganini.",
+        "Siz bilan kimlar bo'lganini.",
+        "Nima sodir bo'lganini.",
+        "Nima uchun bu kun siz uchun alohida bo'lganini."
+    ],
+
+    answer: `I would like to talk about a special day in my life. It was the day I finished my first big web project, BiznesOS, about a year ago. I was at home, and my family was nearby. After several months of learning and hard work, I finally completed the main features of the project. I showed it to my family and felt really proud. It was special because I had turned an idea into a real project. It also gave me confidence and motivation to learn more and work on bigger projects.`,
+
+    translation: `Men hayotimdagi alohida kun haqida gapirmoqchiman. Bu taxminan bir yil oldin birinchi katta veb-loyiham — BiznesOS'ning asosiy qismini tugatgan kunim edi. Men uyda edim, oilam ham yonimda edi. Bir necha oy davomida o'qib, mehnat qilganimdan so'ng, nihoyat loyihaning asosiy funksiyalarini yakunladim. Uni oilamga ko'rsatdim va o'zimdan faxrlandim. Bu kun men uchun alohida edi, chunki men bir g'oyani haqiqiy loyihaga aylantirdim. Bu menga o'zimga ishonch va yanada ko'proq o'rganish uchun motivatsiya berdi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It was the day when ...", "Bu ... bo'lgan kun edi."],
+        ["After several months of ...", "Bir necha oy ... dan so'ng."],
+        ["I finally managed to ...", "Nihoyat ... qilishga muvaffaq bo'ldim."],
+        ["I felt really proud.", "Men o'zimdan juda faxrlandim."],
+        ["It was special because ...", "Bu alohida kun edi, chunki ..."]
+    ]
+},
+
+{
+    id: 3,
+
+    title: "Describe an interesting event you attended.",
+
+    task: "Siz qatnashgan qiziqarli tadbir haqida gapirib bering.",
+
+    points: [
+        "when and where it was,",
+        "who you went with,",
+        "what happened at the event,",
+        "and why it was interesting for you."
+    ],
+
+    pointsUz: [
+        "U qachon va qayerda bo'lganini.",
+        "Unga kim bilan borganingizni.",
+        "Tadbirda nimalar bo'lganini.",
+        "Nima uchun bu tadbir siz uchun qiziqarli bo'lganini."
+    ],
+
+    answer: `I would like to talk about an interesting event I attended. It was an online technology event that I watched a few months ago. I joined it from home and shared some parts of it with my friends who are interested in programming. The speakers talked about web development, artificial intelligence, and useful digital tools. I learned several new things and discovered some resources for improving my skills. It was interesting because I could learn from experienced people and feel more motivated to continue studying technology.`,
+
+    translation: `Men qatnashgan qiziqarli tadbir haqida gapirmoqchiman. Bu bir necha oy oldin tomosha qilgan onlayn texnologiya tadbiri edi. Men unga uydan turib qo'shildim va ayrim qismlarini dasturlashga qiziqadigan do'stlarim bilan ham baham ko'rdim. Ma'ruzachilar veb-dasturlash, sun'iy intellekt va foydali raqamli vositalar haqida gapirishdi. Men bir nechta yangi narsalarni o'rgandim va ko'nikmalarimni rivojlantirish uchun foydali manbalarni topdim. Bu tadbir qiziqarli bo'ldi, chunki tajribali insonlardan o'rganish va texnologiyani o'rganishda davom etish uchun motivatsiya olish imkoniga ega bo'ldim.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It was held ...", "U ... da o'tkazilgan edi."],
+        ["I joined it with ...", "Men unga ... bilan qo'shildim."],
+        ["The speakers talked about ...", "Ma'ruzachilar ... haqida gapirishdi."],
+        ["I learned a lot about ...", "Men ... haqida ko'p narsa o'rgandim."],
+        ["It was interesting because ...", "Bu qiziqarli bo'ldi, chunki ..."]
+    ]
+},
+
+{
+    id: 4,
+
+    title: "Describe a time when you learned something new.",
+
+    task: "Siz yangi bir narsani o'rgangan vaqtingiz haqida gapirib bering.",
+
+    points: [
+        "what you learned,",
+        "when and how you learned it,",
+        "why it was useful,",
+        "and how you felt about it."
+    ],
+
+    pointsUz: [
+        "Nimani o'rganganingizni.",
+        "Uni qachon va qanday o'rganganingizni.",
+        "Nima uchun bu foydali bo'lganini.",
+        "Bu haqda o'zingizni qanday his qilganingizni."
+    ],
+
+    answer: `I would like to talk about a time when I learned something new. I learned the basics of React, a JavaScript library used for building websites. I started learning it a few months ago through online lessons and practical tutorials. I also created a small project to practise what I had learned. It was useful because React helped me understand how to build more interactive web applications. I felt happy and proud because I could use my new knowledge in a real project.`,
+
+    translation: `Men yangi bir narsani o'rgangan vaqtim haqida gapirmoqchiman. Men veb-saytlar yaratishda ishlatiladigan JavaScript kutubxonasi — React asoslarini o'rgandim. Uni bir necha oy oldin onlayn darslar va amaliy qo'llanmalar orqali o'rganishni boshladim. O'rganganlarimni mashq qilish uchun kichik loyiha ham yaratdim. Bu foydali bo'ldi, chunki React menga interaktiv veb-ilovalar yaratishni tushunishga yordam berdi. Yangi bilimlarimni haqiqiy loyihada qo'llay olganim uchun xursand va faxrli his qildim.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["I learned ...", "Men ... ni o'rgandim."],
+        ["I learned it by ...", "Men uni ... orqali o'rgandim."],
+        ["It was useful because ...", "Bu foydali bo'ldi, chunki ..."],
+        ["I felt happy and proud.", "Men xursand va faxrli his qildim."],
+        ["It gave me more confidence to ...", "Bu menga ... uchun ko'proq ishonch berdi."]
+    ]
+},
+
+{
+    id: 5,
+
+    title: "Describe a celebration you enjoyed.",
+
+    task: "Siz zavqlangan bir bayram (marosim) haqida gapirib bering.",
+
+    points: [
+        "what the celebration was,",
+        "who you celebrated it with,",
+        "what you did,",
+        "and why you enjoyed it."
+    ],
+
+    pointsUz: [
+        "Bu qanday bayram bo'lganini.",
+        "Uni kimlar bilan nishonlaganingizni.",
+        "Nimalar qilganingizni.",
+        "Nima uchun bu bayram sizga yoqqanini."
+    ],
+
+    answer: `I would like to talk about a celebration I really enjoyed. It was Navruz, a traditional holiday in Uzbekistan. I celebrated it with my family and relatives at my grandparents' house. We prepared traditional dishes such as sumalak and plov, listened to music, played games, and spent time together. The atmosphere was warm and cheerful. I enjoyed this celebration because it brings family members together, helps us remember our traditions, and creates happy memories.`,
+
+    translation: `Men juda yoqtirgan bayram haqida gapirmoqchiman. Bu O'zbekistondagi an'anaviy bayram — Navro'z edi. Men uni oilam va qarindoshlarim bilan buvim va bobomning uyida nishonladim. Biz sumalak va palov kabi milliy taomlarni tayyorladik, musiqa tingladik, o'yinlar o'ynadik va birga vaqt o'tkazdik. Muhit juda iliq va quvnoq edi. Bu bayram menga yoqdi, chunki u oila a'zolarini birlashtiradi, an'analarimizni eslashga yordam beradi va quvonchli xotiralar yaratadi.`,
+
+    phrases: [
+        ["I would like to talk about ...", "Men ... haqida gapirmoqchiman."],
+        ["It was ...", "Bu ... edi."],
+        ["I celebrated it with ...", "Men uni ... bilan nishonladim."],
+        ["We prepared ...", "Biz ... tayyorladik."],
+        ["I enjoyed it because ...", "Bu menga yoqdi, chunki ..."],
+        ["It creates happy memories.", "Bu quvonchli xotiralar yaratadi."]
+    ]
+}
+
+];
+
+
+// ======================================
+// RENDER QUESTIONS
+// ======================================
+
+const container = document.getElementById("questionsContainer");
+
+const storageKey = "part2-events-completed";
+
+
+function getCompleted() {
+
+    try {
+        return JSON.parse(
+            localStorage.getItem(storageKey) || "[]"
+        );
+    } catch {
+        return [];
+    }
+
+}
+
+
+function updateStats() {
+
+    const completed = getCompleted();
+
+    document.getElementById("totalCount").textContent =
+        questions.length;
+
+    document.getElementById("completedCount").textContent =
+        completed.length;
+
+    const percent = Math.round(
+        (completed.length / questions.length) * 100
+    );
+
+    document.getElementById("progressPercent").textContent =
+        percent + "%";
+
+}
+
+
+function renderQuestions(data) {
+
+    container.innerHTML = "";
+
+    if (data.length === 0) {
+
+        container.innerHTML = `
+            <div class="bg-white rounded-2xl p-10 text-center border border-slate-200">
+
+                <i data-lucide="search-x"
+                   class="w-12 h-12 mx-auto text-slate-300 mb-3"></i>
+
+                <h3 class="font-bold text-lg">
+                    Savol topilmadi
+                </h3>
+
+                <p class="text-slate-400 text-sm mt-2">
+                    Boshqa kalit so'z bilan qidirib ko'ring.
+                </p>
+
+            </div>
+        `;
+
+        lucide.createIcons();
+        return;
+    }
+
+    const completed = getCompleted();
+
+    data.forEach((q) => {
+
+        const isCompleted = completed.includes(q.id);
+
+        const card = document.createElement("div");
+
+        card.className =
+            "bg-white border border-slate-200 rounded-2xl overflow-hidden";
+
+        card.innerHTML = `
+
+        <div class="p-5 sm:p-6">
+
+            <!-- CARD HEADER -->
+
+            <div class="flex items-start justify-between gap-4">
+
+                <div class="flex gap-3">
+
+                    <div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-primary flex items-center justify-center font-bold">
+
+                        ${String(q.id).padStart(2, "0")}
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-lg sm:text-xl leading-snug">
+                            ${q.title}
+                        </h3>
+
+                        <p class="text-sm text-slate-400 mt-2">
+                            ${q.task}
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <button
+                    onclick="toggleComplete(${q.id})"
+                    class="shrink-0 w-10 h-10 rounded-xl flex items-center justify-center
+                    ${isCompleted ? 'bg-green-50 text-green-600' : 'bg-slate-50 text-slate-400'}">
+
+                    <i data-lucide="${isCompleted ? 'check-circle' : 'circle'}"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- CUE CARD -->
+
+            <div class="mt-6 bg-indigo-50/60 rounded-xl p-5">
+
+                <div class="flex items-center gap-2 text-primary font-bold mb-4">
+
+                    <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+
+                    Cue Card
+
+                </div>
+
+                <h4 class="font-semibold text-slate-800 mb-4">
+                    ${q.title}
+                </h4>
+
+                <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
+                    You should say:
+                </p>
+
+                <div class="space-y-3">
+
+                    ${q.points.map((point, i) => `
+
+                        <div class="flex gap-3 items-start">
+
+                            <i data-lucide="${['calendar-days','users','gift','star'][i]}"
+                               class="w-5 h-5 text-primary shrink-0 mt-0.5">
+                            </i>
+
+                            <span class="text-sm sm:text-base text-slate-700">
+                                ${point}
+                            </span>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- TASK TRANSLATION -->
+
+            <div class="mt-5">
+
+                <button
+                    onclick="toggleSection(this)"
+                    class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                    <span class="flex items-center gap-2 text-pink-600">
+
+                        <i data-lucide="languages" class="w-5 h-5"></i>
+
+                        Vazifa tarjimasi
+
+                    </span>
+
+                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                </button>
+
+                <div class="hidden mt-4 bg-pink-50 rounded-xl p-4">
+
+                    <p class="font-medium mb-3">
+                        ${q.task}
+                    </p>
+
+                    <p class="text-xs font-bold text-slate-500 mb-2">
+                        Quyidagilarni aytishingiz kerak:
+                    </p>
+
+                    <ul class="space-y-2">
+
+                        ${q.pointsUz.map(point => `
+
+                            <li class="flex gap-2 text-sm text-slate-600">
+
+                                <i data-lucide="check"
+                                   class="w-4 h-4 text-pink-500 shrink-0 mt-0.5">
+                                </i>
+
+                                ${point}
+
+                            </li>
+
+                        `).join("")}
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- SAMPLE ANSWER -->
+
+            <div class="mt-6">
+
+                <div class="flex items-center justify-between mb-3">
+
+                    <h4 class="flex items-center gap-2 font-bold text-slate-800">
+
+                        <i data-lucide="message-square" class="w-5 h-5 text-primary"></i>
+
+                        Sample Answer
+
+                    </h4>
+
+                    <button
+                        onclick="copyText(this)"
+                        data-copy="${encodeURIComponent(q.answer)}"
+                        class="text-xs flex items-center gap-1 text-primary font-semibold">
+
+                        <i data-lucide="copy" class="w-4 h-4"></i>
+
+                        Nusxalash
+
+                    </button>
+
+                </div>
+
+                <div class="bg-slate-50 border border-slate-100 rounded-xl p-5">
+
+                    <p class="text-sm sm:text-base leading-8 text-slate-700">
+                        ${q.answer}
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TRANSLATION -->
+
+            <div class="mt-5">
+
+                <button
+                    onclick="toggleSection(this)"
+                    class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                    <span class="flex items-center gap-2 text-primary">
+
+                        <i data-lucide="languages" class="w-5 h-5"></i>
+
+                        Javob tarjimasi
+
+                    </span>
+
+                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                </button>
+
+                <div class="hidden mt-4 bg-indigo-50/60 rounded-xl p-5">
+
+                    <p class="text-sm sm:text-base leading-8 text-slate-700">
+                        ${q.translation}
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- USEFUL PHRASES -->
+
+            <div class="mt-5">
+
+                <button
+                    onclick="toggleSection(this)"
+                    class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+                    <span class="flex items-center gap-2 text-amber-600">
+
+                        <i data-lucide="book-marked" class="w-5 h-5"></i>
+
+                        Foydali iboralar
+
+                    </span>
+
+                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+                </button>
+
+
+                <div class="hidden mt-4 border border-slate-100 rounded-xl overflow-hidden">
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2">
+
+                        ${q.phrases.map((phrase, index) => `
+
+                            <div class="p-4 border-b border-slate-100
+                                ${index % 2 === 0 ? 'sm:border-r' : ''}">
+
+                                <p class="font-semibold text-sm text-slate-800 mb-2">
+                                    ${phrase[0]}
+                                </p>
+
+                                <div class="flex items-start gap-2">
+
+                                    <i data-lucide="arrow-right"
+                                       class="w-4 h-4 text-primary shrink-0 mt-0.5">
+                                    </i>
+
+                                    <p class="text-sm text-slate-500">
+                                        ${phrase[1]}
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        `).join("")}
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMPLETE BUTTON -->
+
+            <div class="mt-6 pt-5 border-t border-slate-100">
+
+                <button
+                    onclick="toggleComplete(${q.id})"
+                    class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 transition
+                    ${isCompleted
+                        ? 'bg-green-50 text-green-600'
+                        : 'bg-primary text-white hover:bg-indigo-700'}">
+
+                    <i data-lucide="${isCompleted ? 'check-circle' : 'check'}"
+                       class="w-5 h-5"></i>
+
+                    ${isCompleted ? "O'rganildi" : "O'rganildi deb belgilash"}
+
+                </button>
+
+            </div>
+
+        </div>
+
+        `;
+
+        container.appendChild(card);
+
+    });
+
+    lucide.createIcons();
+
+}
+
+
+function toggleSection(button) {
+
+    const content = button.nextElementSibling;
+
+    content.classList.toggle("hidden");
+
+    const icon = button.querySelector('[data-lucide]');
+
+    if (content.classList.contains("hidden")) {
+
+        icon.setAttribute("data-lucide", "chevron-down");
+
+    } else {
+
+        icon.setAttribute("data-lucide", "chevron-up");
+
+    }
+
+    lucide.createIcons();
+
+}
+
+function toggleComplete(id) {
+
+    let completed = getCompleted();
+
+    if (completed.includes(id)) {
+
+        completed = completed.filter(item => item !== id);
+
+    } else {
+
+        completed.push(id);
+
+    }
+
+    localStorage.setItem(
+        storageKey,
+        JSON.stringify(completed)
+    );
+
+    updateStats();
+
+    renderQuestions(
+        filterQuestions()
+    );
+
+}
+
+
+function filterQuestions() {
+
+    const search = document
+        .getElementById("searchInput")
+        .value
+        .toLowerCase()
+        .trim();
+
+    return questions.filter(q => {
+
+        return (
+            q.title.toLowerCase().includes(search) ||
+            q.task.toLowerCase().includes(search) ||
+            q.answer.toLowerCase().includes(search) ||
+            q.translation.toLowerCase().includes(search)
+        );
+
+    });
+
+}
+
+
+document
+    .getElementById("searchInput")
+    .addEventListener("input", () => {
+
+        renderQuestions(filterQuestions());
+
+    });
+
+
+async function copyText(button) {
+
+    const text = decodeURIComponent(button.dataset.copy);
+
+    const oldText = button.innerHTML;
+
+    try {
+
+        await navigator.clipboard.writeText(text);
+
+        button.innerHTML = `
+            <i data-lucide="check" class="w-4 h-4"></i>
+            Nusxalandi
+        `;
+
+    } catch {
+
+        button.innerHTML = `Nusxalash amalga oshmadi`;
+
+    }
+
+    lucide.createIcons();
+
+    setTimeout(() => {
+
+        button.innerHTML = oldText;
+
+        lucide.createIcons();
+
+    }, 1500);
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>

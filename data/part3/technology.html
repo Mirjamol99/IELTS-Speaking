@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Technology | IELTS Speaking Part 3</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<!-- HEADER -->
+
+<header class="bg-white border-b sticky top-0 z-40">
+
+<div class="max-w-7xl mx-auto px-5 py-5 flex items-center gap-3">
+
+<a href="../../pages/part3.html"
+class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+
+<i data-lucide="arrow-left"></i>
+
+</a>
+
+<div>
+
+<p class="text-xs text-slate-400 font-semibold">
+IELTS SPEAKING
+</p>
+
+<h1 class="text-xl font-bold">
+Technology
+</h1>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- MAIN -->
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+
+
+<!-- INTRO -->
+
+<div class="mb-8">
+
+<div class="flex items-center gap-3">
+
+<div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center">
+
+<i data-lucide="monitor" class="w-6 h-6"></i>
+
+</div>
+
+<div>
+
+<h2 class="text-2xl sm:text-3xl font-bold">
+Technology — Texnologiya
+</h2>
+
+<p class="text-sm text-slate-400">
+IELTS Speaking Part 3
+</p>
+
+</div>
+
+</div>
+
+<p class="text-slate-500 mt-3">
+
+Texnologiya, sun'iy intellekt, internet va zamonaviy qurilmalar haqida 5 ta savol.
+
+</p>
+
+</div>
+
+
+<!-- STATISTICS -->
+
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+
+<div class="bg-white border rounded-2xl p-5">
+
+<p class="text-sm text-slate-400 mb-3">
+Jami savollar
+</p>
+
+<h3 class="text-3xl font-bold">5</h3>
+
+</div>
+
+
+<div class="bg-white border rounded-2xl p-5">
+
+<p class="text-sm text-slate-400 mb-3">
+O'rganilgan
+</p>
+
+<h3 id="completedCount"
+class="text-3xl font-bold text-green-600">0</h3>
+
+</div>
+
+
+<div class="col-span-2 sm:col-span-1 bg-white border rounded-2xl p-5">
+
+<p class="text-sm text-slate-400 mb-3">
+Jarayon
+</p>
+
+<h3 id="progressPercent"
+class="text-3xl font-bold text-indigo-600">0%</h3>
+
+</div>
+
+</div>
+
+
+<!-- SEARCH -->
+
+<div class="relative mb-8">
+
+<i data-lucide="search"
+class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5"></i>
+
+<input
+id="searchInput"
+type="text"
+placeholder="Savollarni qidirish..."
+class="w-full bg-white border rounded-2xl py-4 pl-12 pr-4 outline-none focus:border-indigo-500">
+
+</div>
+
+
+<h3 class="text-xl font-bold mb-2">
+Barcha savollar
+</h3>
+
+<p class="text-sm text-slate-400 mb-5">
+Savolni tanlang va javobni o'rganing.
+</p>
+
+
+<div id="questionsContainer" class="space-y-5"></div>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="bg-white border-t mt-12">
+
+<div class="max-w-7xl mx-auto px-5 py-6 text-center text-sm text-slate-400">
+
+IELTS Speaking Preparation
+
+</div>
+
+</footer>
+
+
+<script>
+
+
+// ========================================
+// QUESTIONS
+// ========================================
+
+const questions = [
+
+{
+id:1,
+
+title:"How has technology changed people's lives?",
+
+task:"Texnologiya odamlarning hayotini qanday o'zgartirdi?",
+
+answer:`Technology has made our lives easier. We can communicate faster, study online, and find information easily. It also saves time in our daily activities. However, spending too much time on social media can be harmful. Overall, technology has a positive impact on our lives.`,
+
+translation:`Texnologiya hayotimizni osonlashtirdi. Biz tezroq muloqot qilishimiz, onlayn o'qishimiz va ma'lumotlarni oson topishimiz mumkin. Shuningdek, kundalik ishlarimizda vaqtimizni tejaydi. Biroq, ijtimoiy tarmoqlarda ko'p vaqt sarflash zararli bo'lishi mumkin. Umuman olganda, texnologiya hayotimizga ijobiy ta'sir ko'rsatadi.`,
+
+ideas:[
+
+["Communication","tezroq muloqot qilish."],
+
+["Education","onlayn o'qish."],
+
+["Time","vaqtni tejash."],
+
+["Disadvantage","ijtimoiy tarmoqlarda ko'p vaqt sarflash."],
+
+["Conclusion","ijobiy ta'sir."]
+
+],
+
+phrases:[
+
+["Technology has made our lives ...","Texnologiya hayotimizni ..."],
+
+["We can communicate ...","Biz ... muloqot qilishimiz mumkin."],
+
+["It also saves time ...","Bu ham vaqtni tejaydi ..."],
+
+["However, ... can be harmful.","Biroq, ... zararli bo'lishi mumkin."],
+
+["Overall, ... has a positive impact ...","Umuman olganda, ... ijobiy ta'sir ko'rsatadi."]
+
+]
+
+},
+
+
+{
+id:2,
+
+title:"What are the advantages of modern technology?",
+
+task:"Zamonaviy texnologiyaning afzalliklari nimalar?",
+
+answer:`Modern technology has many advantages. It helps us communicate faster, learn new things online, and work more efficiently. It also saves time and makes daily life more convenient, for example, online banking and shopping. Overall, it makes our life easier and more productive.`,
+
+translation:`Zamonaviy texnologiya ko'plab afzalliklarga ega. U bizga tezroq muloqot qilish, internet orqali yangi bilimlar o'rganish va ishimizni samaraliroq bajarishga yordam beradi. Shuningdek, vaqtimizni tejaydi va kundalik hayotimizni qulayroq qiladi, masalan, onlayn bank xizmatlari va xaridlar. Umuman olganda, u hayotimizni osonroq va samaraliroq qiladi.`,
+
+ideas:[
+
+["Communication","tezroq muloqot."],
+
+["Learning","onlayn o'qish."],
+
+["Work","ishni samarali bajarish."],
+
+["Time","vaqtni tejash."],
+
+["Conclusion","hayotni osonroq va samaraliroq qilish."]
+
+],
+
+phrases:[
+
+["Modern technology has many ...","Zamonaviy texnologiya ko'plab ..."],
+
+["It helps us communicate ...","U bizga ... muloqot qilishga yordam beradi."],
+
+["It also saves time ...","Shuningdek, vaqtni tejaydi ..."],
+
+["It makes daily life more ...","U kundalik hayotni yanada ... qiladi."],
+
+["Overall, it makes our life ...","Umuman olganda, u hayotimizni ... qiladi."]
+
+]
+
+},
+
+
+{
+id:3,
+
+title:"Do people depend too much on technology?",
+
+task:"Odamlar texnologiyaga juda ko'p qaram bo'lib qolganmi?",
+
+answer:`Yes, I think many people depend too much on technology. They use it for almost everything, such as communication, study, work, and even daily tasks. It is very useful, but too much dependence can cause problems, like less physical activity and spending too much time online. So, we should use technology wisely and keep a balance.`,
+
+translation:`Ha, menimcha, ko'plab odamlar texnologiyaga juda ko'p qaram bo'lib qolgan. Ular undan deyarli hamma sohada foydalanadi, masalan, muloqot, o'qish, ish va hatto kundalik ishlar. U juda foydali, lekin haddan tashqari qaramlik ba'zi muammolarga olib kelishi mumkin, masalan, kam harakat va internetda juda ko'p vaqt sarflash. Shuning uchun texnologiyadan oqilona foydalanish va muvozanatni saqlash kerak.`,
+
+ideas:[
+
+["Dependence","ko'plab odamlar unga qaram."],
+
+["Uses","muloqot, o'qish, ish, kundalik ishlar."],
+
+["Problems","kam harakat, ko'p vaqt sarflash."],
+
+["Solution","oqilona foydalanish va muvozanat."]
+
+],
+
+phrases:[
+
+["Yes, I think many people ...","Ha, menimcha, ko'plab odamlar ..."],
+
+["They use it for ...","Ular undan ... uchun foydalanadi."],
+
+["It is very useful, but ...","Bu juda foydali, lekin ..."],
+
+["It can cause problems, such as ...","Bu ... kabi muammolarni keltirib chiqarishi mumkin."],
+
+["We should use technology ...","Biz texnologiyadan ... foydalanishimiz kerak."]
+
+]
+
+},
+
+
+{
+id:4,
+
+title:"How will artificial intelligence change the future?",
+
+task:"Sun'iy intellekt kelajakni qanday o'zgartiradi?",
+
+answer:`Artificial intelligence will change the future in many ways. It can make work easier and faster, for example, in education, healthcare, and business. It can also help solve big problems, such as climate change. However, it may also replace some jobs, so people will need to learn new skills. Overall, I think AI will create more opportunities for us.`,
+
+translation:`Sun'iy intellekt kelajakni ko'plab jihatlardan o'zgartiradi. U ishlarni osonroq va tezroq bajarishga yordam beradi, masalan, ta'lim, sog'liqni saqlash va biznes sohalarida. U shuningdek, iqlim o'zgarishi kabi katta muammolarni hal qilishga ham yordam bera oladi. Biroq, u ba'zi ish o'rinlarini qisqartirishi mumkin, shuning uchun odamlar yangi ko'nikmalarni o'rganishlari kerak bo'ladi. Umuman olganda, menimcha, sun'iy intellekt biz uchun ko'proq imkoniyatlar yaratadi.`,
+
+ideas:[
+
+["Makes work easier","ishlarni osonroq va tezroq qiladi."],
+
+["Areas","ta'lim, sog'liqni saqlash, biznes."],
+
+["Solves problems","katta muammolarni hal qiladi."],
+
+["Challenge","ba'zi ish o'rinlari qisqarishi mumkin."],
+
+["Conclusion","ko'proq imkoniyatlar yaratadi."]
+
+],
+
+phrases:[
+
+["Artificial intelligence will ...","Sun'iy intellekt ..."],
+
+["It can make work ...","U ishlarni ... qilishi mumkin."],
+
+["For example, in ...","Masalan, ... sohasida."],
+
+["It can also help solve ...","U ... ni hal qilishga ham yordam beradi."],
+
+["However, it may also ...","Biroq, u ... ham mumkin."],
+
+["Overall, I think AI will ...","Umuman olganda, menimcha, AI ..."]
+
+]
+
+},
+
+
+{
+id:5,
+
+title:"Will technology replace human workers?",
+
+task:"Texnologiya inson ishchilarining o'rnini bosadimi?",
+
+answer:`I don't think technology will completely replace human workers. It can do some repetitive and simple jobs, such as data entry or factory work. However, many jobs still need human skills, like creativity, critical thinking, and emotional intelligence. So, I think technology will change some jobs, but it will not replace people completely.`,
+
+translation:`Menimcha, texnologiya inson ishchilarining o'rnini to'liq bosa olmaydi. U ba'zi takrorlanuvchi va oddiy ishlarni, masalan, ma'lumot kiritish yoki zavoddagi ishlarni bajarishi mumkin. Biroq, ko'plab ishlar hanuz inson ko'nikmalarini talab qiladi, masalan, ijodkorlik, tanqidiy fikrlash va hissiy intellekt. Shuning uchun, menimcha, texnologiya ba'zi ishlarni o'zgartiradi, lekin odamlarning to'liq o'rnini bosmaydi.`,
+
+ideas:[
+
+["Can do","takrorlanuvchi va oddiy ishlarni bajaradi."],
+
+["Still need","inson ko'nikmalari kerak: ijodkorlik, tanqidiy fikrlash."],
+
+["Change","ba'zi ishlarni o'zgartiradi."],
+
+["Not completely","to'liq o'rnini bosmaydi."]
+
+],
+
+phrases:[
+
+["I don't think technology will ...","Menimcha, texnologiya ..."],
+
+["It can do some ...","U ba'zi ... ishlarni bajara oladi."],
+
+["However, many jobs still need ...","Biroq, ko'plab ishlar hanuz ... talab qiladi."],
+
+["So, I think technology will ...","Shuning uchun, menimcha, texnologiya ..."],
+
+["But it will not replace ...","Lekin u ... o'rnini bosa olmaydi."]
+
+]
+
+}
+
+];
+
+
+// ========================================
+// STORAGE
+// ========================================
+
+function getCompleted(){
+
+return JSON.parse(
+localStorage.getItem("part3-technology-completed") || "[]"
+);
+
+}
+
+
+// ========================================
+// STATISTICS
+// ========================================
+
+function updateStats(){
+
+const completed=getCompleted();
+
+document.getElementById("completedCount").textContent=completed.length;
+
+document.getElementById("progressPercent").textContent=
+
+Math.round(completed.length/questions.length*100)+"%";
+
+}
+
+
+// ========================================
+// SECTION
+// ========================================
+
+function section(title,icon,content,color){
+
+const backgrounds={
+
+pink:"bg-pink-50",
+
+indigo:"bg-indigo-50/60",
+
+amber:"bg-amber-50"
+
+};
+
+const textColors={
+
+pink:"text-pink-600",
+
+indigo:"text-indigo-600",
+
+amber:"text-amber-600"
+
+};
+
+return `
+
+<div class="mt-5">
+
+<button onclick="toggleSection(this)"
+
+class="flex items-center justify-between w-full text-left font-bold text-sm">
+
+<span class="flex items-center gap-2 ${textColors[color]}">
+
+<i data-lucide="${icon}" class="w-5 h-5"></i>
+
+${title}
+
+</span>
+
+<i data-lucide="chevron-down" class="w-5 h-5"></i>
+
+</button>
+
+<div class="hidden mt-4 ${backgrounds[color]} rounded-xl p-4">
+
+${content}
+
+</div>
+
+</div>
+
+`;
+
+}
+
+
+// ========================================
+// RENDER
+// ========================================
+
+const container=document.getElementById("questionsContainer");
+
+function renderQuestions(data){
+
+container.innerHTML="";
+
+if(!data.length){
+
+container.innerHTML=`
+
+<div class="bg-white border rounded-2xl p-10 text-center">
+
+<i data-lucide="search-x" class="w-12 h-12 mx-auto text-slate-300 mb-3"></i>
+
+<h3 class="font-bold text-lg">Savol topilmadi</h3>
+
+<p class="text-slate-400 text-sm mt-2">
+Boshqa kalit so'z bilan qidiring.
+</p>
+
+</div>
+
+`;
+
+lucide.createIcons();
+
+return;
+
+}
+
+const completed=getCompleted();
+
+data.forEach(q=>{
+
+const done=completed.includes(q.id);
+
+const card=document.createElement("div");
+
+card.className="bg-white border rounded-2xl overflow-hidden";
+
+card.innerHTML=`
+
+<div class="p-5 sm:p-6">
+
+
+<!-- QUESTION -->
+
+<div class="flex items-start justify-between gap-3">
+
+<div class="flex gap-3">
+
+<div class="w-10 h-10 shrink-0 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold">
+
+${String(q.id).padStart(2,"0")}
+
+</div>
+
+<div>
+
+<p class="text-xs font-bold text-indigo-500 mb-2">
+TECHNOLOGY — TEXNOLOGIYA
+</p>
+
+<h3 class="font-bold text-lg sm:text-xl">
+
+${q.title}
+
+</h3>
+
+<p class="text-sm text-slate-400 mt-2">
+
+${q.task}
+
+</p>
+
+</div>
+
+</div>
+
+<span class="text-green-600">
+
+${done?'<i data-lucide="check-circle"></i>':''}
+
+</span>
+
+</div>
+
+
+<!-- QUESTION TRANSLATION -->
+
+${section("Tarjimasi (Savol)","languages",`
+
+<p class="font-medium text-slate-700">
+
+${q.task}
+
+</p>
+
+`,"pink")}
+
+
+<!-- SAMPLE ANSWER -->
+
+<div class="mt-6">
+
+<div class="flex items-center justify-between mb-3">
+
+<h4 class="font-bold flex items-center gap-2">
+
+<i data-lucide="message-square" class="text-indigo-600"></i>
+
+Sample Answer
+
+</h4>
+
+<button onclick="copyAnswer(this)"
+
+data-copy="${encodeURIComponent(q.answer)}"
+
+class="text-xs flex items-center gap-1 text-indigo-600 font-semibold">
+
+<i data-lucide="copy" class="w-4 h-4"></i>
+
+Nusxalash
+
+</button>
+
+</div>
+
+<div class="bg-slate-50 border rounded-xl p-5">
+
+<p class="text-sm sm:text-base leading-8">
+
+${q.answer}
+
+</p>
+
+<p class="text-xs font-semibold text-indigo-500 mt-4">
+
+≈ 25–30 seconds
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- ANSWER TRANSLATION -->
+
+${section("Javob tarjimasi","languages",`
+
+<p class="text-sm sm:text-base leading-8 text-slate-700">
+
+${q.translation}
+
+</p>
+
+`,"indigo")}
+
+
+<!-- MAIN IDEAS -->
+
+${section("Asosiy g'oyalar (Main Ideas)","target",`
+
+<div class="space-y-3">
+
+${q.ideas.map((p,i)=>`
+
+<div class="p-3 border-b border-slate-200">
+
+<p class="font-semibold text-sm mb-1">
+
+<span class="bg-indigo-100 text-indigo-700 px-2 py-1 rounded-lg">
+
+${p[0]}
+
+</span>
+
+</p>
+
+<p class="text-sm text-slate-600">
+
+→ ${p[1]}
+
+</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"pink")}
+
+
+<!-- USEFUL PHRASES -->
+
+${section("Foydali iboralar (Useful Phrases)","message-circle",`
+
+<div class="grid sm:grid-cols-2">
+
+${q.phrases.map((p,i)=>`
+
+<div class="p-4 border-b ${i%2===0?'sm:border-r':''}">
+
+<p class="font-semibold text-sm mb-2">
+
+${p[0]}
+
+</p>
+
+<p class="text-sm text-slate-500">
+
+→ ${p[1]}
+
+</p>
+
+</div>
+
+`).join("")}
+
+</div>
+
+`,"amber")}
+
+
+<!-- COMPLETE -->
+
+<div class="mt-6 pt-5 border-t">
+
+<button onclick="toggleComplete(${q.id})"
+
+class="w-full py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2
+
+${done?'bg-green-50 text-green-600':'bg-indigo-600 text-white hover:bg-indigo-700'}">
+
+<i data-lucide="${done?'check-circle':'check'}"></i>
+
+${done?"O'rganildi":"O'rganildi deb belgilash"}
+
+</button>
+
+</div>
+
+
+</div>
+
+`;
+
+container.appendChild(card);
+
+});
+
+lucide.createIcons();
+
+}
+
+
+// ========================================
+// TOGGLE SECTION
+// ========================================
+
+function toggleSection(button){
+
+const content=button.nextElementSibling;
+
+content.classList.toggle("hidden");
+
+const icon=button.querySelector("i:last-child");
+
+icon.setAttribute(
+
+"data-lucide",
+
+content.classList.contains("hidden")?"chevron-down":"chevron-up"
+
+);
+
+lucide.createIcons();
+
+}
+
+
+// ========================================
+// COMPLETE
+// ========================================
+
+function toggleComplete(id){
+
+let completed=getCompleted();
+
+if(completed.includes(id)){
+
+completed=completed.filter(x=>x!==id);
+
+}else{
+
+completed.push(id);
+
+}
+
+localStorage.setItem(
+
+"part3-technology-completed",
+
+JSON.stringify(completed)
+
+);
+
+updateStats();
+
+renderQuestions(filterQuestions());
+
+}
+
+
+// ========================================
+// SEARCH
+// ========================================
+
+function filterQuestions(){
+
+const search=document.getElementById("searchInput").value.toLowerCase().trim();
+
+return questions.filter(q=>
+
+q.title.toLowerCase().includes(search) ||
+
+q.task.toLowerCase().includes(search) ||
+
+q.answer.toLowerCase().includes(search) ||
+
+q.translation.toLowerCase().includes(search)
+
+);
+
+}
+
+document.getElementById("searchInput").addEventListener("input",()=>{
+
+renderQuestions(filterQuestions());
+
+});
+
+
+// ========================================
+// COPY
+// ========================================
+
+function copyAnswer(button){
+
+const text=decodeURIComponent(button.dataset.copy);
+
+navigator.clipboard.writeText(text).then(()=>{
+
+const old=button.innerHTML;
+
+button.innerHTML="✓ Nusxalandi";
+
+setTimeout(()=>{
+
+button.innerHTML=old;
+
+lucide.createIcons();
+
+},1500);
+
+});
+
+}
+
+updateStats();
+
+renderQuestions(questions);
+
+lucide.createIcons();
+
+</script>
+
+</body>
+</html>
